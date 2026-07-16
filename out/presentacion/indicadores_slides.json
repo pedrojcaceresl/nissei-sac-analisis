@@ -1,0 +1,1030 @@
+{
+  "estilo": {
+    "bg": "0B1B2E",
+    "acento": "2DD9C4",
+    "alerta": "FF6B4A",
+    "texto": "FFFFFF",
+    "textoSec": "B8C4D0"
+  },
+  "generado_de": "out/agregados/*.json (chats-updated.xlsx, junio 2026)",
+  "slides": [
+    {
+      "id": "01",
+      "seccion": "Resumen General",
+      "titulo": "Nissei SAC — Junio 2026",
+      "tipo_slide": "portada",
+      "tiene_grafico": false,
+      "tipo_grafico": null,
+      "data": {
+        "conversaciones": 62175,
+        "clientes_unicos": 42499,
+        "total_agentes": 47,
+        "total_mensajes": 1048575
+      },
+      "insight": null,
+      "fuente": "01_resumen_ejecutivo"
+    },
+    {
+      "id": "02",
+      "seccion": "Resumen General",
+      "titulo": "Volumen general",
+      "tipo_slide": "kpi_row",
+      "tiene_grafico": true,
+      "tipo_grafico": "kpi",
+      "data": {
+        "Conversaciones": 62175,
+        "Clientes únicos": 42499,
+        "Agentes que atendieron": 47,
+        "Mensajes totales": 1048575
+      },
+      "insight": "clientes_unicos solo cuenta WhatsApp (ver 01_resumen_ejecutivo.clientes_unicos_metodologia)",
+      "fuente": "01_resumen_ejecutivo"
+    },
+    {
+      "id": "03",
+      "seccion": "Resumen General",
+      "titulo": "Conversaciones por canal",
+      "tipo_slide": "grafico",
+      "tiene_grafico": true,
+      "tipo_grafico": "torta",
+      "data": {
+        "whatsapp": 59903,
+        "instagram": 2158,
+        "facebook": 114
+      },
+      "insight": null,
+      "fuente": "01_resumen_ejecutivo"
+    },
+    {
+      "id": "04",
+      "seccion": "Indicadores Operativos",
+      "titulo": "SLA (tiempo de respuesta) bruto vs. hábil",
+      "tipo_slide": "kpi_row",
+      "tiene_grafico": true,
+      "tipo_grafico": "kpi",
+      "data": {
+        "SLA bruto p50 (min)": 3.6,
+        "SLA bruto p90 (min)": 58.0,
+        "SLA hábil p50 (min)": 9.3,
+        "SLA hábil p90 (min)": 153.5
+      },
+      "insight": "hábil asume horario 8-22h todos los días, supuesto no confirmado con el negocio",
+      "fuente": "10_sla_bruto_vs_habil"
+    },
+    {
+      "id": "05",
+      "seccion": "Indicadores Operativos",
+      "titulo": "Tiempo promedio de resolución",
+      "tipo_slide": "kpi_row",
+      "tiene_grafico": true,
+      "tipo_grafico": "kpi",
+      "data": {
+        "p50 (min)": 11.4,
+        "p90 (min)": 106.7
+      },
+      "insight": null,
+      "fuente": "10_sla_bruto_vs_habil"
+    },
+    {
+      "id": "06",
+      "seccion": "Indicadores Operativos",
+      "titulo": "Conversaciones atendidas vs. abandonadas",
+      "tipo_slide": "kpi_row",
+      "tiene_grafico": true,
+      "tipo_grafico": "kpi",
+      "data": {
+        "Conversaciones atendidas": 61415,
+        "Conversaciones abandonadas": 760,
+        "% de abandono": 1.2
+      },
+      "insight": "proxy = estado del sistema contiene 'Sin Respuesta'; time_first_answer nunca es nulo en este export y no sirve como proxy directo",
+      "fuente": "01_resumen_ejecutivo"
+    },
+    {
+      "id": "07",
+      "seccion": "Indicadores Operativos",
+      "titulo": "FCR (resolución en primer contacto) y recontactos",
+      "tipo_slide": "kpi_row",
+      "tiene_grafico": true,
+      "tipo_grafico": "kpi",
+      "data": {
+        "FCR (%)": 83.8,
+        "Recontacto en 24h (%)": 16.2
+      },
+      "insight": "FCR = First Contact Resolution (resolución en el primer contacto). Proxy usado acá: el cliente no vuelve a chatear en 24h desde la última actividad de la conversación. Agrupa por 'telefono' real (WhatsApp) — instagram/facebook no tienen teléfono y quedan fuera de este cálculo (ver 01_resumen_ejecutivo)",
+      "fuente": "99_fcr"
+    },
+    {
+      "id": "08",
+      "seccion": "Distribución Temporal",
+      "titulo": "Conversaciones por día de semana",
+      "tipo_slide": "grafico",
+      "tiene_grafico": true,
+      "tipo_grafico": "barra_vertical",
+      "data": {
+        "Lunes": 14074,
+        "Martes": 11695,
+        "Miércoles": 10552,
+        "Jueves": 10329,
+        "Viernes": 8066,
+        "Sábado": 6142,
+        "Domingo": 1317
+      },
+      "insight": null,
+      "fuente": "96_estacionalidad"
+    },
+    {
+      "id": "09",
+      "seccion": "Distribución Temporal",
+      "titulo": "Top 10 días de mayor tráfico",
+      "tipo_slide": "tabla",
+      "tiene_grafico": true,
+      "tipo_grafico": "tabla",
+      "data": {
+        "2026-06-15": 3497,
+        "2026-06-11": 2964,
+        "2026-06-10": 2868,
+        "2026-06-18": 2855,
+        "2026-06-01": 2798,
+        "2026-06-08": 2779,
+        "2026-06-16": 2751,
+        "2026-06-17": 2747,
+        "2026-06-09": 2676,
+        "2026-06-19": 2565
+      },
+      "insight": null,
+      "fuente": "96_estacionalidad"
+    },
+    {
+      "id": "10",
+      "seccion": "Distribución Temporal",
+      "titulo": "Conversaciones por hora",
+      "tipo_slide": "grafico",
+      "tiene_grafico": true,
+      "tipo_grafico": "linea",
+      "data": {
+        "0": 276,
+        "1": 161,
+        "2": 109,
+        "3": 59,
+        "4": 51,
+        "5": 74,
+        "6": 1304,
+        "7": 1471,
+        "8": 2340,
+        "9": 3011,
+        "10": 4667,
+        "11": 4192,
+        "12": 3649,
+        "13": 3736,
+        "14": 5379,
+        "15": 8270,
+        "16": 9291,
+        "17": 1901,
+        "18": 2786,
+        "19": 6695,
+        "20": 1006,
+        "21": 678,
+        "22": 652,
+        "23": 417
+      },
+      "insight": "usa el mismo supuesto de horario hábil (8-22h, sin ajustar por huso horario por país) que 03_classify.py — no confirmado con el negocio",
+      "fuente": "05_distribucion_horaria"
+    },
+    {
+      "id": "11",
+      "seccion": "Distribución Temporal",
+      "titulo": "Dentro / fuera de horario laboral",
+      "tipo_slide": "grafico",
+      "tiene_grafico": true,
+      "tipo_grafico": "torta",
+      "data": {
+        "Dentro de horario": 92.6,
+        "Fuera de horario": 7.4
+      },
+      "insight": null,
+      "fuente": "05_distribucion_horaria"
+    },
+    {
+      "id": "12",
+      "seccion": "Distribución por Agente",
+      "titulo": "Conversaciones atendidas por agente (top 15)",
+      "tipo_slide": "grafico",
+      "tiene_grafico": true,
+      "tipo_grafico": "barra_horizontal",
+      "data": {
+        "Juan Torales": 3219,
+        "Araceli Samudio": 2591,
+        "Nathalia Saldivar": 2006,
+        "Yannina Perez": 1952,
+        "Gladys Ortiz": 1925,
+        "Andrea Sanabria": 1895,
+        "Gabriela Rojas": 1801,
+        "Antonio Alvarenga": 1753,
+        "Alejandra Martinez": 1681,
+        "Maximo Cabral": 1608,
+        "Dario Correa": 1583,
+        "Alejandro Olivera": 1566,
+        "Marcos Castillo": 1421,
+        "Kevin Carballo": 1414,
+        "Alicia Diaz": 1354
+      },
+      "insight": null,
+      "fuente": "67_operadores"
+    },
+    {
+      "id": "13",
+      "seccion": "Distribución por Agente",
+      "titulo": "SLA de primera respuesta por agente (min, top 15 más rápidos)",
+      "tipo_slide": "grafico",
+      "tiene_grafico": true,
+      "tipo_grafico": "barra_horizontal",
+      "data": {
+        "Cecilia Florentin": 0.0,
+        "Leticia Arzamendia": 0.0,
+        "Auda Sosa": 0.0,
+        "Carlos Samudio": 0.0,
+        "Mariela Escalante": 0.0,
+        "Gladys Ortiz": 2.0,
+        "Arath Espínola": 2.9,
+        "Sabrina Bogarin": 3.0,
+        "Paloma Centurion": 3.2,
+        "Francieli Pino": 3.7,
+        "Rody Bogado": 4.3,
+        "Alejandra Martinez": 4.4,
+        "Nathalia Saldivar": 4.5,
+        "Jose Fernandez": 4.8,
+        "Andrea Sanabria": 4.9
+      },
+      "insight": null,
+      "fuente": "67_operadores"
+    },
+    {
+      "id": "14",
+      "seccion": "Distribución por Agente",
+      "titulo": "Tiempo de resolución por agente (min, top 15 más rápidos)",
+      "tipo_slide": "grafico",
+      "tiene_grafico": true,
+      "tipo_grafico": "barra_horizontal",
+      "data": {
+        "Mariela Escalante": 0.0,
+        "Leticia Arzamendia": 0.0,
+        "Cecilia Florentin": 0.0,
+        "Carlos Samudio": 0.0,
+        "Auda Sosa": 0.0,
+        "Gladys Ortiz": 6.8,
+        "Maximo Cabral": 11.5,
+        "Francieli Pino": 11.9,
+        "Kevin Carballo": 13.5,
+        "Andrea Sanabria": 13.6,
+        "Gabriela Rojas": 14.2,
+        "Andres Duarte": 15.5,
+        "Nathalia Saldivar": 16.9,
+        "Antonio Alvarenga": 17.5,
+        "Montserrat Garcia": 17.7
+      },
+      "insight": null,
+      "fuente": "67_operadores"
+    },
+    {
+      "id": "15",
+      "seccion": "Distribución Geográfica",
+      "titulo": "Conversaciones por país",
+      "tipo_slide": "grafico",
+      "tiene_grafico": true,
+      "tipo_grafico": "barra_horizontal",
+      "data": {
+        "Paraguay": 40130,
+        "Brasil": 16471,
+        "Argentina": 2699,
+        "España": 80,
+        "Bolivia": 83,
+        "Uruguay": 57,
+        "Otros": 383,
+        "Sin dato (canal sin teléfono)": 2272
+      },
+      "insight": null,
+      "fuente": "01_resumen_ejecutivo"
+    },
+    {
+      "id": "16",
+      "seccion": "Distribución Geográfica",
+      "titulo": "Clientes por país",
+      "tipo_slide": "grafico",
+      "tiene_grafico": true,
+      "tipo_grafico": "barra_horizontal",
+      "data": {
+        "Paraguay": 27246,
+        "Brasil": 12867,
+        "Argentina": 1965,
+        "España": 56,
+        "Bolivia": 56,
+        "Uruguay": 40,
+        "Otros": 269
+      },
+      "insight": null,
+      "fuente": "02_clientes_abandono_por_pais"
+    },
+    {
+      "id": "17",
+      "seccion": "Distribución Geográfica",
+      "titulo": "Abandono por país (%)",
+      "tipo_slide": "grafico",
+      "tiene_grafico": true,
+      "tipo_grafico": "barra_horizontal",
+      "data": {
+        "Paraguay": 0.0,
+        "Brasil": 3.9,
+        "Argentina": 3.5,
+        "España": 1.2,
+        "Bolivia": 2.4,
+        "Uruguay": 7.0,
+        "Otros": 3.7,
+        "Sin dato (canal sin teléfono)": 0.0
+      },
+      "insight": null,
+      "fuente": "02_clientes_abandono_por_pais"
+    },
+    {
+      "id": "18",
+      "seccion": "Distribución Geográfica",
+      "titulo": "SLA bruto por país (p50, min)",
+      "tipo_slide": "grafico",
+      "tiene_grafico": true,
+      "tipo_grafico": "barra_horizontal",
+      "data": {
+        "Argentina": 9.1,
+        "Bolivia": 7.9,
+        "Brasil": 4.7,
+        "España": 12.3,
+        "Otros": 2.6,
+        "Paraguay": 3.5,
+        "Sin dato (canal sin teléfono)": 1.6,
+        "Uruguay": 1.6
+      },
+      "insight": null,
+      "fuente": "10_sla_bruto_vs_habil"
+    },
+    {
+      "id": "19",
+      "seccion": "Clasificación de Conversaciones",
+      "titulo": "Fase del journey (Precompra / Proceso / Postventa / Mixtas)",
+      "tipo_slide": "grafico",
+      "tiene_grafico": true,
+      "tipo_grafico": "torta",
+      "data": {
+        "post_compra": 26116,
+        "pre_compra": 15769,
+        "indeterminado": 12647,
+        "mixto": 3168,
+        "exploratorio": 2479,
+        "en_proceso": 1996
+      },
+      "insight": null,
+      "fuente": "11_fase_journey"
+    },
+    {
+      "id": "20",
+      "seccion": "Clasificación de Conversaciones",
+      "titulo": "Fase del journey por país (%)",
+      "tipo_slide": "tabla",
+      "tiene_grafico": true,
+      "tipo_grafico": "tabla",
+      "data": {
+        "en_proceso": {
+          "Argentina": 3.9,
+          "Bolivia": 2.4,
+          "Brasil": 4.2,
+          "España": 3.8,
+          "Otros": 3.9,
+          "Paraguay": 2.7,
+          "Sin dato (canal sin teléfono)": 3.9,
+          "Uruguay": 3.5
+        },
+        "exploratorio": {
+          "Argentina": 0.7,
+          "Bolivia": 1.2,
+          "Brasil": 0.2,
+          "España": 2.5,
+          "Otros": 0.8,
+          "Paraguay": 6.0,
+          "Sin dato (canal sin teléfono)": null,
+          "Uruguay": 1.8
+        },
+        "indeterminado": {
+          "Argentina": 14.4,
+          "Bolivia": 18.1,
+          "Brasil": 11.5,
+          "España": 13.8,
+          "Otros": 27.7,
+          "Paraguay": 21.8,
+          "Sin dato (canal sin teléfono)": 64.6,
+          "Uruguay": 15.8
+        },
+        "mixto": {
+          "Argentina": 9.2,
+          "Bolivia": 9.6,
+          "Brasil": 5.3,
+          "España": 7.5,
+          "Otros": 4.4,
+          "Paraguay": 4.9,
+          "Sin dato (canal sin teléfono)": 1.9,
+          "Uruguay": 3.5
+        },
+        "post_compra": {
+          "Argentina": 33.2,
+          "Bolivia": 32.5,
+          "Brasil": 46.8,
+          "España": 43.8,
+          "Otros": 37.6,
+          "Paraguay": 42.7,
+          "Sin dato (canal sin teléfono)": 6.6,
+          "Uruguay": 38.6
+        },
+        "pre_compra": {
+          "Argentina": 38.6,
+          "Bolivia": 36.1,
+          "Brasil": 31.9,
+          "España": 28.7,
+          "Otros": 25.6,
+          "Paraguay": 21.9,
+          "Sin dato (canal sin teléfono)": 22.9,
+          "Uruguay": 36.8
+        }
+      },
+      "insight": null,
+      "fuente": "11_fase_journey"
+    },
+    {
+      "id": "21",
+      "seccion": "Clasificación de Motivos de Contacto",
+      "titulo": "Principales motivos de contacto",
+      "tipo_slide": "grafico",
+      "tiene_grafico": true,
+      "tipo_grafico": "barra_horizontal",
+      "data": {
+        "como_comprar": 24290,
+        "estado_pedido": 23124,
+        "pide_humano": 19026,
+        "consulta_producto": 14075,
+        "pago": 7817,
+        "precio": 6788,
+        "envio_retiro": 5928,
+        "stock": 4850,
+        "ubicacion": 4325,
+        "entrega_delivery": 4075,
+        "tiene_producto": 3520,
+        "horarios": 1816,
+        "factura": 1627,
+        "garantia_reclamo": 1144,
+        "servicio_tecnico": 213,
+        "cancelar_pedido": 29
+      },
+      "insight": "conteo de conversaciones por intención detectada (una conversación puede tener varias intenciones); 'sin_intencion_detectada' son las que no matchearon ningún patrón de taxonomias.yaml",
+      "fuente": "03_motivos_contacto"
+    },
+    {
+      "id": "22",
+      "seccion": "Clasificación de Motivos de Contacto",
+      "titulo": "Reclamos y cambios/devoluciones (postventa)",
+      "tipo_slide": "grafico",
+      "tiene_grafico": true,
+      "tipo_grafico": "barra_horizontal",
+      "data": {
+        "cambio_devolucion": 571,
+        "no_funciona": 238,
+        "demora_reparacion": 208,
+        "producto_defectuoso": 85,
+        "entrega_incompleta": 58
+      },
+      "insight": null,
+      "fuente": "60_reclamos_cx"
+    },
+    {
+      "id": "23",
+      "seccion": "Clasificación de Motivos de Contacto",
+      "titulo": "Consultas técnicas (problemas de plataforma)",
+      "tipo_slide": "kpi_row",
+      "tiene_grafico": true,
+      "tipo_grafico": "kpi",
+      "data": {
+        "Conversaciones": 76,
+        "% del total": 0.1
+      },
+      "insight": "volumen bajo — reportado aparte de reclamos_cx porque la causa es de plataforma, no de producto",
+      "fuente": "64_problemas_tecnicos"
+    },
+    {
+      "id": "24",
+      "seccion": "Clasificación de Motivos de Contacto",
+      "titulo": "Sin motivo de contacto detectado",
+      "tipo_slide": "kpi_row",
+      "tiene_grafico": true,
+      "tipo_grafico": "kpi",
+      "data": {
+        "Conversaciones sin intención detectada": 12647
+      },
+      "insight": "conversaciones que no matchearon ningún patrón de intención de taxonomias.yaml — no están en el gráfico de motivos porque no hay con qué clasificarlas, no porque se hayan descartado",
+      "fuente": "03_motivos_contacto"
+    },
+    {
+      "id": "25",
+      "seccion": "Productos",
+      "titulo": "Productos más consultados (top 20)",
+      "tipo_slide": "grafico",
+      "tiene_grafico": true,
+      "tipo_grafico": "barra_horizontal",
+      "data": {
+        "Apple iPhone 17 Pro Max A3257 Dual 256 GB - Silver": 279,
+        "Apple iPhone 17 Pro Max A3526 Dual 256 GB MFYN4BE/A - Cosmic Orange": 248,
+        "Apple iPhone 17 Pro Max A3257 Dual 256 GB - Cosmic Orange": 205,
+        "Apple iPhone 17 Pro A3256 Dual 256 GB - Cosmic Orange": 192,
+        "Apple iPhone 17 Pro A3256 Dual 256 GB - Silver": 182,
+        "Apple iPhone 17 Pro Max A3257 Dual 256 GB - Deep Blue": 152,
+        "Apple iPhone 17 A3258 Dual 256 GB - Lavander": 112,
+        "Apple iPhone 17 Pro A3256 Dual 256 GB - Deep Blue": 107,
+        "Apple iPhone 17 A3258 Dual 256 GB - Black": 94,
+        "Apple iPhone 17 Pro Max A3257 Dual 2 TB - Cosmic Orange": 87,
+        "Apple iPhone 17 A3258 Dual 256 GB - Mist Blue": 86,
+        "Auricular Xiaomi Redmi Buds 6 Play M2420E1 - Negro": 71,
+        "Apple iPhone 15 A3090 128 GB - Midnight": 65,
+        "Antena para TV Digital Satellite A-NT76 - Negro": 64,
+        "Reloj Smartwatch Xion X-WATCH55 - Silver": 62,
+        "Apple iPhone 17 A3258 Dual 256 GB - White": 61,
+        "Xiaomi Poco X8 Pro Max 5G Dual 512 GB - Black": 57,
+        "Xiaomi Poco X8 Pro 5G Dual 512 GB - Black": 51,
+        "Reafirmante Celimax The Vita-A Retinal Shot Tightening Booster - 15mL": 50,
+        "Apple MacBook Air (2026) 13.6\" M5 512 GB MDH74LL/A - Silver": 43
+      },
+      "insight": "producto REAL extraído del texto del agente: plantilla de stock del bot ('Aquí te detallo el stock...'/'Estoque disponível:') o cotización inline ('código- PRODUCTO- precio gs', fallback cuando la plantilla no matchea) — es el catálogo interno de Nissei hablando, no una aproximación por palabra clave como categoria_producto. Válido solo para conversaciones donde el agente llegó a identificar/cotizar un producto puntual.",
+      "fuente": "08_productos_consultados"
+    },
+    {
+      "id": "26",
+      "seccion": "Productos",
+      "titulo": "Conversión: con producto identificado vs. sin identificar",
+      "tipo_slide": "kpi_row",
+      "tiene_grafico": true,
+      "tipo_grafico": "kpi",
+      "data": {
+        "Conversaciones con producto identificado (%)": 28.1,
+        "Conversión con producto identificado (%)": 2.97,
+        "Conversión sin producto identificado (%)": 3.54
+      },
+      "insight": null,
+      "fuente": "08_productos_consultados"
+    },
+    {
+      "id": "27",
+      "seccion": "Productos",
+      "titulo": "Productos mencionados en lenguaje natural por el cliente (top 20)",
+      "tipo_slide": "grafico",
+      "tiene_grafico": true,
+      "tipo_grafico": "barra_horizontal",
+      "data": {
+        "Apple iPhone 17 Pro Max": 1217,
+        "Apple iPhone 17 Pro": 596,
+        "Apple iPhone 17": 404,
+        "Xiaomi Poco X8 Pro Max": 177,
+        "Xiaomi Poco X8 Pro": 137,
+        "Apple iPhone 15": 113,
+        "Samsung Galaxy S26 Ultra SM": 111,
+        "Apple iPhone 16": 105,
+        "Auricular Xiaomi Redmi Buds 6 Play": 91,
+        "Reloj Smartwatch Xion X-WATCH55": 91,
+        "Auricular JBL": 87,
+        "Samsung Galaxy A56 SM": 81,
+        "Xiaomi Redmi Note 15 Pro": 79,
+        "Apple iPhone 16e": 78,
+        "Samsung Galaxy S25 Ultra SM": 76,
+        "Antena para TV Digital Satellite A-NT76": 71,
+        "Blackview": 66,
+        "Mouse Logitech": 60,
+        "Xiaomi Redmi Note 15": 57,
+        "Samsung Galaxy A57 SM": 55
+      },
+      "insight": "modelos detectados dentro del texto LIBRE del cliente (ej. 'tienen stock de iphone 17 pro max?'), buscando el vocabulario real de productos que Nissei ya cotizó en este mismo dataset (ver 03_classify.py:construir_vocabulario_y_regex — vocabulario derivado del propio catálogo, no inventado). Complementa 08_productos_consultados: ahí el AGENTE nombra el producto; acá es el CLIENTE quien lo menciona, incluso sin llegar nunca a la plantilla de stock.",
+      "fuente": "08b_productos_lenguaje_natural"
+    },
+    {
+      "id": "28",
+      "seccion": "Productos",
+      "titulo": "Marcas más consultadas (top 15)",
+      "tipo_slide": "grafico",
+      "tiene_grafico": true,
+      "tipo_grafico": "barra_horizontal",
+      "data": {
+        "apple_iphone": 6275,
+        "xiaomi": 3384,
+        "samsung": 1876,
+        "xion": 1011,
+        "sony": 922,
+        "jbl": 745,
+        "hp": 558,
+        "lenovo": 447,
+        "canon": 426,
+        "garmin": 389,
+        "haylou": 383,
+        "dji": 324,
+        "casio": 255,
+        "motorola": 224,
+        "nintendo": 190
+      },
+      "insight": "cross-sell aproximado por co-mención de marcas en el mismo texto, no hay catálogo de categorías de producto en este CSV",
+      "fuente": "93b_marcas_cross_sell"
+    },
+    {
+      "id": "29",
+      "seccion": "Productos",
+      "titulo": "Categorías de producto más consultadas",
+      "tipo_slide": "grafico",
+      "tiene_grafico": true,
+      "tipo_grafico": "barra_horizontal",
+      "data": {
+        "celular": 9512,
+        "computacion": 3402,
+        "audio": 2325,
+        "television": 1951,
+        "perfumeria": 1514,
+        "reloj": 1060,
+        "camara": 1030,
+        "accesorios": 914,
+        "gaming": 877,
+        "electrodomestico": 855
+      },
+      "insight": "categoría aproximada por palabra clave sobre texto_cliente (config/taxonomias.yaml:categoria_producto) — no hay catálogo real producto->categoría en este CSV",
+      "fuente": "06_categorias_producto"
+    },
+    {
+      "id": "30",
+      "seccion": "Productos",
+      "titulo": "Conversión por categoría de producto (%)",
+      "tipo_slide": "grafico",
+      "tiene_grafico": true,
+      "tipo_grafico": "barra_horizontal",
+      "data": {
+        "accesorios": 9.08,
+        "audio": 7.18,
+        "computacion": 6.47,
+        "electrodomestico": 6.2,
+        "television": 6.05,
+        "reloj": 5.38,
+        "camara": 4.17,
+        "gaming": 3.88,
+        "celular": 3.52,
+        "perfumeria": 2.91
+      },
+      "insight": null,
+      "fuente": "06_categorias_producto"
+    },
+    {
+      "id": "31",
+      "seccion": "Productos",
+      "titulo": "Conversión por marca (%)",
+      "tipo_slide": "grafico",
+      "tiene_grafico": true,
+      "tipo_grafico": "barra_horizontal",
+      "data": {
+        "haylou": 10.44,
+        "xion": 7.91,
+        "casio": 7.06,
+        "jbl": 6.71,
+        "lenovo": 6.04,
+        "xiaomi": 5.59,
+        "nintendo": 5.26,
+        "hp": 5.2,
+        "samsung": 3.62,
+        "sony": 3.47,
+        "canon": 3.29,
+        "motorola": 3.12,
+        "dji": 1.23,
+        "apple_iphone": 1.13,
+        "garmin": 0.51
+      },
+      "insight": null,
+      "fuente": "06_categorias_producto"
+    },
+    {
+      "id": "32",
+      "seccion": "Productos",
+      "titulo": "SKU (código de producto) mencionados en el chat (top 20)",
+      "tipo_slide": "grafico",
+      "tiene_grafico": true,
+      "tipo_grafico": "barra_horizontal",
+      "data": {
+        "PC-145688": 299,
+        "147805": 219,
+        "145674": 191,
+        "145624": 183,
+        "145659": 140,
+        "PC-145667": 123,
+        "145581": 107,
+        "145673": 103,
+        "145702": 97,
+        "145664": 83,
+        "PC-113459": 83,
+        "PC-PUM-69701501": 81,
+        "PC-128202": 77,
+        "145658": 71,
+        "PC-145707": 66,
+        "71562": 66,
+        "PC-129028": 65,
+        "PC-154691": 58,
+        "145623": 58,
+        "PC-136982": 53
+      },
+      "insight": "SKU = Stock Keeping Unit, el código interno con el que un negocio identifica cada producto. Acá se detecta por patrón 'Ref: NNNN' en el primer mensaje del cliente (no es un catálogo, es lo que el cliente pegó del sitio) — ver primer_sku en 02_transform.py",
+      "fuente": "07_sku"
+    },
+    {
+      "id": "33",
+      "seccion": "Productos",
+      "titulo": "Conversión: con SKU mencionado vs. sin SKU",
+      "tipo_slide": "kpi_row",
+      "tiene_grafico": true,
+      "tipo_grafico": "kpi",
+      "data": {
+        "Conversaciones con SKU (%)": 32.7,
+        "Conversión con SKU (%)": 3.02,
+        "Conversión sin SKU (%)": 3.56
+      },
+      "insight": "mencionar un SKU no correlaciona con más conversión — casi lo mismo con o sin, no es una señal fuerte de intención de compra por sí sola",
+      "fuente": "07_sku"
+    },
+    {
+      "id": "34",
+      "seccion": "Indicadores Comerciales",
+      "titulo": "Conversaciones por categoría comercial",
+      "tipo_slide": "grafico",
+      "tiene_grafico": true,
+      "tipo_grafico": "barra_horizontal",
+      "data": {
+        "Ventas": 21532,
+        "Autofinalizaciones": 16201,
+        "Atención al Cliente Internacional": 10142,
+        "Atención al Cliente": 6427,
+        "Redes Sociales": 6166,
+        "Información": 716,
+        "Venta Concretada": 427,
+        "En Seguimiento": 368,
+        "Venta No Concretada": 180,
+        "Atención / Postventa": 9,
+        "Derivado": 6,
+        "No Productivo": 1
+      },
+      "insight": "conversation_category tal cual la tipifica el sistema. OJO: 'postventa' tiene DOS señales distintas en este proyecto que NO son intercambiables — 'Atención / Postventa' acá es una categoría del sistema con solo 9 casos (el agente casi nunca la usa), mientras que fase='post_compra' (ver 11_fase_journey.json) es la taxonomía propia por texto y da 42% del total. Para 'conversaciones relacionadas con postventa' usar fase, no esta categoría.",
+      "fuente": "04_categoria_comercial"
+    },
+    {
+      "id": "35",
+      "seccion": "Indicadores Comerciales",
+      "titulo": "Conversión: venta concretada vs. pedido generado por bot",
+      "tipo_slide": "kpi_row",
+      "tiene_grafico": true,
+      "tipo_grafico": "kpi",
+      "data": {
+        "Venta concretada (%)": 3.38,
+        "Pedido generado por bot (%)": 1.79,
+        "Conversión ampliada (%)": 5.17,
+        "Sin venta / sin interés (%)": 1.06
+      },
+      "insight": "conversation_state es texto libre tipeado por el agente (138 valores distintos en junio, con variantes de mayúscula/espacio del mismo estado), y mezcla dos taxonomías: TEMA de la consulta ('WEB Stock y Precio', 'Autofinalizado por BOT', etc. — ~70% del total) y RESULTADO ('Venta concretada', 'Sin venta / Sin interés'). El agente solo marca el estado de resultado si se toma el trabajo de actualizarlo; una venta real puede quedar tipificada con el estado de tema con el que arrancó el chat. Por eso venta_concretada_pct es un PISO (subestima la conversión real), no el número exacto — requeriría cruzar con pedidos reales para saberlo.",
+      "fuente": "101_conversion"
+    },
+    {
+      "id": "36",
+      "seccion": "Indicadores Comerciales",
+      "titulo": "Venta concretada por país (%)",
+      "tipo_slide": "grafico",
+      "tiene_grafico": true,
+      "tipo_grafico": "barra_horizontal",
+      "data": {
+        "Paraguay": 5.2,
+        "Brasil": 0.01,
+        "Argentina": 0.11,
+        "España": 3.75,
+        "Bolivia": 4.82,
+        "Uruguay": 0.0,
+        "Otros": 1.31,
+        "Sin dato (canal sin teléfono)": 0.0
+      },
+      "insight": null,
+      "fuente": "101_conversion"
+    },
+    {
+      "id": "37",
+      "seccion": "Indicadores Comerciales",
+      "titulo": "Venta concretada por fase del journey (%)",
+      "tipo_slide": "grafico",
+      "tiene_grafico": true,
+      "tipo_grafico": "barra_horizontal",
+      "data": {
+        "en_proceso": 2.45,
+        "exploratorio": 0.69,
+        "indeterminado": 2.38,
+        "mixto": 2.62,
+        "post_compra": 5.89,
+        "pre_compra": 0.72
+      },
+      "insight": null,
+      "fuente": "101_conversion"
+    },
+    {
+      "id": "38",
+      "seccion": "Indicadores Comerciales",
+      "titulo": "Conversaciones potencialmente perdidas",
+      "tipo_slide": "kpi_row",
+      "tiene_grafico": true,
+      "tipo_grafico": "kpi",
+      "data": {
+        "Sin venta / sin interés": 658,
+        "Sin respuesta (abandono)": 760
+      },
+      "insight": null,
+      "fuente": "101_conversion + 01_resumen_ejecutivo"
+    },
+    {
+      "id": "39",
+      "seccion": "Indicadores Comerciales",
+      "titulo": "Segmento B2B (Nissei Empresas) vs. retail",
+      "tipo_slide": "kpi_row",
+      "tiene_grafico": true,
+      "tipo_grafico": "kpi",
+      "data": {
+        "Conversaciones B2B": 1613,
+        "% del total": 2.59,
+        "Venta concretada B2B (%)": 22.57,
+        "Venta concretada retail (%)": 2.87
+      },
+      "insight": "canal B2B/corporativo, detectado por el saludo 'Bienvenido a Nissei Empresas' del agente — equipo dedicado, aparte de retail",
+      "fuente": "11_segmento_b2b"
+    },
+    {
+      "id": "40",
+      "seccion": "Indicadores Comerciales",
+      "titulo": "Agentes del equipo B2B (top 10)",
+      "tipo_slide": "grafico",
+      "tiene_grafico": true,
+      "tipo_grafico": "barra_horizontal",
+      "data": {
+        "Ruth Rolón": 607,
+        "Matias Fleitas": 293,
+        "Sabrina Bogarin": 252,
+        "Arath Espínola": 197,
+        "Diego Vera": 134,
+        "Jorge Ortíz": 101,
+        "Jose Fernandez": 14,
+        "Leticia Arzamendia": 3,
+        "Gabriel Lopez": 2,
+        "Alejandra Martinez": 1
+      },
+      "insight": null,
+      "fuente": "11_segmento_b2b"
+    },
+    {
+      "id": "41",
+      "seccion": "Indicadores Operativos",
+      "titulo": "Tipo de envío / retiro preferido",
+      "tipo_slide": "grafico",
+      "tiene_grafico": true,
+      "tipo_grafico": "torta",
+      "data": {
+        "envio_domicilio": 1947,
+        "retiro_tienda": 241,
+        "retiro_elocker": 166
+      },
+      "insight": "extraído del texto real del bot ('Tipo de envío: ...' en la plantilla de confirmación de pedido) — solo están las conversaciones donde se llegó a esa plantilla, no todas",
+      "fuente": "09_tipo_envio"
+    },
+    {
+      "id": "42",
+      "seccion": "Indicadores Operativos",
+      "titulo": "Derivación interna por área",
+      "tipo_slide": "grafico",
+      "tiene_grafico": true,
+      "tipo_grafico": "barra_horizontal",
+      "data": {
+        "Ventas Online": 746,
+        "Atención al Cliente": 539,
+        "Admin. Ecommerce": 259,
+        "Atención al Cliente Internacional": 91,
+        "Nissei Empresas": 22,
+        "Social Media": 15,
+        "SPV JC": 8
+      },
+      "insight": "área interna a la que deriva el agente, extraído de 'Destino Cola: ...' en el texto del sistema — solo conversaciones derivadas explícitamente con ese formato",
+      "fuente": "10_destino_derivacion"
+    },
+    {
+      "id": "43",
+      "seccion": "Información para Insights",
+      "titulo": "Fuentes de tráfico",
+      "tipo_slide": "grafico",
+      "tiene_grafico": true,
+      "tipo_grafico": "barra_horizontal",
+      "data": {
+        "sin_referencia_web": 41395,
+        "nissei.com": 12836,
+        "comprasparaguai": 4501,
+        "ref_portugues": 3443
+      },
+      "insight": null,
+      "fuente": "16_fuentes_trafico"
+    },
+    {
+      "id": "44",
+      "seccion": "Información para Insights",
+      "titulo": "Abandono por fuente de tráfico (%)",
+      "tipo_slide": "grafico",
+      "tiene_grafico": true,
+      "tipo_grafico": "barra_horizontal",
+      "data": {
+        "comprasparaguai": 2.8,
+        "nissei.com": 0.3,
+        "ref_portugues": 3.4,
+        "sin_referencia_web": 1.2
+      },
+      "insight": null,
+      "fuente": "16_fuentes_trafico"
+    },
+    {
+      "id": "45",
+      "seccion": "Información para Insights",
+      "titulo": "Automatización: bot resuelve vs. escala a humano",
+      "tipo_slide": "grafico",
+      "tiene_grafico": true,
+      "tipo_grafico": "torta",
+      "data": {
+        "Resuelto sin escalar (%)": 30.3,
+        "Escalado a humano (%)": 69.7
+      },
+      "insight": null,
+      "fuente": "87_bot_vs_humano"
+    },
+    {
+      "id": "46",
+      "seccion": "Información para Insights",
+      "titulo": "Fricciones detectadas",
+      "tipo_slide": "kpi_row",
+      "tiene_grafico": true,
+      "tipo_grafico": "kpi",
+      "data": {
+        "Loop de menú (bot)": 931,
+        "Ignora referencia de producto": 6606,
+        "Nunca escaló a humano": 18824
+      },
+      "insight": "loop_menu: >=10 mensajes automáticos antes de un agente humano (la mediana normal del flujo de bot es 5, por eso NO se usa el umbral original de 3+ propuesto en taxonomias.yaml, que marcaba el 86% de los casos y no discrimina nada). ignora_producto: heurística de texto (SKU en el primer mensaje + primera respuesta humana corta que no lo menciona), no una detección semántica real.",
+      "fuente": "55_fricciones"
+    },
+    {
+      "id": "47",
+      "seccion": "Indicadores Comerciales",
+      "titulo": "Tiempo entre primer mensaje y confirmación de pedido",
+      "tipo_slide": "kpi_row",
+      "tiene_grafico": true,
+      "tipo_grafico": "kpi",
+      "data": {
+        "p50 (horas)": 1.1,
+        "p90 (horas)": 15.4,
+        "Conversaciones medidas": 2879
+      },
+      "insight": "mide DENTRO de la misma conversación (primer mensaje del cliente -> confirmación de pedido del bot/agente) — subestima el caso de un cliente que vuelve en otro chat días después a comprar",
+      "fuente": "102_proxy_pedidos"
+    },
+    {
+      "id": "48",
+      "seccion": "Indicadores Comerciales",
+      "titulo": "Match por teléfono: consulta → compra en otra conversación",
+      "tipo_slide": "kpi_row",
+      "tiene_grafico": true,
+      "tipo_grafico": "kpi",
+      "data": {
+        "Clientes con conversión posterior": 174,
+        "Tiempo promedio (horas)": 129.3
+      },
+      "insight": "clientes (por teléfono, solo WhatsApp) cuya primera conversación pre_compra fue seguida por OTRA conversación posterior marcada venta_concretada — el 'pedido' acá es una conversación tipificada así, no un registro de pedido real",
+      "fuente": "102_proxy_pedidos"
+    },
+    {
+      "id": "49",
+      "seccion": "Indicadores Comerciales",
+      "titulo": "Ticket promedio y revenue potencial perdido (proxy)",
+      "tipo_slide": "kpi_row",
+      "tiene_grafico": true,
+      "tipo_grafico": "kpi",
+      "data": {
+        "Ticket promedio detectado (Gs.)": 897022.0,
+        "Conversaciones con monto detectado": 2363,
+        "Revenue potencial perdido (Gs.)": 590240293.0
+      },
+      "insight": "ESTIMACIÓN GRUESA, no un cálculo de negocio: multiplica el ticket promedio detectado en texto por la cantidad de conversaciones sin_venta. No considera que muchas de esas conversaciones nunca iban a comprar igual (consultas informativas, etc.) — es un techo, no una proyección real.",
+      "fuente": "102_proxy_pedidos"
+    }
+  ],
+  "omitidas": [
+    {
+      "titulo": "Conversaciones abiertas y cerradas",
+      "motivo": "conversation_state no tiene ningún valor de abierto/cerrado (0 matches sobre 138 estados distintos) — no es un dato que este CSV registre"
+    }
+  ]
+}

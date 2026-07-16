@@ -1,0 +1,276 @@
+# config/taxonomias.yaml
+# Fuente única de verdad para TODAS las reglas de clasificación.
+# Se completa después de revisar out/muestra_para_taxonomia.json con un LLM
+# (o a mano). Una vez que la cobertura te convenza (ver output de 03_classify.py),
+# esto queda congelado — 03_classify.py lo aplica sobre el dataset completo
+# sin volver a necesitar un LLM.
+
+intencion:
+  pide_humano:
+    - "hablar con (un )?agente"
+    - "persona real"
+    - "operador"
+  envio_retiro:
+    - "env[ií]o"
+    - "retiro"
+    - "sucursal"
+  stock:
+    - "stock"
+    - "disponib"
+  pago:
+    - "transferencia"
+    - "tarjeta"
+    - "cuotas?"
+    - "pix"
+    - "forma(s)? de pago"
+    - "medios? de pago"
+    - "cart[aã]o"
+    - "parcelado"
+  precio:
+    - "precio"
+    - "pre[cç]o"
+    - "cu[aá]nto (cuesta|sale|vale|est[aá]n?)"
+    - "valor do"
+    - "qual( o)? valor"
+    - "quanto (t[aá]|custa|est[aá])"
+  estado_pedido:
+    - "estado de mi pedido"
+    - "duda sobre mi pedido"
+    - "pedido v[ií]a web"
+    - "#?\\d{6,}"
+  como_comprar:
+    - "c[oó]mo comprar"
+    - "quiero comprar"
+    - "ayuda para comprar"
+  consulta_producto:
+    - "disponib"
+    - "\\bdispon[eé]"
+    - "tem (estoque|dispon[ií]vel)"
+    - "gostaria de saber (mais|se)"
+    - "tienen (esto|este|esta|alguno)"
+    - "cu[aá]nto (est[aá]n?|sale|vale|cuesta)"
+    - "qual( o)? valor"
+  horarios:
+    - "horario"
+    - "hasta qu[eé] hora"
+    - "est[aá]n abiert"
+    - "abren hoy"
+    - "qual( o)? hor[aá]rio"
+    - "aberto (hoje|hoy)"
+    - "funcionamento"
+  entrega_delivery:
+    - "entrega"
+    - "delivery"
+    - "cu[aá]ndo (me )?lleg"
+    - "previs[aã]o de chegada"
+    - "quando chega"
+    - "retirar (mi|el) pedido"
+  garantia_reclamo:
+    - "garant[ií]a"
+    - "reclam"
+    - "no enciende"
+    - "no (carga|prende)"
+    - "n[aã]o (liga|carrega)"
+    - "troca"
+    - "devoluc"
+    - "falla"
+  servicio_tecnico:
+    - "servicio t[eé]cnico"
+    - "reparo"
+    - "reparaci[oó]n"
+  ubicacion:
+    - "ubicaci[oó]n"
+    - "direcci[oó]n"
+    - "onde fica"
+    - "localiza[cç][aã]o"
+  tiene_producto:
+    - "\\btem (o |esse|essa|esta|este|algum|a )"
+    - "vc[eê]s? tem"
+    - "ten[eé]s\\b"
+    - "\\btienes\\b"
+  cancelar_pedido:
+    - "cancelar( el)? pedido"
+  factura:
+    - "factura"
+    - "nota de cr[eé]dito"
+    - "nota fiscal"
+  # TODO: completar (color/variante, chip/bandas, etc.)
+  #       — sacar de la propuesta del LLM sobre la muestra real
+
+fase_journey:
+  pre_compra: [precio, stock, como_comprar, consulta_producto, horarios, ubicacion, tiene_producto]
+  en_proceso: [pago, envio_retiro, cancelar_pedido]
+  post_compra: [estado_pedido, entrega_delivery, garantia_reclamo, servicio_tecnico, factura]
+  # exploratorio / mixto / indeterminado se derivan por regla (no por keyword),
+  # ver 03_classify.py
+
+# categoría de producto por palabra clave — aproximado, NO es un catálogo real
+# (no tenemos tabla producto->categoría en este CSV). Complementa "marca" del
+# bloque de abajo: una conversación puede tener categoría Y marca a la vez
+# (ej. "celular" + "apple_iphone"). Ver out/agregados/06_categorias_producto.json.
+categoria_producto:
+  celular:
+    - "\\bcelular(es)?\\b"
+    - "\\bsmartphone\\b"
+    - "\\biphone\\b"
+    - "\\bgalaxy\\b"
+    - "\\bxiaomi\\b|\\bredmi\\b"
+  audio:
+    - "auricular"
+    - "aud[ií]fono"
+    - "parlante"
+    - "caixa de som"
+    - "\\bspeaker\\b"
+    - "fone de ouvido"
+    - "airpods"
+  television:
+    - "\\btv\\b"
+    - "televisor"
+    - "smart ?tv"
+  computacion:
+    - "notebook"
+    - "laptop"
+    - "computador"
+    - "\\bmonitor\\b"
+    - "\\bteclado\\b"
+    - "\\bmouse\\b"
+  gaming:
+    - "consola"
+    - "playstation"
+    - "\\bps5\\b|\\bps4\\b"
+    - "nintendo|switch"
+    - "\\bxbox\\b"
+    - "joystick|controle"
+  electrodomestico:
+    - "heladera|geladeira|refrigerador"
+    - "lavarropa"
+    - "microondas"
+    - "aspiradora"
+    - "licuadora"
+    - "cafetera"
+    - "freidora"
+  camara:
+    - "c[aá]mara"
+    - "filmadora"
+    - "gopro"
+  reloj:
+    - "smartwatch"
+    - "reloj intelig"
+    - "rel[oó]gio"
+  perfumeria:
+    - "perfume"
+    - "colonia"
+    - "fragancia"
+  accesorios:
+    - "cargador"
+    - "cable usb"
+    - "\\bfunda\\b"
+    - "power ?bank"
+    - "bateria externa|bater[ií]a port[aá]til"
+
+fuente_trafico:
+  nissei.com: "llego desde nissei\\.com"
+  comprasparaguai: "venho (atrav[eé]s|através) do compras paragua[iy]|compras paragua[iy]"
+  ref_portugues: "gostaria de saber (mais sobre o produto|se)"
+  # default si no matchea ninguno: sin_referencia_web
+
+friccion:
+  ignora_producto:
+    descripcion: "cliente trae ref. de producto y el agente responde genérico"
+    # esta regla NO es solo keyword — necesita comparar si el primer mensaje
+    # tiene un SKU/producto Y si la primera respuesta del agente lo menciona.
+    # Implementar como función en 03_classify.py, no como regex simple.
+  loop_menu:
+    descripcion: "3+ mensajes automatic=1 antes del primer mensaje de agente humano"
+
+competencia:
+  - "mega electr[oó]nicos"
+  - "amazon"
+  - "mercado ?libre"
+  - "aliexpress"
+  - "cellshop"
+  # TODO: completar con marcas locales relevantes
+
+# marca mencionada en el texto del cliente — para deep-dive de producto y cross-sell.
+# NO reemplaza un catálogo real de SKU/modelo (no tenemos esa tabla en este CSV),
+# es solo detección de marca a nivel texto.
+marca:
+  apple_iphone: "iphone|\\bapple\\b|macbook|ipad|airpods|airtag"
+  samsung: "samsung|galaxy"
+  xiaomi: "xiaomi|redmi|poco\\b"
+  sony: "\\bsony\\b|bravia|playstation|\\bps5\\b"
+  jbl: "\\bjbl\\b"
+  hp: "\\bhp\\b"
+  casio: "casio"
+  haylou: "haylou"
+  lenovo: "lenovo"
+  motorola: "motorola|moto edge|moto g"
+  nintendo: "nintendo|switch"
+  canon: "canon"
+  xion: "\\bxion\\b"
+  dji: "\\bdji\\b"
+  garmin: "garmin"
+
+# reclamos de experiencia sobre un producto/servicio ya adquirido (post-venta).
+# separado de problema_tecnico (fallas de la web/app/checkout, no del producto físico).
+reclamo_cx:
+  no_funciona:
+    - "no (me )?(funciona|anda)\\b"
+    - "no enciende"
+    - "no (carga|prende)\\b"
+    - "n[aã]o (liga|carrega|funciona)"
+    - "dej[oó] de funcionar"
+  producto_defectuoso:
+    - "defecto"
+    - "roto"
+    - "mal estado"
+    - "no sirve"
+    - "viene fallando"
+    - "trincou"
+  demora_reparacion:
+    - "servicio t[eé]cnico"
+    - "reparaci[oó]n"
+    - "no (hay|tengo) retorno"
+    - "sin retorno"
+  entrega_incompleta:
+    - "solo (me )?lleg[oó]"
+    - "falt(a|ó) (un|producto)"
+    - "recib[ií] solo"
+  cambio_devolucion:
+    - "cambio"
+    - "devoluc"
+    - "nota de cr[eé]dito"
+    - "troca"
+
+# problemas técnicos de la plataforma (web/app/checkout) — reportar aparte de
+# reclamo_cx porque el volumen es mucho menor y la causa es distinta (bug, no producto).
+problema_tecnico:
+  - "no puedo (comprar|pagar|ingresar|acceder)"
+  - "error al (pagar|comprar)"
+  - "no (me )?carga (la )?(p[aá]gina|web|app|sitio)"
+  - "no funciona (la web|la app|el sitio|la p[aá]gina)"
+  - "se (cerr[oó]|cuelga) la app"
+  - "problema (con|en) la (web|p[aá]gina|app)"
+
+# el agente pide una reseña de Google — se aplica sobre el texto del AGENTE,
+# no del cliente (ver 03_classify.py, usa columna aparte).
+solicitud_resena:
+  - "rese[ñn]a"
+
+# reacción del cliente al pedido de reseña, sobre el primer mensaje de cliente
+# posterior al pedido dentro de la misma conversación.
+reaccion_resena:
+  acepto_confirmo:
+    - "listo"
+    - "ya (deje|puse|hice)"
+    - "hecho"
+    - "ya est[aá]"
+    - "feito"
+  agradecio:
+    - "gracias"
+    - "obrigad[oa]"
+  rechazo:
+    - "no puedo"
+    - "no tengo tiempo"
+    - "despu[eé]s"
+    - "n[aã]o (posso|consigo)"

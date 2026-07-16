@@ -1,0 +1,21 @@
+{
+  "top_marcas": {
+    "apple_iphone": 6275,
+    "xiaomi": 3384,
+    "samsung": 1876,
+    "xion": 1011,
+    "sony": 922,
+    "jbl": 745,
+    "hp": 558,
+    "lenovo": 447,
+    "canon": 426,
+    "garmin": 389,
+    "haylou": 383,
+    "dji": 324,
+    "casio": 255,
+    "motorola": 224,
+    "nintendo": 190
+  },
+  "conversaciones_2plus_marcas_pct": 1.0,
+  "nota": "cross-sell aproximado por co-mención de marcas en el mismo texto, no hay catálogo de categorías de producto en este CSV"
+}

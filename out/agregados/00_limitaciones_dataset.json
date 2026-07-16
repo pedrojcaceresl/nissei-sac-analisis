@@ -1,0 +1,10 @@
+{
+  "nota": "chats-junio.csv es la ÚNICA fuente disponible. Estas secciones del prompt reconstruido requieren datos que no están en este CSV y NO se calculan (para no inventar números):",
+  "cruce_chats_pedidos_reales": "resuelto parcialmente: conversation_state trae la clasificación de venta concretada hecha por el propio agente (ver 101_conversion.json) — no requiere tabla de pedidos aparte.",
+  "tiempo_conversacion_a_pedido": "resuelto como PROXY en 102_proxy_pedidos.json (tiempo_primera_conversacion_a_pedido) — mide dentro de la misma conversación, no cruza con un sistema de pedidos real que no existe en este CSV.",
+  "match_telefono_con_pedidos": "resuelto como PROXY en 102_proxy_pedidos.json (match_telefono_pre_compra_a_venta) — usa venta_concretada de una conversación posterior del mismo teléfono como sustituto de 'pedido real', no un cruce contra un sistema de pedidos.",
+  "revenue_perdido": "resuelto como ESTIMACIÓN GRUESA en 102_proxy_pedidos.json (revenue_potencial_perdido_proxy), usando el monto que el propio bot menciona en el texto ('Monto total: Gs. NNN') cuando aparece — no es el ticket promedio real del negocio, y la fórmula asume que toda conversación sin_venta era una venta perdida, lo cual sobreestima.",
+  "productos_categorias_por_keyword": "resuelto por aproximación de texto en 06_categorias_producto.json y 93b_marcas_cross_sell.json (celular, audio, tv, gaming, etc.) — sigue sin ser un catálogo real producto->categoría, es detección de palabra clave sobre el texto del cliente.",
+  "deep_dive_celulares_por_modelo": "resuelto: 08_productos_consultados.json extrae el nombre real de producto (modelo, color, capacidad) del texto del bot cuando responde una consulta de stock — no requiere catálogo aparte porque el bot ya lo trae en su respuesta. Cubre solo las conversaciones donde el bot llegó a identificar un producto puntual.",
+  "conversaciones_abiertas_cerradas": "sigue sin resolver: conversation_state no tiene ningún valor de abierto/cerrado en los 138 estados distintos de junio — no es un dato que este CSV registre, y no hay señal de texto confiable para inferirlo tampoco."
+}

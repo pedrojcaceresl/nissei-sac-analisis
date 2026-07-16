@@ -1,0 +1,52 @@
+{
+  "hallazgos": [
+    {
+      "titulo": "Un tercio del volumen es comercial",
+      "texto": "21.532 conversaciones (34,6% del total) están tipificadas como categoría 'Ventas', más 427 explícitamente 'Venta Concretada' y 180 'Venta No Concretada'. El resto se reparte entre autofinalizaciones 100% bot (16.201, 26,1%) y atención al cliente doméstica + internacional (16.569, 26,6%).",
+      "fuente": "04_categoria_comercial"
+    },
+    {
+      "titulo": "Paraguay concentra volumen, no abandono",
+      "texto": "Paraguay es el 64,5% del volumen (40.130 conv.) y tiene el abandono más bajo de todos los países (0,0%, 5 casos). El abandono más alto es Uruguay (7,0%) y Brasil (3,9%) — el país con más tráfico no es el que peor atiende. Ojo: la base de Uruguay es chica (57 conversaciones), así que ese 7% hay que leerlo con cautela.",
+      "fuente": "02_clientes_abandono_por_pais",
+      "color": "FF6B4A"
+    },
+    {
+      "titulo": "Horario crítico: pico a las 16h, valle a las 17h",
+      "texto": "El pico de demanda es 16h (9.291 conv.) y 15h (8.270), pero cae a 1.901 a las 17h antes de un segundo pico a las 19h (6.695) — un patrón en forma de 'W' que sugiere revisar la dotación de agentes en ese cambio de turno. 92,6% de las conversaciones caen dentro del horario hábil asumido (8-22h, supuesto no confirmado con el negocio).",
+      "fuente": "05_distribucion_horaria"
+    },
+    {
+      "titulo": "'Cómo comprar' es el motivo #1 de contacto",
+      "texto": "24.290 conversaciones (39% del total) preguntan cómo comprar — típicamente proceso, no producto, con alto potencial de resolverse con un flujo de bot mejor guiado o un FAQ visible. El 30,3% de las conversaciones ya se resuelve 100% con bot sin escalar a un humano.",
+      "fuente": "03_motivos_contacto + 87_bot_vs_humano"
+    },
+    {
+      "titulo": "La fricción es post-venta física, no técnica",
+      "texto": "571 conversaciones son cambios/devoluciones de producto, contra solo 76 (0,1% del total) por errores técnicos de la plataforma (checkout roto, web caída, etc.). El problema del cliente es mayormente con el producto entregado, no con el sitio.",
+      "fuente": "60_reclamos_cx + 64_problemas_tecnicos"
+    },
+    {
+      "titulo": "Conversión: al menos 3,38%, con techo de 5,17%",
+      "texto": "2.103 conversaciones (3,38%) están confirmadas como 'Venta concretada' por el agente — es un PISO, no el número real, porque conversation_state es texto libre y el agente no siempre retipifica el estado. Sumando el flujo 100% bot de pedido+pago sin retipificar (1.113 conv., estado 'Pagos uso Exclusivo ECOMMERCE'), la conversión ampliada llega a 5,17%.",
+      "fuente": "101_conversion",
+      "color": "2DD9C4"
+    },
+    {
+      "titulo": "El segmento B2B convierte 8 veces más que retail",
+      "texto": "El canal 'Nissei Empresas' (detectado por el saludo del agente) es apenas 2,6% del volumen (1.613 conv.), atendido por un equipo dedicado de 6 agentes. Su conversión confirmada es 22,57%, contra 2,87% en retail — casi 8 veces más. Es un segmento chico en volumen pero con una tasa de cierre muy superior al resto.",
+      "fuente": "11_segmento_b2b",
+      "color": "2DD9C4"
+    },
+    {
+      "titulo": "Envío a domicilio domina sobre retiro en tienda",
+      "texto": "De las conversaciones donde se identificó el tipo de envío elegido (2.354, 3,8% del total — solo las que llegaron a la plantilla de confirmación de pedido), 82,7% eligió envío a domicilio, 10,2% retiro en tienda y 7,1% retiro por eLocker. Es una lectura parcial (solo un pedido de cada ~26 conversaciones llega a esa plantilla), no la preferencia de todos los clientes.",
+      "fuente": "09_tipo_envio"
+    },
+    {
+      "titulo": "1 de cada 4 clientes de WhatsApp vuelve a escribir",
+      "texto": "25,3% de los clientes de WhatsApp (10.734 de los 42.499 con teléfono real) tuvieron 2 o más conversaciones en el mes. Este dato solo cubre WhatsApp — Instagram/Facebook no tienen teléfono en id_channel para agruparlos por cliente.",
+      "fuente": "98_journey_recurrente"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "nota": "SLA = Service Level Agreement — acá mide el tiempo hasta la primera respuesta al cliente, en minutos. 'hábil' asume horario 8-22h todos los días (supuesto, no confirmado con el negocio) y solo aplica a conversaciones escaladas a un agente humano; 'bruto' es sin ese filtro.",
+  "global": {
+    "bruto": {
+      "p50_min": 3.6,
+      "p90_min": 58.0
+    },
+    "habil": {
+      "p50_min": 9.3,
+      "p90_min": 153.5
+    },
+    "tiempo_resolucion": {
+      "p50_min": 11.4,
+      "p90_min": 106.7
+    }
+  },
+  "por_pais": {
+    "bruto": {
+      "Argentina": {
+        "p50_min": 9.1,
+        "p90_min": 105.1
+      },
+      "Bolivia": {
+        "p50_min": 7.9,
+        "p90_min": 124.1
+      },
+      "Brasil": {
+        "p50_min": 4.7,
+        "p90_min": 104.9
+      },
+      "España": {
+        "p50_min": 12.3,
+        "p90_min": 80.8
+      },
+      "Otros": {
+        "p50_min": 2.6,
+        "p90_min": 94.6
+      },
+      "Paraguay": {
+        "p50_min": 3.5,
+        "p90_min": 36.8
+      },
+      "Sin dato (canal sin teléfono)": {
+        "p50_min": 1.6,
+        "p90_min": 24.9
+      },
+      "Uruguay": {
+        "p50_min": 1.6,
+        "p90_min": 85.8
+      }
+    },
+    "habil": {
+      "Argentina": {
+        "p50_min": 26.6,
+        "p90_min": 188.5
+      },
+      "Bolivia": {
+        "p50_min": 14.1,
+        "p90_min": 156.3
+      },
+      "Brasil": {
+        "p50_min": 28.8,
+        "p90_min": 227.3
+      },
+      "España": {
+        "p50_min": 28.4,
+        "p90_min": 160.3
+      },
+      "Otros": {
+        "p50_min": 27.8,
+        "p90_min": 203.4
+      },
+      "Paraguay": {
+        "p50_min": 7.0,
+        "p90_min": 124.3
+      },
+      "Sin dato (canal sin teléfono)": {
+        "p50_min": 2.3,
+        "p90_min": 212.9
+      },
+      "Uruguay": {
+        "p50_min": 35.2,
+        "p90_min": 112.1
+      }
+    }
+  },
+  "pct_bajo_15min_bruto": 72.6
+}

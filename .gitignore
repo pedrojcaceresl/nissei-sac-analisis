@@ -1,0 +1,24 @@
+# entornos y dependencias — se recrean con pip/npm install (ver README.md)
+.venv/
+node_modules/
+
+# datos crudos de origen — información real de clientes de Nissei, nunca a git
+input/
+
+# datos intermedios derivados del crudo — mismo problema, texto real de conversaciones
+data/
+
+# exploración ad-hoc: cachea el crudo completo + cita ~45 conversaciones reales textuales
+out/exploracion/
+
+# capturas/PDF de QA visual — regenerables (ver README.md sección "Verificación visual"), no son fuente
+out/presentacion/preview/
+out/presentacion/*.pdf
+
+# salidas del enfoque viejo (superado) — tiene mensajes de clientes sin agregar
+archive/out_legacy/
+
+# sistema
+.DS_Store
+__pycache__/
+*.pyc

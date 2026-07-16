@@ -1,0 +1,67 @@
+{
+  "global": {
+    "cambio_devolucion": 571,
+    "no_funciona": 238,
+    "demora_reparacion": 208,
+    "producto_defectuoso": 85,
+    "entrega_incompleta": 58
+  },
+  "por_pais": {
+    "Paraguay": {
+      "cambio_devolucion": 357.0,
+      "demora_reparacion": 191.0,
+      "entrega_incompleta": 54.0,
+      "no_funciona": 188.0,
+      "producto_defectuoso": 73.0
+    },
+    "Brasil": {
+      "cambio_devolucion": 164.0,
+      "demora_reparacion": 4.0,
+      "entrega_incompleta": 1.0,
+      "no_funciona": 28.0,
+      "producto_defectuoso": 8.0
+    },
+    "Argentina": {
+      "cambio_devolucion": 23.0,
+      "demora_reparacion": 10.0,
+      "entrega_incompleta": 0.0,
+      "no_funciona": 15.0,
+      "producto_defectuoso": 3.0
+    },
+    "España": {
+      "cambio_devolucion": 0.0,
+      "demora_reparacion": 0.0,
+      "entrega_incompleta": 0.0,
+      "no_funciona": 0.0,
+      "producto_defectuoso": 1.0
+    },
+    "Bolivia": {
+      "cambio_devolucion": 1.0,
+      "demora_reparacion": 0.0,
+      "entrega_incompleta": 0.0,
+      "no_funciona": 0.0,
+      "producto_defectuoso": 0.0
+    },
+    "Uruguay": {
+      "cambio_devolucion": null,
+      "demora_reparacion": null,
+      "entrega_incompleta": null,
+      "no_funciona": null,
+      "producto_defectuoso": null
+    },
+    "Otros": {
+      "cambio_devolucion": 9.0,
+      "demora_reparacion": 3.0,
+      "entrega_incompleta": 3.0,
+      "no_funciona": 2.0,
+      "producto_defectuoso": 0.0
+    },
+    "Sin dato (canal sin teléfono)": {
+      "cambio_devolucion": 17.0,
+      "demora_reparacion": 0.0,
+      "entrega_incompleta": 0.0,
+      "no_funciona": 5.0,
+      "producto_defectuoso": 0.0
+    }
+  }
+}

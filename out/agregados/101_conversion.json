@@ -1,0 +1,41 @@
+{
+  "nota": "venta_concretada/sin_venta vienen de conversation_state, tipificado por el propio agente — no son un proxy de texto. Se probó un proxy por regex (número de pedido / datos de transferencia en el texto) y se descartó: solo coincidía con el 33% de las conversaciones marcadas como venta concretada por el sistema.",
+  "advertencia_piso_no_techo": "conversation_state es texto libre tipeado por el agente (138 valores distintos en junio, con variantes de mayúscula/espacio del mismo estado), y mezcla dos taxonomías: TEMA de la consulta ('WEB Stock y Precio', 'Autofinalizado por BOT', etc. — ~70% del total) y RESULTADO ('Venta concretada', 'Sin venta / Sin interés'). El agente solo marca el estado de resultado si se toma el trabajo de actualizarlo; una venta real puede quedar tipificada con el estado de tema con el que arrancó el chat. Por eso venta_concretada_pct es un PISO (subestima la conversión real), no el número exacto — requeriría cruzar con pedidos reales para saberlo.",
+  "venta_concretada": {
+    "conversaciones": 2103,
+    "pct": 3.38
+  },
+  "pedido_generado_bot": {
+    "conversaciones": 1113,
+    "pct": 1.79,
+    "nota": "estado='Pagos uso Exclusivo ECOMMERCE' — flujo 100% bot: el pedido se crea y se envía seguimiento de pago por WhatsApp ('Hemos recibido tu pedido N.º...' + datos de transferencia) SIN que un agente lo retipifique como Venta concretada después (651/1.113 nunca escalan a un humano). Es un pedido generado, no necesariamente pagado/confirmado — puede caerse si el cliente no manda el comprobante. Se reporta aparte, sin sumarlo en el 'piso' oficial de venta_concretada."
+  },
+  "conversion_ampliada_venta_o_pedido_bot": {
+    "conversaciones": 3216,
+    "pct": 5.17,
+    "nota": "unión de venta_concretada + pedido_generado_bot — techo más realista, pero pedido_generado_bot no confirma pago completo"
+  },
+  "sin_venta": {
+    "conversaciones": 658,
+    "pct": 1.06
+  },
+  "venta_concretada_por_pais": {
+    "Paraguay": 5.2,
+    "Brasil": 0.01,
+    "Argentina": 0.11,
+    "España": 3.75,
+    "Bolivia": 4.82,
+    "Uruguay": 0.0,
+    "Otros": 1.31,
+    "Sin dato (canal sin teléfono)": 0.0
+  },
+  "venta_concretada_por_pais_advertencia": "el flujo de pedido_generado_bot (Pagos uso Exclusivo ECOMMERCE) tiene 0 casos fuera de Paraguay — la plantilla de pago es una transferencia bancaria en guaraníes con RUC paraguayo, específica del sistema local. El desglose por país de venta_concretada NO es comparable entre países: solo mide bien Paraguay, porque el resto de los países probablemente confirma pago por un canal/sistema que no pasa por este bot de WhatsApp.",
+  "venta_concretada_por_fase": {
+    "en_proceso": 2.45,
+    "exploratorio": 0.69,
+    "indeterminado": 2.38,
+    "mixto": 2.62,
+    "post_compra": 5.89,
+    "pre_compra": 0.72
+  }
+}

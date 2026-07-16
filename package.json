@@ -1,0 +1,19 @@
+{
+  "name": "nissei-sac-analisis",
+  "version": "1.0.0",
+  "description": "Generador del deck de indicadores (paso final del pipeline) — ver README.md",
+  "main": "deck/build_deck.js",
+  "scripts": {
+    "pipeline": "node run.js",
+    "build-deck": "node deck/build_deck.js",
+    "build-html": "node deck/build_html.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "pptxgenjs": "^4.0.1"
+  }
+}

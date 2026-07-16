@@ -1,0 +1,44 @@
+{
+  "nota": "categoría aproximada por palabra clave sobre texto_cliente (config/taxonomias.yaml:categoria_producto) — no hay catálogo real producto->categoría en este CSV",
+  "top_categorias": {
+    "celular": 9512,
+    "computacion": 3402,
+    "audio": 2325,
+    "television": 1951,
+    "perfumeria": 1514,
+    "reloj": 1060,
+    "camara": 1030,
+    "accesorios": 914,
+    "gaming": 877,
+    "electrodomestico": 855
+  },
+  "conversion_por_categoria_pct": {
+    "accesorios": 9.08,
+    "audio": 7.18,
+    "computacion": 6.47,
+    "electrodomestico": 6.2,
+    "television": 6.05,
+    "reloj": 5.38,
+    "camara": 4.17,
+    "gaming": 3.88,
+    "celular": 3.52,
+    "perfumeria": 2.91
+  },
+  "conversion_por_marca_pct": {
+    "haylou": 10.44,
+    "xion": 7.91,
+    "casio": 7.06,
+    "jbl": 6.71,
+    "lenovo": 6.04,
+    "xiaomi": 5.59,
+    "nintendo": 5.26,
+    "hp": 5.2,
+    "samsung": 3.62,
+    "sony": 3.47,
+    "canon": 3.29,
+    "motorola": 3.12,
+    "dji": 1.23,
+    "apple_iphone": 1.13,
+    "garmin": 0.51
+  }
+}

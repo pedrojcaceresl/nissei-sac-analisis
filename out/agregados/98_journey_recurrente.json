@@ -1,0 +1,22 @@
+{
+  "advertencia": "solo cubre WhatsApp (telefono real) — instagram/facebook no tienen teléfono en id_channel y quedan fuera de este agrupado, ver 01_resumen_ejecutivo.clientes_unicos_metodologia",
+  "clientes_2plus_conversaciones": 10734,
+  "pct_clientes_recurrentes": 25.3,
+  "matriz_transicion_fase": {
+    "indeterminado->nan": 3738,
+    "post_compra->post_compra": 2985,
+    "post_compra->nan": 2949,
+    "pre_compra->nan": 2580,
+    "post_compra->indeterminado": 2455,
+    "indeterminado->indeterminado": 1518,
+    "pre_compra->pre_compra": 1485,
+    "post_compra->pre_compra": 1243,
+    "pre_compra->indeterminado": 1159,
+    "indeterminado->post_compra": 1100,
+    "indeterminado->pre_compra": 749,
+    "pre_compra->post_compra": 709,
+    "mixto->nan": 558,
+    "exploratorio->nan": 478,
+    "en_proceso->nan": 431
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "nota": "Todo lo de acá abajo es un PROXY calculado sin tabla de pedidos real (no existe en este CSV) — usa señales de texto/timestamp dentro de las mismas conversaciones. Donde el prompt original pedía un cruce con pedidos reales, esto es lo más cerca que se puede llegar solo con el chat. No reemplaza un cruce real por número de pedido.",
+  "ticket_promedio_detectado": {
+    "monto_gs": 897022.0,
+    "conversaciones_con_monto_detectado": 2363,
+    "nota": "extraído del texto real del bot ('Monto total: Gs. NNN') cuando aparece — NO es el ticket promedio real del negocio, es el promedio de los montos que SÍ se mencionaron en el chat"
+  },
+  "tiempo_primera_conversacion_a_pedido": {
+    "p50_horas": 1.1,
+    "p90_horas": 15.4,
+    "conversaciones_medidas": 2879,
+    "nota": "mide DENTRO de la misma conversación (primer mensaje del cliente -> confirmación de pedido del bot/agente) — subestima el caso de un cliente que vuelve en otro chat días después a comprar"
+  },
+  "match_telefono_pre_compra_a_venta": {
+    "clientes_con_conversion_posterior": 174,
+    "tiempo_promedio_horas": 129.3,
+    "nota": "clientes (por teléfono, solo WhatsApp) cuya primera conversación pre_compra fue seguida por OTRA conversación posterior marcada venta_concretada — el 'pedido' acá es una conversación tipificada así, no un registro de pedido real"
+  },
+  "revenue_potencial_perdido_proxy": {
+    "monto_gs": 590240293.0,
+    "formula": "ticket_promedio_detectado * conversaciones_sin_venta",
+    "nota": "ESTIMACIÓN GRUESA, no un cálculo de negocio: multiplica el ticket promedio detectado en texto por la cantidad de conversaciones sin_venta. No considera que muchas de esas conversaciones nunca iban a comprar igual (consultas informativas, etc.) — es un techo, no una proyección real."
+  }
+}

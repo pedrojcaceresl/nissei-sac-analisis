@@ -1,0 +1,29 @@
+{
+  "conversaciones_con_pedido": 3860,
+  "pct_del_total": 6.2,
+  "ranking_agentes_top15": {
+    "Marian Aluan": 40.6,
+    "Francieli Pino": 39.9,
+    "Montserrat Garcia": 33.3,
+    "Gabriel Lopez": 32.5,
+    "Alejandro Olivera": 31.5,
+    "Andres Duarte": 31.2,
+    "Liz Villamayor": 18.4,
+    "Nathalia Saldivar": 14.2,
+    "Alicia Diaz": 13.3,
+    "Kevin Carballo": 12.7,
+    "Lucas Aguirre": 12.4,
+    "Rody Bogado": 9.3,
+    "Alejandra Martinez": 8.2,
+    "Andrea Sanabria": 7.2,
+    "Juan Torales": 3.7
+  },
+  "funnel_reaccion": {
+    "no_aplica": 58315,
+    "otra_respuesta": 1904,
+    "silencio": 1841,
+    "agradecio": 80,
+    "acepto_confirmo": 33,
+    "rechazo": 2
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "por_fuente": {
+    "sin_referencia_web": 41395,
+    "nissei.com": 12836,
+    "comprasparaguai": 4501,
+    "ref_portugues": 3443
+  },
+  "abandono_por_fuente_pct": {
+    "comprasparaguai": 2.8,
+    "nissei.com": 0.3,
+    "ref_portugues": 3.4,
+    "sin_referencia_web": 1.2
+  }
+}

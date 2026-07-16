@@ -1,0 +1,5494 @@
+{
+  "nota": "catálogo COMPLETO de 1372 modelos — el mismo vocabulario que usa 03_classify.py para detectar menciones en lenguaje natural del cliente (construir_vocabulario_y_regex). Se construye a partir de nombres de producto que Nissei ya cotizó en este dataset (mínimo 3 menciones para entrar al vocabulario), no es un catálogo externo ni inventado.",
+  "total_modelos": 1372,
+  "modelos": {
+    "Apple iPhone 17 Pro Max": {
+      "veces_nombrado_por_agente": 843,
+      "veces_mencionado_por_cliente": 1217
+    },
+    "Apple iPhone 17 Pro": {
+      "veces_nombrado_por_agente": 555,
+      "veces_mencionado_por_cliente": 596
+    },
+    "Apple iPhone 17": {
+      "veces_nombrado_por_agente": 379,
+      "veces_mencionado_por_cliente": 404
+    },
+    "Xiaomi Poco X8 Pro Max": {
+      "veces_nombrado_por_agente": 167,
+      "veces_mencionado_por_cliente": 177
+    },
+    "Apple iPhone 17 Pro Max MFYN4BE/A": {
+      "veces_nombrado_por_agente": 248,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Xiaomi Poco X8 Pro": {
+      "veces_nombrado_por_agente": 110,
+      "veces_mencionado_por_cliente": 137
+    },
+    "Apple iPhone 15": {
+      "veces_nombrado_por_agente": 107,
+      "veces_mencionado_por_cliente": 113
+    },
+    "Samsung Galaxy S26 Ultra SM": {
+      "veces_nombrado_por_agente": 107,
+      "veces_mencionado_por_cliente": 111
+    },
+    "Apple iPhone 16": {
+      "veces_nombrado_por_agente": 93,
+      "veces_mencionado_por_cliente": 105
+    },
+    "Auricular Xiaomi Redmi Buds 6 Play": {
+      "veces_nombrado_por_agente": 81,
+      "veces_mencionado_por_cliente": 91
+    },
+    "Reloj Smartwatch Xion X-WATCH55": {
+      "veces_nombrado_por_agente": 81,
+      "veces_mencionado_por_cliente": 91
+    },
+    "Samsung Galaxy A56 SM": {
+      "veces_nombrado_por_agente": 71,
+      "veces_mencionado_por_cliente": 81
+    },
+    "Apple iPhone 16e": {
+      "veces_nombrado_por_agente": 72,
+      "veces_mencionado_por_cliente": 78
+    },
+    "Samsung Galaxy S25 Ultra SM": {
+      "veces_nombrado_por_agente": 63,
+      "veces_mencionado_por_cliente": 76
+    },
+    "Antena para TV Digital Satellite A-NT76": {
+      "veces_nombrado_por_agente": 64,
+      "veces_mencionado_por_cliente": 71
+    },
+    "Xiaomi Redmi Note 15 Pro": {
+      "veces_nombrado_por_agente": 53,
+      "veces_mencionado_por_cliente": 79
+    },
+    "Auricular JBL": {
+      "veces_nombrado_por_agente": 37,
+      "veces_mencionado_por_cliente": 87
+    },
+    "Samsung Galaxy A57 SM": {
+      "veces_nombrado_por_agente": 50,
+      "veces_mencionado_por_cliente": 55
+    },
+    "Reafirmante Celimax The Vita-A Retinal Shot Tightening Booster": {
+      "veces_nombrado_por_agente": 50,
+      "veces_mencionado_por_cliente": 53
+    },
+    "Xiaomi Redmi Note 15": {
+      "veces_nombrado_por_agente": 43,
+      "veces_mencionado_por_cliente": 57
+    },
+    "Apple iPhone 15 Pro Max": {
+      "veces_nombrado_por_agente": 47,
+      "veces_mencionado_por_cliente": 48
+    },
+    "Speaker Portátil JBL Grip": {
+      "veces_nombrado_por_agente": 42,
+      "veces_mencionado_por_cliente": 48
+    },
+    "Reloj Smartwatch Xiaomi Smart Band 9 Active": {
+      "veces_nombrado_por_agente": 39,
+      "veces_mencionado_por_cliente": 47
+    },
+    "Samsung Galaxy S25 FE SM": {
+      "veces_nombrado_por_agente": 37,
+      "veces_mencionado_por_cliente": 47
+    },
+    "Auricular Haylou Airfree OW03": {
+      "veces_nombrado_por_agente": 39,
+      "veces_mencionado_por_cliente": 44
+    },
+    "Auricular Inalámbrico Xion XI": {
+      "veces_nombrado_por_agente": 35,
+      "veces_mencionado_por_cliente": 45
+    },
+    "Speaker Xion XI-XT41 TWS": {
+      "veces_nombrado_por_agente": 37,
+      "veces_mencionado_por_cliente": 40
+    },
+    "Auricular JBL Tune": {
+      "veces_nombrado_por_agente": 27,
+      "veces_mencionado_por_cliente": 49
+    },
+    "Álbum Panini Copa Mundial Fifa 2026": {
+      "veces_nombrado_por_agente": 37,
+      "veces_mencionado_por_cliente": 38
+    },
+    "Xiaomi Redmi 15C": {
+      "veces_nombrado_por_agente": 34,
+      "veces_mencionado_por_cliente": 41
+    },
+    "Cámara Mini Espía Satellite A-W08 360° Wi-Fi": {
+      "veces_nombrado_por_agente": 37,
+      "veces_mencionado_por_cliente": 37
+    },
+    "Sticker Panini Copa Mundial Fifa 2026": {
+      "veces_nombrado_por_agente": 39,
+      "veces_mencionado_por_cliente": 33
+    },
+    "Blackview": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 66
+    },
+    "Tablet Xiaomi Redmi Pad 2 11\" Wi-Fi": {
+      "veces_nombrado_por_agente": 32,
+      "veces_mencionado_por_cliente": 36
+    },
+    "Xiaomi Poco F8 Ultra": {
+      "veces_nombrado_por_agente": 30,
+      "veces_mencionado_por_cliente": 35
+    },
+    "Kit Perfume Lattafa Yara Collection EDP": {
+      "veces_nombrado_por_agente": 30,
+      "veces_mencionado_por_cliente": 34
+    },
+    "Mouse Logitech": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 60
+    },
+    "Auricular JBL Wave Beam 2 ANC": {
+      "veces_nombrado_por_agente": 29,
+      "veces_mencionado_por_cliente": 33
+    },
+    "Xiaomi 17 Ultra": {
+      "veces_nombrado_por_agente": 20,
+      "veces_mencionado_por_cliente": 42
+    },
+    "Media Player Xiaomi Mi TV Box S 3da Gen 4K UHD": {
+      "veces_nombrado_por_agente": 41,
+      "veces_mencionado_por_cliente": 19
+    },
+    "Reloj Smartwatch Blackview R50": {
+      "veces_nombrado_por_agente": 28,
+      "veces_mencionado_por_cliente": 31
+    },
+    "Apple iPhone 17e": {
+      "veces_nombrado_por_agente": 27,
+      "veces_mencionado_por_cliente": 32
+    },
+    "Samsung Galaxy S26 SM": {
+      "veces_nombrado_por_agente": 26,
+      "veces_mencionado_por_cliente": 31
+    },
+    "Auricular Xion XI": {
+      "veces_nombrado_por_agente": 16,
+      "veces_mencionado_por_cliente": 41
+    },
+    "Reloj Smartwatch Haylou Solar Pro LS18": {
+      "veces_nombrado_por_agente": 26,
+      "veces_mencionado_por_cliente": 29
+    },
+    "Control Inalámbrico Sony Playstation DualSense para PS5": {
+      "veces_nombrado_por_agente": 31,
+      "veces_mencionado_por_cliente": 23
+    },
+    "Dispensador de Agua Eléctrico Satellite A-P23": {
+      "veces_nombrado_por_agente": 23,
+      "veces_mencionado_por_cliente": 29
+    },
+    "Notebook Gamer Lenovo LOQ 15ARP9 15.6\" AMD Ryzen 5 7235HS": {
+      "veces_nombrado_por_agente": 23,
+      "veces_mencionado_por_cliente": 28
+    },
+    "Xiaomi 17": {
+      "veces_nombrado_por_agente": 9,
+      "veces_mencionado_por_cliente": 42
+    },
+    "Auricular Xiaomi Redmi Buds 8 Lite": {
+      "veces_nombrado_por_agente": 24,
+      "veces_mencionado_por_cliente": 26
+    },
+    "Samsung Galaxy A17 SM": {
+      "veces_nombrado_por_agente": 22,
+      "veces_mencionado_por_cliente": 27
+    },
+    "Cámara de Acción Satellite A-CS08 Full HD": {
+      "veces_nombrado_por_agente": 23,
+      "veces_mencionado_por_cliente": 25
+    },
+    "Reloj Smartwatch Xiaomi Band 10": {
+      "veces_nombrado_por_agente": 18,
+      "veces_mencionado_por_cliente": 29
+    },
+    "​Mais de 5 Unidades​": {
+      "veces_nombrado_por_agente": 42,
+      "veces_mencionado_por_cliente": 5
+    },
+    "Caja de Sobres con Stickers Panini Copa Mundial Fifa 2026": {
+      "veces_nombrado_por_agente": 27,
+      "veces_mencionado_por_cliente": 19
+    },
+    "Media Player Amazon Fire TV Stick Select (2025) 4K": {
+      "veces_nombrado_por_agente": 25,
+      "veces_mencionado_por_cliente": 21
+    },
+    "Speaker Portátil Xiaomi Sound Pocket MDZ-37-DB": {
+      "veces_nombrado_por_agente": 22,
+      "veces_mencionado_por_cliente": 24
+    },
+    "Reloj Smartwatch Haylou S6": {
+      "veces_nombrado_por_agente": 22,
+      "veces_mencionado_por_cliente": 24
+    },
+    "Nebulizador Portátil Mega Star": {
+      "veces_nombrado_por_agente": 20,
+      "veces_mencionado_por_cliente": 24
+    },
+    "Xiaomi Redmi Note 14": {
+      "veces_nombrado_por_agente": 14,
+      "veces_mencionado_por_cliente": 30
+    },
+    "Tv Smart QLED Gamer Xiaomi A Pro 2026 L65MB-APPH 65\" 4K Google TV Wi-Fi": {
+      "veces_nombrado_por_agente": 19,
+      "veces_mencionado_por_cliente": 24
+    },
+    "Apple MacBook Air (2026) 13.6\" M5 MDH74LL/A": {
+      "veces_nombrado_por_agente": 43,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Conversor de TV Digital Quanta QTCTV1130 Full HD": {
+      "veces_nombrado_por_agente": 20,
+      "veces_mencionado_por_cliente": 22
+    },
+    "Aspirador Robot Xiaomi Vacuum X20 Pro": {
+      "veces_nombrado_por_agente": 36,
+      "veces_mencionado_por_cliente": 6
+    },
+    "Apple iPad A16 (2025) 11\" MD4E4LL/A": {
+      "veces_nombrado_por_agente": 42,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Antena para TV Digital Quanta QTANT0260": {
+      "veces_nombrado_por_agente": 17,
+      "veces_mencionado_por_cliente": 24
+    },
+    "​Sin Stock Disponible​": {
+      "veces_nombrado_por_agente": 30,
+      "veces_mencionado_por_cliente": 11
+    },
+    "Xiaomi Poco C85": {
+      "veces_nombrado_por_agente": 19,
+      "veces_mencionado_por_cliente": 22
+    },
+    "Perfume Armaf Club de Nuit Intense EDT": {
+      "veces_nombrado_por_agente": 17,
+      "veces_mencionado_por_cliente": 23
+    },
+    "Botella de Tinta Epson": {
+      "veces_nombrado_por_agente": 7,
+      "veces_mencionado_por_cliente": 33
+    },
+    "Xbox Series X": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 34
+    },
+    "Aspirador Xiaomi Robot Vacuum Cleaner H50 Pro 220v": {
+      "veces_nombrado_por_agente": 38,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Tv Smart LED Xion XI-LED55W 55\" 4K Frameless": {
+      "veces_nombrado_por_agente": 18,
+      "veces_mencionado_por_cliente": 20
+    },
+    "Horno para Pizza a Gas Xion XI-Pizza con Piedra y Pala 34 x 35 cm": {
+      "veces_nombrado_por_agente": 21,
+      "veces_mencionado_por_cliente": 16
+    },
+    "Aspirador Xiaomi Robot Vacuum H50 BHR08GUEU 220v": {
+      "veces_nombrado_por_agente": 18,
+      "veces_mencionado_por_cliente": 18
+    },
+    "Xiaomi Redmi Note 15 Pro+": {
+      "veces_nombrado_por_agente": 22,
+      "veces_mencionado_por_cliente": 14
+    },
+    "Xiaomi Poco F8 Pro": {
+      "veces_nombrado_por_agente": 17,
+      "veces_mencionado_por_cliente": 19
+    },
+    "Notebook Gamer Acer Nitro V 15 ANV15-52-57BB 15.6\" Intel Core i5-13420H": {
+      "veces_nombrado_por_agente": 17,
+      "veces_mencionado_por_cliente": 18
+    },
+    "Antena Externa para TV Quanta QTKANTV600 Digital FM/VHF/UHF": {
+      "veces_nombrado_por_agente": 17,
+      "veces_mencionado_por_cliente": 18
+    },
+    "Rejuvenecedor Facial 6 en 1 Medicube Age-R Booster Pro": {
+      "veces_nombrado_por_agente": 23,
+      "veces_mencionado_por_cliente": 12
+    },
+    "Media Player Xiaomi Mi Tv Stick": {
+      "veces_nombrado_por_agente": 15,
+      "veces_mencionado_por_cliente": 20
+    },
+    "Perfume Lattafa Yara EDP": {
+      "veces_nombrado_por_agente": 16,
+      "veces_mencionado_por_cliente": 19
+    },
+    "Xiaomi 15T Pro": {
+      "veces_nombrado_por_agente": 12,
+      "veces_mencionado_por_cliente": 23
+    },
+    "Arrancador Portátil para Vehículos Xion XI-POWER2 Multi-function Jump Starter": {
+      "veces_nombrado_por_agente": 15,
+      "veces_mencionado_por_cliente": 19
+    },
+    "Apple iPhone 17 Pro Max MFYP4BE/A": {
+      "veces_nombrado_por_agente": 34,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Tv Smart LED Xion XI-LED70W 70\" 4K Wi-Fi": {
+      "veces_nombrado_por_agente": 15,
+      "veces_mencionado_por_cliente": 18
+    },
+    "Antena de TV Digital Krab KBANT0260": {
+      "veces_nombrado_por_agente": 14,
+      "veces_mencionado_por_cliente": 19
+    },
+    "Samsung Galaxy A37 SM": {
+      "veces_nombrado_por_agente": 16,
+      "veces_mencionado_por_cliente": 17
+    },
+    "Samsung Galaxy A36 SM": {
+      "veces_nombrado_por_agente": 15,
+      "veces_mencionado_por_cliente": 18
+    },
+    "Samsung Galaxy A16 SM": {
+      "veces_nombrado_por_agente": 15,
+      "veces_mencionado_por_cliente": 18
+    },
+    "Hotwav A17 Pro Max": {
+      "veces_nombrado_por_agente": 15,
+      "veces_mencionado_por_cliente": 18
+    },
+    "Filamento para Impresora 3D Creality Hyper Series ABS 1.75 mm": {
+      "veces_nombrado_por_agente": 25,
+      "veces_mencionado_por_cliente": 7
+    },
+    "Tv Smart QLED Xiaomi 43\" 4K A Pro 43 2026 Wi-Fi": {
+      "veces_nombrado_por_agente": 15,
+      "veces_mencionado_por_cliente": 17
+    },
+    "Reloj Smartwatch Blackview W60": {
+      "veces_nombrado_por_agente": 14,
+      "veces_mencionado_por_cliente": 18
+    },
+    "Samsung Galaxy A06 SM": {
+      "veces_nombrado_por_agente": 15,
+      "veces_mencionado_por_cliente": 17
+    },
+    "Auricular Inalámbrico Xiaomi Redmi Buds 8 Active": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 26
+    },
+    "LED Anular Satellite A-MK04 con Soporte/Tripode": {
+      "veces_nombrado_por_agente": 14,
+      "veces_mencionado_por_cliente": 17
+    },
+    "Auricular Inalámbrico Xion XI-AUSPORT": {
+      "veces_nombrado_por_agente": 14,
+      "veces_mencionado_por_cliente": 17
+    },
+    "Cámara Kodak Pixpro WPZ2": {
+      "veces_nombrado_por_agente": 14,
+      "veces_mencionado_por_cliente": 17
+    },
+    "Router Wireless Kit Starlink Mini Wi-Fi 5 AC Band": {
+      "veces_nombrado_por_agente": 30,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Reloj Smartwatch Xiaomi Redmi Watch 5 Active": {
+      "veces_nombrado_por_agente": 15,
+      "veces_mencionado_por_cliente": 15
+    },
+    "Speaker Amazon Echo Dot Alexa Smart 5th Gen": {
+      "veces_nombrado_por_agente": 15,
+      "veces_mencionado_por_cliente": 15
+    },
+    "Tratamiento Capilar Kirkland Minoxidil": {
+      "veces_nombrado_por_agente": 28,
+      "veces_mencionado_por_cliente": 2
+    },
+    "Reloj Smartwatch Haylou Watch 2 Pro": {
+      "veces_nombrado_por_agente": 13,
+      "veces_mencionado_por_cliente": 17
+    },
+    "Reloj Smartwatch Haylou Watch 4": {
+      "veces_nombrado_por_agente": 14,
+      "veces_mencionado_por_cliente": 16
+    },
+    "Consola Sony Playstation 5 Pro 8k Versión Digital": {
+      "veces_nombrado_por_agente": 29,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Consola Sony PlayStation 5 Digital Slim 4K": {
+      "veces_nombrado_por_agente": 29,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Proyector Wanbo Vali 1 900 Lúmenes Full HD": {
+      "veces_nombrado_por_agente": 14,
+      "veces_mencionado_por_cliente": 15
+    },
+    "Perfume Lattafa Asad EDP": {
+      "veces_nombrado_por_agente": 13,
+      "veces_mencionado_por_cliente": 16
+    },
+    "Media Player Xiaomi Mi TV Stick 2nd Gen OB6-EU 4K": {
+      "veces_nombrado_por_agente": 12,
+      "veces_mencionado_por_cliente": 16
+    },
+    "Reloj Smartwatch Haylou Solar Neo LS21": {
+      "veces_nombrado_por_agente": 28,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Google Chromecast TV Streamer 4K": {
+      "veces_nombrado_por_agente": 12,
+      "veces_mencionado_por_cliente": 16
+    },
+    "Samsung Galaxy Z Flip7 FE": {
+      "veces_nombrado_por_agente": 14,
+      "veces_mencionado_por_cliente": 14
+    },
+    "Xiaomi Poco C71": {
+      "veces_nombrado_por_agente": 14,
+      "veces_mencionado_por_cliente": 14
+    },
+    "Oukitel G5": {
+      "veces_nombrado_por_agente": 12,
+      "veces_mencionado_por_cliente": 16
+    },
+    "Tv Smart LED Xiaomi 50\" 4K 50 2026 Google Tv Wi A -Fi": {
+      "veces_nombrado_por_agente": 16,
+      "veces_mencionado_por_cliente": 11
+    },
+    "Perfume Armaf Odyssey Mandarin Sky EDP": {
+      "veces_nombrado_por_agente": 13,
+      "veces_mencionado_por_cliente": 14
+    },
+    "Auricular Samsung Galaxy Buds Core SM": {
+      "veces_nombrado_por_agente": 11,
+      "veces_mencionado_por_cliente": 16
+    },
+    "Smartwatch Xiaomi Redmi Watch 5 Lite": {
+      "veces_nombrado_por_agente": 13,
+      "veces_mencionado_por_cliente": 14
+    },
+    "Auricular Haylou HQ5 ANC": {
+      "veces_nombrado_por_agente": 27,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Drone DJI Mini 5 Pro": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 21
+    },
+    "Honor X7d": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 21
+    },
+    "Calculadora Científica Casio FX-82ES Plus 2nd Edition": {
+      "veces_nombrado_por_agente": 12,
+      "veces_mencionado_por_cliente": 14
+    },
+    "Aspirador Xiaomi Robot Vacuum H50 BHR08N4US 110v": {
+      "veces_nombrado_por_agente": 12,
+      "veces_mencionado_por_cliente": 14
+    },
+    "Set Afeitadora Inalámbrica Xion XI-HAIR6X1A": {
+      "veces_nombrado_por_agente": 13,
+      "veces_mencionado_por_cliente": 13
+    },
+    "Perfume Antonio Banderas Mediterraneo EDT": {
+      "veces_nombrado_por_agente": 13,
+      "veces_mencionado_por_cliente": 13
+    },
+    "Drone DJI Neo 2 Fly More Combo": {
+      "veces_nombrado_por_agente": 11,
+      "veces_mencionado_por_cliente": 15
+    },
+    "Auricular JBL Tune 720BT": {
+      "veces_nombrado_por_agente": 14,
+      "veces_mencionado_por_cliente": 12
+    },
+    "Xiaomi Redmi A5": {
+      "veces_nombrado_por_agente": 12,
+      "veces_mencionado_por_cliente": 14
+    },
+    "Notebook Gamer Lenovo LOQ 15ARP10E 15.6\" AMD Ryzen 7 7735HS": {
+      "veces_nombrado_por_agente": 11,
+      "veces_mencionado_por_cliente": 14
+    },
+    "Reloj Smartwatch Haylou Solar Lite 2 HCR01": {
+      "veces_nombrado_por_agente": 12,
+      "veces_mencionado_por_cliente": 13
+    },
+    "Reloj Smartwatch Samsung Galaxy Fit3 SM": {
+      "veces_nombrado_por_agente": 15,
+      "veces_mencionado_por_cliente": 10
+    },
+    "Cargador Portátil G-Tide P1 10.000 mAh": {
+      "veces_nombrado_por_agente": 11,
+      "veces_mencionado_por_cliente": 14
+    },
+    "Impresora 3D Bambu LAB P1S 500mm/s": {
+      "veces_nombrado_por_agente": 17,
+      "veces_mencionado_por_cliente": 8
+    },
+    "Speaker Portátil JBL Boombox 4": {
+      "veces_nombrado_por_agente": 21,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Auricular Haylou Earhook 1 TWS": {
+      "veces_nombrado_por_agente": 10,
+      "veces_mencionado_por_cliente": 15
+    },
+    "Reloj Haylou Solar Ultra": {
+      "veces_nombrado_por_agente": 14,
+      "veces_mencionado_por_cliente": 11
+    },
+    "Xiaomi Poco F7": {
+      "veces_nombrado_por_agente": 11,
+      "veces_mencionado_por_cliente": 14
+    },
+    "PC All In One HP Omen 35L GT16-0614 Intel Core i7-14700F GDDR7 DDR5 SSD": {
+      "veces_nombrado_por_agente": 24,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Notebook Gamer HP Victus 15- 15.6\" Intel Core i5-13420H": {
+      "veces_nombrado_por_agente": 24,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Sérum Potenciador Arencia Vitamina C Booster Shot": {
+      "veces_nombrado_por_agente": 12,
+      "veces_mencionado_por_cliente": 12
+    },
+    "Media Player Amazon Fire TV Stick Select 4K": {
+      "veces_nombrado_por_agente": 10,
+      "veces_mencionado_por_cliente": 14
+    },
+    "Mini Mixer Xion XI-LATTE": {
+      "veces_nombrado_por_agente": 12,
+      "veces_mencionado_por_cliente": 12
+    },
+    "Auricular Satellite": {
+      "veces_nombrado_por_agente": 9,
+      "veces_mencionado_por_cliente": 15
+    },
+    "Afeitadora Philips": {
+      "veces_nombrado_por_agente": 7,
+      "veces_mencionado_por_cliente": 17
+    },
+    "Apple AirTag": {
+      "veces_nombrado_por_agente": 10,
+      "veces_mencionado_por_cliente": 14
+    },
+    "Cocina a Inducción Mega Star ER60B Infrarrojo 220v": {
+      "veces_nombrado_por_agente": 11,
+      "veces_mencionado_por_cliente": 12
+    },
+    "Cámara Sony ZV-E10K Kit 16-50mm f/3.5-5.6 OSS II": {
+      "veces_nombrado_por_agente": 15,
+      "veces_mencionado_por_cliente": 8
+    },
+    "Cortador de Pelo Philips Norelco Recargable": {
+      "veces_nombrado_por_agente": 23,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Auricular Samsung Galaxy Buds4 Pro SM": {
+      "veces_nombrado_por_agente": 13,
+      "veces_mencionado_por_cliente": 10
+    },
+    "Perfume Al Wataniah Sabah Al Ward EDP": {
+      "veces_nombrado_por_agente": 11,
+      "veces_mencionado_por_cliente": 12
+    },
+    "Aspirador Xiaomi H50 Pro BHR08IDUS": {
+      "veces_nombrado_por_agente": 11,
+      "veces_mencionado_por_cliente": 12
+    },
+    "Cámara Kodak Pixpro FZ55": {
+      "veces_nombrado_por_agente": 12,
+      "veces_mencionado_por_cliente": 11
+    },
+    "Auricular Xiaomi USB-C": {
+      "veces_nombrado_por_agente": 23,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Drone DJI Mini 5 Pro Fly More Combo (DJI RC 2)": {
+      "veces_nombrado_por_agente": 11,
+      "veces_mencionado_por_cliente": 11
+    },
+    "Radiador de Aceite Xion XI-ES9E Portable 220v": {
+      "veces_nombrado_por_agente": 11,
+      "veces_mencionado_por_cliente": 11
+    },
+    "Auricular Baseus Bass BP1 Pro Bluetooh": {
+      "veces_nombrado_por_agente": 9,
+      "veces_mencionado_por_cliente": 13
+    },
+    "Apple iPad A16 (2025) 11\" MD3Y4LL/A": {
+      "veces_nombrado_por_agente": 22,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Auricular Apple Airpods 4 MXP63LL/A": {
+      "veces_nombrado_por_agente": 16,
+      "veces_mencionado_por_cliente": 6
+    },
+    "Pendrive SanDisk Z50 Cruzer Blade": {
+      "veces_nombrado_por_agente": 11,
+      "veces_mencionado_por_cliente": 11
+    },
+    "Samsung Galaxy A07 SM": {
+      "veces_nombrado_por_agente": 9,
+      "veces_mencionado_por_cliente": 13
+    },
+    "Honor Magic7 Lite": {
+      "veces_nombrado_por_agente": 10,
+      "veces_mencionado_por_cliente": 12
+    },
+    "Notebook ASUS Vivobook - 15.6\" Intel Core i5-120U DDR4 512 SSD": {
+      "veces_nombrado_por_agente": 21,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Cámara de Vigilancia Xion XI-CCTV84GS 4MP 4G con Panel Solar": {
+      "veces_nombrado_por_agente": 11,
+      "veces_mencionado_por_cliente": 10
+    },
+    "Difusor Universal GA.MA Salon Exclusive 14/3561 para Secador": {
+      "veces_nombrado_por_agente": 10,
+      "veces_mencionado_por_cliente": 11
+    },
+    "Impresora 3D Bambu LAB A1 Mini Combo AMS Lite 500mm/s": {
+      "veces_nombrado_por_agente": 10,
+      "veces_mencionado_por_cliente": 11
+    },
+    "Speaker Portátil Xiaomi Sound Outdoor MDZ-38-DB": {
+      "veces_nombrado_por_agente": 11,
+      "veces_mencionado_por_cliente": 10
+    },
+    "Sandwichera Grill Britania Press BGR27I 850 W": {
+      "veces_nombrado_por_agente": 10,
+      "veces_mencionado_por_cliente": 11
+    },
+    "Apple Macbook Air (2026) 13.6\" M5 MDHE4LL/A": {
+      "veces_nombrado_por_agente": 21,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Auricular Apple AirPods Pro 3 MFHP3LL/A": {
+      "veces_nombrado_por_agente": 16,
+      "veces_mencionado_por_cliente": 5
+    },
+    "Reloj Smartwatch Garmin Forerunner 55": {
+      "veces_nombrado_por_agente": 14,
+      "veces_mencionado_por_cliente": 7
+    },
+    "Proyector Xiaomi Wanbo T2 Ultra 500": {
+      "veces_nombrado_por_agente": 9,
+      "veces_mencionado_por_cliente": 12
+    },
+    "Apple iPad Air 11 (2026) 11\"": {
+      "veces_nombrado_por_agente": 9,
+      "veces_mencionado_por_cliente": 12
+    },
+    "Irrigador Bucal Xiaomi 2": {
+      "veces_nombrado_por_agente": 9,
+      "veces_mencionado_por_cliente": 12
+    },
+    "Tecno Spark 30 Pro KL7": {
+      "veces_nombrado_por_agente": 9,
+      "veces_mencionado_por_cliente": 12
+    },
+    "Samsung Galaxy A26 SM": {
+      "veces_nombrado_por_agente": 10,
+      "veces_mencionado_por_cliente": 11
+    },
+    "Drone DJI Neo": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 16
+    },
+    "Anteojos de Sol Smart Ray-Ban Meta Wayfarer Matte Black / Polar Gradient Graphite Large": {
+      "veces_nombrado_por_agente": 20,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Cargador de Pared Xiaomi MDY-16-EF 33 W USB-C": {
+      "veces_nombrado_por_agente": 11,
+      "veces_mencionado_por_cliente": 9
+    },
+    "Tv Smart LED Zeven 32D4N 32\" HD VIDAA Wi-Fi": {
+      "veces_nombrado_por_agente": 10,
+      "veces_mencionado_por_cliente": 10
+    },
+    "Apple iPad 11 A16 (2025) 11\" MD4P4LL/A": {
+      "veces_nombrado_por_agente": 20,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Conversor TV Digital Satellite A-DTR07": {
+      "veces_nombrado_por_agente": 10,
+      "veces_mencionado_por_cliente": 10
+    },
+    "Lente de Sol Ray-Ban Meta Wayfarer": {
+      "veces_nombrado_por_agente": 20,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Perfume Lattafa Asad Bourbon EDP": {
+      "veces_nombrado_por_agente": 9,
+      "veces_mencionado_por_cliente": 11
+    },
+    "Cámara de Seguridad IP Satellite": {
+      "veces_nombrado_por_agente": 7,
+      "veces_mencionado_por_cliente": 13
+    },
+    "Auricular Haylou S40 ANC Hybrid": {
+      "veces_nombrado_por_agente": 8,
+      "veces_mencionado_por_cliente": 12
+    },
+    "Auricular JBL Endurance Pace": {
+      "veces_nombrado_por_agente": 9,
+      "veces_mencionado_por_cliente": 11
+    },
+    "Perfume Lattafa Fakhar EDP": {
+      "veces_nombrado_por_agente": 9,
+      "veces_mencionado_por_cliente": 11
+    },
+    "Tablet Xiaomi Pad 7 11.2\"": {
+      "veces_nombrado_por_agente": 10,
+      "veces_mencionado_por_cliente": 10
+    },
+    "Xiaomi Poco M8 Pro": {
+      "veces_nombrado_por_agente": 10,
+      "veces_mencionado_por_cliente": 10
+    },
+    "Pulsera Inteligente WHOOP 5.0 Peak Health and Fitness Tracker": {
+      "veces_nombrado_por_agente": 14,
+      "veces_mencionado_por_cliente": 5
+    },
+    "Media Player Amazon Fire TV Stick 4K Max 2° Generación": {
+      "veces_nombrado_por_agente": 9,
+      "veces_mencionado_por_cliente": 10
+    },
+    "Tv Smart LED Crystal Samsung UN50U8000FG 50\" 4K Tizen": {
+      "veces_nombrado_por_agente": 10,
+      "veces_mencionado_por_cliente": 9
+    },
+    "Apple MacBook Air (2026) 13.6\" M5 MDHA4LL/A": {
+      "veces_nombrado_por_agente": 19,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Perfume Lattafa Hayaati Gold Elixir EDP": {
+      "veces_nombrado_por_agente": 9,
+      "veces_mencionado_por_cliente": 10
+    },
+    "Apple iPad Air (2025) 11\" M3 MC9X4LL/A": {
+      "veces_nombrado_por_agente": 19,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Reloj Smartwatch Garmin Forerunner 965": {
+      "veces_nombrado_por_agente": 13,
+      "veces_mencionado_por_cliente": 6
+    },
+    "Reloj Smartwatch Haylou LS11 RS5": {
+      "veces_nombrado_por_agente": 8,
+      "veces_mencionado_por_cliente": 11
+    },
+    "Auricular JBL Tune 310C USB-C": {
+      "veces_nombrado_por_agente": 8,
+      "veces_mencionado_por_cliente": 11
+    },
+    "Auricular Xiaomi Redmi Buds 6": {
+      "veces_nombrado_por_agente": 7,
+      "veces_mencionado_por_cliente": 12
+    },
+    "Perfume Lattafa Khamrah EDP": {
+      "veces_nombrado_por_agente": 8,
+      "veces_mencionado_por_cliente": 11
+    },
+    "Balanza Xiaomi Smart Scale": {
+      "veces_nombrado_por_agente": 9,
+      "veces_mencionado_por_cliente": 10
+    },
+    "​Menos de 5 Unidades​": {
+      "veces_nombrado_por_agente": 15,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Auricular G-Tide OWS8": {
+      "veces_nombrado_por_agente": 8,
+      "veces_mencionado_por_cliente": 11
+    },
+    "Xiaomi Redmi 15": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 13
+    },
+    "Notebook Gamer Acer Nitro V 15-52-778V 15.6\" Intel Core i7-13620H": {
+      "veces_nombrado_por_agente": 9,
+      "veces_mencionado_por_cliente": 9
+    },
+    "Cámara de Vigilancia Mini Espia Satellite A-W10 1080p Interior": {
+      "veces_nombrado_por_agente": 9,
+      "veces_mencionado_por_cliente": 9
+    },
+    "Kit Taladro Destornillador Inalámbrico Satellite A- 12v": {
+      "veces_nombrado_por_agente": 18,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Tv Smart LED Xiaomi A 55 2026 55\" 4K Google TV Wi-Fi": {
+      "veces_nombrado_por_agente": 10,
+      "veces_mencionado_por_cliente": 8
+    },
+    "Tablet C Idea Air 7\" 3G + Pen + Estuche + Cargador": {
+      "veces_nombrado_por_agente": 18,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Kit Perfumes Lattafa My Yara Collection EDP": {
+      "veces_nombrado_por_agente": 8,
+      "veces_mencionado_por_cliente": 10
+    },
+    "Control Inalámbrico GameSir T4 Nova Lite": {
+      "veces_nombrado_por_agente": 10,
+      "veces_mencionado_por_cliente": 8
+    },
+    "Radio Walkie Talkie Motorola Talkabout": {
+      "veces_nombrado_por_agente": 9,
+      "veces_mencionado_por_cliente": 9
+    },
+    "Drone DJI Neo 2 Motion Fly More Combo": {
+      "veces_nombrado_por_agente": 8,
+      "veces_mencionado_por_cliente": 10
+    },
+    "Reloj Smartwatch Garmin Vivoactive 5": {
+      "veces_nombrado_por_agente": 8,
+      "veces_mencionado_por_cliente": 10
+    },
+    "Auricular Inalámbrico JBL Tune 770NC": {
+      "veces_nombrado_por_agente": 8,
+      "veces_mencionado_por_cliente": 10
+    },
+    "Perfume Nadia Ferreira DAMA EDP": {
+      "veces_nombrado_por_agente": 9,
+      "veces_mencionado_por_cliente": 9
+    },
+    "Impresora Epson EcoTank Wi-Fi": {
+      "veces_nombrado_por_agente": 18,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Tablet Xiaomi Pad 8 Pro 11.2\"": {
+      "veces_nombrado_por_agente": 9,
+      "veces_mencionado_por_cliente": 9
+    },
+    "Termocalefon Vertical Midea": {
+      "veces_nombrado_por_agente": 9,
+      "veces_mencionado_por_cliente": 9
+    },
+    "Motorola EDGE 60 Pro -2": {
+      "veces_nombrado_por_agente": 18,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Autoradio Mega Star": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 12
+    },
+    "Blackview Fort 1": {
+      "veces_nombrado_por_agente": 7,
+      "veces_mencionado_por_cliente": 11
+    },
+    "Heladera Midea": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 14
+    },
+    "Speaker Portátil JBL Partybox On The Go Essential con Micrófono": {
+      "veces_nombrado_por_agente": 8,
+      "veces_mencionado_por_cliente": 9
+    },
+    "Notebook Lenovo V15 G4 15.6\" AMD Ryzen 3 7320U LPDDR5 SSD": {
+      "veces_nombrado_por_agente": 17,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Cocina Eléctrica Infrarroja Mega Star ER68 2000 W 220v": {
+      "veces_nombrado_por_agente": 8,
+      "veces_mencionado_por_cliente": 9
+    },
+    "Tv Smart OLED Samsung S90F 48S90FA 48\" 4K Tizen Wi-Fi": {
+      "veces_nombrado_por_agente": 8,
+      "veces_mencionado_por_cliente": 9
+    },
+    "Tv Smart QLED Samsung QN70Q65D 70\" 4K Ultra HD Tizen": {
+      "veces_nombrado_por_agente": 8,
+      "veces_mencionado_por_cliente": 9
+    },
+    "Consola Sony PlayStation 5 Pro Digital Edition 8K": {
+      "veces_nombrado_por_agente": 17,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Miel Revitalizante Dose Vital Vip Vital Honey": {
+      "veces_nombrado_por_agente": 8,
+      "veces_mencionado_por_cliente": 9
+    },
+    "Tv Smart QLED Samsung QN50Q7FAA 50\" 4K Tizen": {
+      "veces_nombrado_por_agente": 8,
+      "veces_mencionado_por_cliente": 9
+    },
+    "Pantalla de Proyección Havit HVG- 100\"": {
+      "veces_nombrado_por_agente": 17,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Nebulizador Mega Star NRA72A 10mL 220v": {
+      "veces_nombrado_por_agente": 8,
+      "veces_mencionado_por_cliente": 9
+    },
+    "Cámara Corporal Satellite CS03 1080P": {
+      "veces_nombrado_por_agente": 8,
+      "veces_mencionado_por_cliente": 9
+    },
+    "Perfume Al Wataniah Special Oud EDP": {
+      "veces_nombrado_por_agente": 8,
+      "veces_mencionado_por_cliente": 9
+    },
+    "Apple Mac mini M4 (2024) MU9D3LL/A": {
+      "veces_nombrado_por_agente": 8,
+      "veces_mencionado_por_cliente": 9
+    },
+    "Reloj Smartwatch Amazfit Bip Max": {
+      "veces_nombrado_por_agente": 11,
+      "veces_mencionado_por_cliente": 6
+    },
+    "Tablet UR 17 Max 10.1\" 3G DS": {
+      "veces_nombrado_por_agente": 9,
+      "veces_mencionado_por_cliente": 8
+    },
+    "Drone DJI Neo Fly More Combo": {
+      "veces_nombrado_por_agente": 8,
+      "veces_mencionado_por_cliente": 9
+    },
+    "Perfume Lattafa Eclaire EDP": {
+      "veces_nombrado_por_agente": 8,
+      "veces_mencionado_por_cliente": 9
+    },
+    "Xiaomi 17T": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 11
+    },
+    "Aspiradora Inteligente Xiaomi Robot Vacuum 5 OV31GL 20000 Pa 220v": {
+      "veces_nombrado_por_agente": 13,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Notebook HP 15- 15.6\" AMD Ryzen 5 7520U LPDDR5 SSD Touch": {
+      "veces_nombrado_por_agente": 16,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Humidificador Xiaomi MI Humidifier 2 Lite MJJSQ06DY": {
+      "veces_nombrado_por_agente": 8,
+      "veces_mencionado_por_cliente": 8
+    },
+    "Cafetera Espresso Xion Crema TouchXI- 1350 W 220v": {
+      "veces_nombrado_por_agente": 16,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Tv Smart QLED Samsung QN55Q7F5AG 55\" 4K Vision AI": {
+      "veces_nombrado_por_agente": 7,
+      "veces_mencionado_por_cliente": 9
+    },
+    "Micrófono Inalámbrico Hollyland Lark M2 Combo": {
+      "veces_nombrado_por_agente": 8,
+      "veces_mencionado_por_cliente": 8
+    },
+    "Drone DJI Lito X1 Fly More Combo (DJI RC-N3)": {
+      "veces_nombrado_por_agente": 8,
+      "veces_mencionado_por_cliente": 8
+    },
+    "Sérum Facial Medicube PDRN Pink Peptide": {
+      "veces_nombrado_por_agente": 8,
+      "veces_mencionado_por_cliente": 8
+    },
+    "Auricular JBL Endurance Run 3 Wireless": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 10
+    },
+    "Reloj Smartwatch Xiaomi Band 10 Pro": {
+      "veces_nombrado_por_agente": 8,
+      "veces_mencionado_por_cliente": 8
+    },
+    "Perfume Zakat World Cup Vip EDP": {
+      "veces_nombrado_por_agente": 8,
+      "veces_mencionado_por_cliente": 8
+    },
+    "Perfume Lattafa Asad Elixir EDP": {
+      "veces_nombrado_por_agente": 7,
+      "veces_mencionado_por_cliente": 9
+    },
+    "Suplemento Kirkland Minoxidil": {
+      "veces_nombrado_por_agente": 8,
+      "veces_mencionado_por_cliente": 8
+    },
+    "Tobilleras con Peso Athletic": {
+      "veces_nombrado_por_agente": 8,
+      "veces_mencionado_por_cliente": 8
+    },
+    "Motorola Edge 60 Fusion -4": {
+      "veces_nombrado_por_agente": 16,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Google Pixel 10 Pro XL": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 11
+    },
+    "Mesa para Notebook": {
+      "veces_nombrado_por_agente": 8,
+      "veces_mencionado_por_cliente": 8
+    },
+    "Speaker JBL GO 4": {
+      "veces_nombrado_por_agente": 8,
+      "veces_mencionado_por_cliente": 8
+    },
+    "Kit Volante + Acelerador Logitech G29 Driving Force para PS3/PS4/PS5/PC (941-000111)": {
+      "veces_nombrado_por_agente": 9,
+      "veces_mencionado_por_cliente": 6
+    },
+    "Cargador Portátil de Autos Electrónicos Xion XI-EV7PORT Type 2 7.4kw": {
+      "veces_nombrado_por_agente": 7,
+      "veces_mencionado_por_cliente": 8
+    },
+    "Cepillo Secador BaBylissPro Compact Hot Air Brush 2\" BNTMHBUZ 220v": {
+      "veces_nombrado_por_agente": 7,
+      "veces_mencionado_por_cliente": 8
+    },
+    "Pulsera Inteligente WHOOP WG50 5.0 Health and Fitness Tracker": {
+      "veces_nombrado_por_agente": 12,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Auricular Gamer Razer BlackShark V2 X 7.1 RZ04-03240100-R3U1": {
+      "veces_nombrado_por_agente": 7,
+      "veces_mencionado_por_cliente": 8
+    },
+    "Adaptador Baseus L54 USB-C a Jack 3.5 mm- Negro (CATL54-01)": {
+      "veces_nombrado_por_agente": 7,
+      "veces_mencionado_por_cliente": 8
+    },
+    "Cargador de Pared Xiaomi HyperCharge MDY-12-EH USB-A 67 W": {
+      "veces_nombrado_por_agente": 8,
+      "veces_mencionado_por_cliente": 7
+    },
+    "Barra de Sonido Xion XI-BAR60 2.1 W con Subwoofer": {
+      "veces_nombrado_por_agente": 15,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Cámara Canon EOS R50 Kit 18-45mm f/4.5-6.3 IS STM": {
+      "veces_nombrado_por_agente": 14,
+      "veces_mencionado_por_cliente": 1
+    },
+    "Deshumidificador Xion XI-DHU30 460 W 220v": {
+      "veces_nombrado_por_agente": 7,
+      "veces_mencionado_por_cliente": 8
+    },
+    "Receptor IPTV Interbras Xplus V4 UHD 8K": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 9
+    },
+    "Apple iPad A16 (2025) 11\" MD4G4LL/A": {
+      "veces_nombrado_por_agente": 15,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Apple iPhone 17 Pro Max MFYM4BE/A": {
+      "veces_nombrado_por_agente": 15,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Auricular Xiaomi Redmi Buds 8 Pro": {
+      "veces_nombrado_por_agente": 7,
+      "veces_mencionado_por_cliente": 8
+    },
+    "Tablet Xiaomi Pad 8 11.2\" Wi-Fi": {
+      "veces_nombrado_por_agente": 7,
+      "veces_mencionado_por_cliente": 8
+    },
+    "Auricular JBL Wave Buds 2 ANC": {
+      "veces_nombrado_por_agente": 7,
+      "veces_mencionado_por_cliente": 8
+    },
+    "Botella de Tinta Epson 65 ml": {
+      "veces_nombrado_por_agente": 15,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Auricular Xion XI- B In Eart": {
+      "veces_nombrado_por_agente": 15,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Speaker Xion XI- TWS 4000 W": {
+      "veces_nombrado_por_agente": 15,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Cable USB-A a USB-C Xiaomi": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 9
+    },
+    "Auricular Haylou Mori Plus": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 9
+    },
+    "Nintendo Switch OLED": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 10
+    },
+    "Apple iPhone 16 Pro": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 10
+    },
+    "Blu Zoey Flex": {
+      "veces_nombrado_por_agente": 7,
+      "veces_mencionado_por_cliente": 8
+    },
+    "Honor X5c": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 10
+    },
+    "Blu Joy": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 10
+    },
+    "Notebook Lenovo IdeaPad Slim 3 15ABR8 82XM00LMUS 15.6\" AMD Ryzen 7 5825U DDR4 SSD Touch": {
+      "veces_nombrado_por_agente": 14,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Notebook Gamer Gigabyte AERO X16 2WHA3USC64DH 16\" AMD Ryzen AI 9": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 9
+    },
+    "Reloj Marcador Biométrico Satellite A-FA33 con Huella Digital": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 9
+    },
+    "Set Simulador de Carrera Moza Racing Volante + Pedal para PC": {
+      "veces_nombrado_por_agente": 14,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Monitor Gamer Xiaomi Gaming G24i 2026 IPS 24\" Full Hz / 1 ms": {
+      "veces_nombrado_por_agente": 14,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Ducha Eléctrica Lorenzetti Loren Shower 6800W 220v – Blanco": {
+      "veces_nombrado_por_agente": 7,
+      "veces_mencionado_por_cliente": 7
+    },
+    "Monitor Gamer Gigabyte GS25F2 IPS 24.5\" Full Hz / 1 ms": {
+      "veces_nombrado_por_agente": 14,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Proyector Portátil DUB Premium DBP4BAT 4000 Lúmenes": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 8
+    },
+    "Quitapelusas Eléctrico Satellite A-HB24 3 W 220v": {
+      "veces_nombrado_por_agente": 7,
+      "veces_mencionado_por_cliente": 7
+    },
+    "Perfume Yves Saint Laurent Libre Intense EDP": {
+      "veces_nombrado_por_agente": 7,
+      "veces_mencionado_por_cliente": 7
+    },
+    "Apple Macbook Air (2026) 13.6\" M5 MDHJ4LL/A": {
+      "veces_nombrado_por_agente": 14,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Media Player Amazon Fire TV Stick HD (2024)": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 8
+    },
+    "Proyector DUB Premium DB38KIT 3800 Lúmenes": {
+      "veces_nombrado_por_agente": 8,
+      "veces_mencionado_por_cliente": 6
+    },
+    "Freidora Eléctrica Krab KBFE45 1500 W 220v": {
+      "veces_nombrado_por_agente": 7,
+      "veces_mencionado_por_cliente": 7
+    },
+    "Licuadora Personal Xion XI-LI6 Bivolt": {
+      "veces_nombrado_por_agente": 7,
+      "veces_mencionado_por_cliente": 7
+    },
+    "Colonia DKNY Be Delicious Donna Karan": {
+      "veces_nombrado_por_agente": 7,
+      "veces_mencionado_por_cliente": 7
+    },
+    "Receptor FTA HTV Box H9 IPTV Wi-Fi 4K": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 8
+    },
+    "Afeitadora Eléctrica Philips OneBlade": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 8
+    },
+    "Proyector Xiaomi Wanbo X5 Pro 1100": {
+      "veces_nombrado_por_agente": 8,
+      "veces_mencionado_por_cliente": 6
+    },
+    "Speaker Portátil JBL PartyBox 710": {
+      "veces_nombrado_por_agente": 7,
+      "veces_mencionado_por_cliente": 7
+    },
+    "Pencil Apple Pro (2024) MX2D3AM/A": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 8
+    },
+    "Tablet Lenovo Idea Tab 11\" LTE": {
+      "veces_nombrado_por_agente": 14,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Perfume Azzaro Pour Homme EDT": {
+      "veces_nombrado_por_agente": 7,
+      "veces_mencionado_por_cliente": 7
+    },
+    "Auricular G-Tide Colorbeats": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 8
+    },
+    "Cable USB-C Xiaomi SJX10ZM": {
+      "veces_nombrado_por_agente": 7,
+      "veces_mencionado_por_cliente": 7
+    },
+    "Perfume Lattafa Afeef EDP": {
+      "veces_nombrado_por_agente": 7,
+      "veces_mencionado_por_cliente": 7
+    },
+    "Cámara Kodak Pixpro": {
+      "veces_nombrado_por_agente": 2,
+      "veces_mencionado_por_cliente": 12
+    },
+    "Blackview Xplore 1": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 8
+    },
+    "Xiaomi 17T Pro": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 8
+    },
+    "Auricular Inalámbrico Xiaomi Redmi Buds 8 Active -White": {
+      "veces_nombrado_por_agente": 13,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Tv Smart LED Hisense U6 Series 75U65QFC 75\" 4K Mini LED": {
+      "veces_nombrado_por_agente": 7,
+      "veces_mencionado_por_cliente": 6
+    },
+    "Micrófono Inalámbrico Hollyland Lark M2 Dúo USB-C": {
+      "veces_nombrado_por_agente": 7,
+      "veces_mencionado_por_cliente": 6
+    },
+    "Timbre Electrónico Satellite A-DB02 Inalámbrico": {
+      "veces_nombrado_por_agente": 7,
+      "veces_mencionado_por_cliente": 6
+    },
+    "Apple Macbook Neo (2026) 13\" A18 Pro MHFG4LL/A": {
+      "veces_nombrado_por_agente": 13,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Apple MacBook Neo (2026) 13\" A18 Pro MHFA4LL/A": {
+      "veces_nombrado_por_agente": 13,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Cafetera Expresso Xion XI-CM15 15BA 800 W 220v": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 7
+    },
+    "Reloj Smartwatch Garmin Forerunner 970 47 mm": {
+      "veces_nombrado_por_agente": 9,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Anteojos de Sol Smart Ray-Ban Meta Wayfarer": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 7
+    },
+    "Reloj Smartwatch Amazfit Active 3 Premium": {
+      "veces_nombrado_por_agente": 9,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Lámpara de Escritorio Xion XI-LAMP20 5W": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 7
+    },
+    "Cerradura Inteligente Moes WDL-B2 Wi-Fi": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 8
+    },
+    "Speaker Portátil JBL PartyBox Ultimate": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 7
+    },
+    "Lente Canon RF 70-200mm f/2.8L IS USM": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 8
+    },
+    "Radio Portátil Philips Altavoz AM/FM": {
+      "veces_nombrado_por_agente": 13,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Perfume Yves Saint Laurent Myslf EDP": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 7
+    },
+    "Apple iPad A16 (2025) 11\" MD4A4LL/A": {
+      "veces_nombrado_por_agente": 13,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Afeitadora Eléctrica VGR Recargable": {
+      "veces_nombrado_por_agente": 13,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Reloj Smartwatch Haylou Solar Neo 2": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 7
+    },
+    "Consola PlayStation 5 Disc Slim 4K": {
+      "veces_nombrado_por_agente": 13,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Perfume Maison Alhambra Salvo EDP": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 7
+    },
+    "Parlante Xion Xtreme XI-XT8 6.5\"": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 7
+    },
+    "Micrófono Inalámbrico Fifine M6": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 7
+    },
+    "Google Chromecast con Google TV": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 7
+    },
+    "Auricular Haylou X1 (2023) TWS": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 7
+    },
+    "Autoradio Pioneer MVH-85UB": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 7
+    },
+    "Reloj Smartwatch Mibro C4": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 7
+    },
+    "Xiaomi 15T": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 10
+    },
+    "Apple Watch S11 caja de aluminio en rose gold y correa banda deportivo en color light blush 42 mm S/M MEU04LW/A": {
+      "veces_nombrado_por_agente": 10,
+      "veces_mencionado_por_cliente": 2
+    },
+    "Consola Sony Playstation 4 Slim 2215B + Juego Call of Duty Modern Warfare II": {
+      "veces_nombrado_por_agente": 12,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Perfume Nishane Hundred Silent Ways X Extrait de Parfum": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 6
+    },
+    "Placa de Video MSI GeForce Shadow 2X OC Edition GDDR7": {
+      "veces_nombrado_por_agente": 12,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Perfume Lancôme La Vie Est Belle Vanille Nude EDP": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 7
+    },
+    "Soporte Multifuncional Ulanzi ST-06S para Celular": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 7
+    },
+    "Cámara Canon EOS T7 Kit 18-55mm f/3.5-5.6 IS II": {
+      "veces_nombrado_por_agente": 7,
+      "veces_mencionado_por_cliente": 5
+    },
+    "Perfume Maison Alhambra Galactic Men Exilir EDP": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 6
+    },
+    "Drone DJI Mini 5 Pro Fly More Combo (DJI RC-N3)": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 7
+    },
+    "Apple MacBook Neo (2026) 13\" A18 Pro MHFE4LL": {
+      "veces_nombrado_por_agente": 12,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Aspiradora Xiaomi Mir Robot Vacuum S40 Pro": {
+      "veces_nombrado_por_agente": 12,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Apple MacBook Pro (2025) 14\" M5 MDE34LL/A": {
+      "veces_nombrado_por_agente": 12,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Central Multimedia Xion XI-DD70A 7\" Wi-Fi": {
+      "veces_nombrado_por_agente": 12,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Bolsa de Dormir Evade 15 Bestway 180x75cm": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 6
+    },
+    "Balanza Xiaomi Mi Body Composition Scale": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 8
+    },
+    "Transmisor para Auto Satellite A-MP39B": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 6
+    },
+    "Afeitadora Inalámbrica Xion XI-HAIRONE": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 7
+    },
+    "Impresora Multifuncional Epson Ecotank": {
+      "veces_nombrado_por_agente": 2,
+      "veces_mencionado_por_cliente": 10
+    },
+    "Perfume Tommy Hilfiger Tommy Girl EDT": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 6
+    },
+    "Masajeador Eléctrico Mega Star FMA9": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 6
+    },
+    "Adaptador OTG Satellite USB-C a USB": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 6
+    },
+    "Perfume Lattafa Eclaire Banoffi EDP": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 6
+    },
+    "Perfume Versace Crystal Emerald EDP": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 6
+    },
+    "Adaptador UGreen USB-C 4 en 1 70336": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 7
+    },
+    "Adaptador Argom DisplayPort a HDMI": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 7
+    },
+    "Impresora Fotográfica Canon Selphy": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 7
+    },
+    "Perfume Calvin Klein Eternity EDP": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 6
+    },
+    "Speaker Portátil JBL GO Essential": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 8
+    },
+    "Tablet Xiaomi Poco Pad X1 11.2\"": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 6
+    },
+    "Aspirador Xiaomi Vacuum S40 Pro": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 6
+    },
+    "Reloj Casio F-91W-1DG Masculino": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 9
+    },
+    "Speaker Portátil JBL Xtreme 5": {
+      "veces_nombrado_por_agente": 8,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Auricular Haylou S30 Pro ANC": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 7
+    },
+    "Samsung Galaxy S24 Ultra SM": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 6
+    },
+    "Perfume Arqus La Bella EDP": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 6
+    },
+    "Pelota de Pilates Athletic": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 6
+    },
+    "Auricular Sony MDR-E9LP": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 6
+    },
+    "Compresor de Aire Gamma": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 6
+    },
+    "Depilador Philips Lumea": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 7
+    },
+    "Autoradio Pioneer DMH": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 8
+    },
+    "Motorola Moto G86 -1": {
+      "veces_nombrado_por_agente": 12,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Auricular Sony WH": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 7
+    },
+    "Mancuerna Bravo": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 7
+    },
+    "Realme Note 70": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 6
+    },
+    "Apple Watch S11 caja de aluminio en jet negro y correa banda deportivo en color negro 46 mm M/L MEUX4LW/A": {
+      "veces_nombrado_por_agente": 9,
+      "veces_mencionado_por_cliente": 2
+    },
+    "Notebook Gamer Acer Nitro V 16S AI ANV16S-41-R2DX 16\" AMD Ryzen 7 260": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 8
+    },
+    "Notebook ASUS Vivobook 15 - 15.6\" FHD Intel Core 5-120U DDR4 SSD M.2": {
+      "veces_nombrado_por_agente": 11,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Kit Karseell Maca Power Máscara Capilar 500mL + Aceite Capilar 50mL": {
+      "veces_nombrado_por_agente": 11,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Sistema de Micrófono Hollyland Lark M2 Mini Combo Inalámbrico": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 5
+    },
+    "Anteojos de Sol Smart Ray-Ban Meta Wayfarer Medium (Gen 2)": {
+      "veces_nombrado_por_agente": 8,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Kit Cortador de Pelo Wahl Deluxe Groom Pro 79305-3618 220v": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 5
+    },
+    "Proyector Wanbo Vali 1 Pro 900 Lúmenes Full HD Google TV": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 5
+    },
+    "Impresora 3D de Resina Elegoo Mars 5 4K 70 mm/h (EU)": {
+      "veces_nombrado_por_agente": 8,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Set Mini Perfume Lattafa Badee Al Oud Collection EDP": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 6
+    },
+    "Cargador de Pared Ugreen Nexode 25685 RG 65 W USB-C": {
+      "veces_nombrado_por_agente": 11,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Anteojos de Sol Smart Ray-Ban Meta Wayfarer (Gen 2)": {
+      "veces_nombrado_por_agente": 8,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Lector de Código de Barras Quanta QTLCB200 Basic 1D": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 5
+    },
+    "Media Player Amazon Fire TV Stick 3ra Generación 4K": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 6
+    },
+    "Soporte para TV Unique RC-1GE 37\" a 80\" Articulado": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 6
+    },
+    "Cable USB-C a Lightning Baseus Crystal Shine 20 W": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 6
+    },
+    "Impresora Multifuncional HP DeskJet 2975 Bivolt": {
+      "veces_nombrado_por_agente": 11,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Grifo Lorenzetti Loreneasy 5500W 220v – Blanco": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 6
+    },
+    "Kit Cuidado Facial Madagascar Centella Travel": {
+      "veces_nombrado_por_agente": 11,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Notebook HP 15- 15.6\" Intel Core i3- DDR4 SSD": {
+      "veces_nombrado_por_agente": 11,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Drone DJI Mini 3 Fly More Combo (DJI RC) (GL)": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 6
+    },
+    "Reloj Smartwatch Garmin Forerunner 265 46 mm": {
+      "veces_nombrado_por_agente": 10,
+      "veces_mencionado_por_cliente": 1
+    },
+    "Reloj Smartwatch Garmin Forerunner 165 Basic": {
+      "veces_nombrado_por_agente": 8,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Tablet Samsung Galaxy Tab S10 FE+ SM- 13.1\"": {
+      "veces_nombrado_por_agente": 11,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Perfume Lattafa Musaman White Intense EDP": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 6
+    },
+    "Mini Soplador 4Life Super Fan Recargable": {
+      "veces_nombrado_por_agente": 11,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Medidor de Presión Mega Star para Muñeca": {
+      "veces_nombrado_por_agente": 11,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Cargador de Pared Samsung EP- USB-C 25 W": {
+      "veces_nombrado_por_agente": 11,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Consola Sony PlayStation 5 Disc Slim 4K": {
+      "veces_nombrado_por_agente": 11,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Control GameSir X5 Lite Zenless USB-C": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 6
+    },
+    "Tablet Xiaomi Redmi Pad 2 9.7\" Wi-Fi": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 5
+    },
+    "Mini Impresora Térmica Satellite A": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 5
+    },
+    "Presentador Laser Satellite LR-26R": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 6
+    },
+    "Perfume Lattafa Musamam Dalal EDP": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 6
+    },
+    "Consola Nintendo Switch 2 UK/HK": {
+      "veces_nombrado_por_agente": 8,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Tablet Xiaomi Redmi Pad SE 11\"": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 6
+    },
+    "Perfume Bidaya Maktub Gold EDP": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 6
+    },
+    "Auricular JBL Endurance Race 2": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 7
+    },
+    "Speaker Portátil JBL Charge 6": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 5
+    },
+    "Auricular JBL Tune 520C USB-C": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 5
+    },
+    "Radio Portátil Sony ICF-F10": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 6
+    },
+    "Mouse Logitech Inalámbrico": {
+      "veces_nombrado_por_agente": 11,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Reloj Smartwatch Haylou 4S": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 5
+    },
+    "Auricular JBL Tune 780NC": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 5
+    },
+    "Cámara Digital JRKI": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 5
+    },
+    "Infinix Hot 60 Pro": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 6
+    },
+    "Radio Reloj Philco": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 6
+    },
+    "Drone DJI Lito 1": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 6
+    },
+    "Oukitel P1 Pro": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 7
+    },
+    "Oukitel P1": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 6
+    },
+    "Notebook Dell -5315 15.6\" Intel Core i5 1334U DDR4 512 SSD Touch": {
+      "veces_nombrado_por_agente": 10,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Notebook Acer Aspire Go 15 AG15-42P- 15.6\" AMD Ryzen 7 7730U SSD": {
+      "veces_nombrado_por_agente": 10,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Notebook Gamer Alienware 16 Aurora -7193 16\" Intel Core 7 240H": {
+      "veces_nombrado_por_agente": 10,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Lavarropas Automático Tokyo Cecilia Clean Mas Slim 6kg 1000rpm": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 5
+    },
+    "Notebook Samsung Galaxy Book4 -KS2US 15.6\" Intel i7-150U SSD": {
+      "veces_nombrado_por_agente": 10,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Impresora 3D Bambu LAB A1 Combo AMS Lite Multi Color 500mm/s": {
+      "veces_nombrado_por_agente": 7,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Lector/Grabador Externo Verbatim Slimline CD/DVD Writer USB": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 5
+    },
+    "Lavasecarropas Xion XI- Inverter Carga Frontal 1600 W 220v": {
+      "veces_nombrado_por_agente": 10,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Tv Smart QLED Xiaomi 85\" Ultra HD 4K Max 2025 L85MA-MAXEA": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 5
+    },
+    "Filamento para Impresora 3D Bambu Lab Pla PETG-CF 1.75 mm": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 5
+    },
+    "Microondas Samsung MS23K3513AK/ZS con Quick Defrost 220v": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 5
+    },
+    "Soporte de Celular Quanta QTSCA50 AirGrip 360° para Auto": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 6
+    },
+    "Notebook Gamer ASUS TUF F16 - 16\" Intel Core i7 14650HX": {
+      "veces_nombrado_por_agente": 10,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Control Inalámbrico Microsoft para Xbox Series X/S/One": {
+      "veces_nombrado_por_agente": 7,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Recortador de Pelo Xion XI-TRIMMER para Nariz y Orejas": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 5
+    },
+    "Cargador de Pared Xiaomi HyperCharge MDY-14-EE USB- W": {
+      "veces_nombrado_por_agente": 10,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Kit Cortador de Pelo Onida ON-P2 para Mascotas Bivolt": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 5
+    },
+    "Masajeador Eléctrico para Pies Mega Star FMA14 30 W": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 5
+    },
+    "Mouse Gamer Logitech Pro X2 Superstrike Lightspeed": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 6
+    },
+    "Monitor MSI Pro E14A LCD IPS 23.8\" Full Hz / 1 ms": {
+      "veces_nombrado_por_agente": 10,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Soporte para TV Satellite A- 26\" a 55\" Articulado": {
+      "veces_nombrado_por_agente": 10,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Consola Microsoft Xbox Series S Digital Edition": {
+      "veces_nombrado_por_agente": 10,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Tv Smart LED Xion 65\" 4K XI-LED65W Magic Remote": {
+      "veces_nombrado_por_agente": 10,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Apple MacBook Neo (2026) 13\" A18 Pro MHFH4LL/A": {
+      "veces_nombrado_por_agente": 10,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Proyector Wanbo Cube 2 Pro 500 Lúmenes Full HD": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Kit Corta Pelo VGR Stepless 3 en 1 Recargable": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 5
+    },
+    "Samsung Galaxy Tab S10 Lite SM- 10.9\" + Pen": {
+      "veces_nombrado_por_agente": 10,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Apple Macbook Air (2026) 13.6\" M5 MDHF4LL/A": {
+      "veces_nombrado_por_agente": 10,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Apple Macbook Air (2026) 13.6\" M5 MDHH4LL/A": {
+      "veces_nombrado_por_agente": 10,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Cable USB Xiaomi CTL01ZMC USB-C a Lightning": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 5
+    },
+    "Mouse Gamer Attack Shark X11 1K Inalámbrico": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 5
+    },
+    "Speaker Portátil JBL PartyBox Encore 2 Plus": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 5
+    },
+    "Gatillo Gamer Krab KBMT10 Fire para Celular": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 5
+    },
+    "Perfume Nishane Hacivat Extrait de Parfum": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 5
+    },
+    "Cortador de Pelo Mondial TR-01 para Nariz": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 5
+    },
+    "Speaker Portátil JBL PartyBox 520 Bivolt": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 5
+    },
+    "Colonia Victoria's Secret Pure Seduction": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 5
+    },
+    "Cargador Portátil Xiaomi 10.000 mAh 33 W": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 6
+    },
+    "Balanza Digital de Cocina Mega Star BC52": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 6
+    },
+    "Control Inalámbrico GameSir Nova 2 Lite": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 5
+    },
+    "Freidora Air Fryer Tokyo Frigge Cyclone": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 5
+    },
+    "Perfume Jacques Bogart Silver Scent EDT": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 5
+    },
+    "Kit Tablet Keen 15 Pro Max 10.1\" Wi-Fi": {
+      "veces_nombrado_por_agente": 10,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Colonia Victoria's Secret Bare Vanilla": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 5
+    },
+    "Reloj Smartwatch Xiaomi Redmi Watch 6": {
+      "veces_nombrado_por_agente": 7,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Medidor de Presión Arterial Mega Star": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 5
+    },
+    "Conversor TV Digital Satellite ADTR07": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 6
+    },
+    "Auricular QCY H3S BH25H3SA Wireless": {
+      "veces_nombrado_por_agente": 7,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Reloj Smartwatch Amazfit GTR 3 Pro": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 5
+    },
+    "Tv Smart LED Xion 32\" HD LE32SLIM": {
+      "veces_nombrado_por_agente": 10,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Equipo para Pintura Hoby Gamma": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 5
+    },
+    "Reloj Smartwatch Blackview R10": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 5
+    },
+    "Perfume Bidaya Habibi King EDP": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 5
+    },
+    "Pendrive Kingston Exodia S USB": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 6
+    },
+    "Auricular Blackview AirBuds 13": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 7
+    },
+    "Dedales Gamer para Smartphone": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 5
+    },
+    "Teclado Inalámbrico Logitech": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Perfume Sospiro Vibrato EDP": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 5
+    },
+    "Kit Tablet C Idea 7\" Wi-Fi": {
+      "veces_nombrado_por_agente": 10,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Guillotina Foska Tamaño A4": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 5
+    },
+    "Motorola Edge 60 Pro -1": {
+      "veces_nombrado_por_agente": 10,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Apple iPhone 13 Pro Max": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 6
+    },
+    "Samsung Galaxy S26+ SM": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Pistola de Calor Gamma": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 6
+    },
+    "Perfume Afnan 9 PM EDP": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 6
+    },
+    "Motorola Moto G06 -2": {
+      "veces_nombrado_por_agente": 10,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Tv Smart QLED Gamer Xiaomi 75\" 4K Google Tv A Pro 2026 Wi L75MB-APPH -Fi": {
+      "veces_nombrado_por_agente": 7,
+      "veces_mencionado_por_cliente": 2
+    },
+    "Notebook Gamer Lenovo Legion 5 83LY0007US 15.1\" Intel Core i9 14900HX": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 5
+    },
+    "Notebook Gamer ROG Zephyrus OLED 14\" AMD Ryzen AI 9 GeForce Ti": {
+      "veces_nombrado_por_agente": 9,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Modelador de Pelo Dyson Airwrap Complete Long HS08 1300 W 220v": {
+      "veces_nombrado_por_agente": 9,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Adaptador Inalámbrico Carlinkit CarPlay 5.0 2Air para Auto USB": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 5
+    },
+    "Filamento para Impresora 3D Creality Hyper Series PLA 1.75 mm": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Aspiradora Inteligente Roborock Qrevo Curv 5A1 18500 Pa 220v": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Tv Smart LED Samsung Crystal 55\" Ultra 4K Tizen UN55U8000F": {
+      "veces_nombrado_por_agente": 9,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Tv Smart QLED Xiaomi 55\" 4K A Pro 55 2026 Google Tv Wi-Fi": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Consola Keen Game Stick Lite 4K Ultra HD con 2 Controles": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 5
+    },
+    "Libro Electrónico Amazon Kindle 6\" Wi-Fi 11° Generación": {
+      "veces_nombrado_por_agente": 9,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Pantalla de Proyección Quanta QTTLT100 100\" con Trípode": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 5
+    },
+    "Notebook Gamer HP Victus 15- 15.6\" AMD Ryzen 7-7445 HS": {
+      "veces_nombrado_por_agente": 9,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Kit Tablet Keen 15 Pro Max 10.1\" Wi-Fi + Accesorios X": {
+      "veces_nombrado_por_agente": 9,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Reloj Smartwatch Garmin Venu 3S Stainless Steel Bezel": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Pantalla de Proyección Quanta QTTLT72 72\" con Tripode": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Perfume Al Wataniah Sabah Al Ward Garden Of Eden EDP": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 5
+    },
+    "Router Wireless Starlink Standard 4X Kit Tri Band 6": {
+      "veces_nombrado_por_agente": 9,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Speaker Amazon Echo Spot Alexa Smart 2024 con Reloj": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Drone DJI Mini 5 Pro Fly More Combo Plus (DJI RC 2)": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 5
+    },
+    "Tablet Samsung Galaxy Tab S10 FE SM- 10.9\" + S Pen": {
+      "veces_nombrado_por_agente": 9,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Cámara de Acción Insta360 X5 Essentials Bundle 8K": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Speaker Portátil JBL Partybox Encore Essential 2": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 5
+    },
+    "Tv Smart LG OLED Evo C4 OLED48C4PSA 48\" WebOS 4K": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 5
+    },
+    "Micrófono para Celular Satellite A- Inalámbrico": {
+      "veces_nombrado_por_agente": 9,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Tv Smart LED Samsung UN43U8000 43\" 4K UHD Tizen": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 5
+    },
+    "Perfume Hugo Boss Bottled Absolu Parfum Intense": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 5
+    },
+    "Apple Macbook Pro (2026) 16\" M5 Pro MGEC4LL/A": {
+      "veces_nombrado_por_agente": 9,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Multiestilizador BabylissPRO BNTSS-5PK 5 en 1": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Drone DJI Avata 360 Fly More Combo (DJI RC 2)": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 5
+    },
+    "Cargador Portátil Xiaomi 20.000 mAh 22.5 W": {
+      "veces_nombrado_por_agente": 9,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Perfume Carolina Herrera 212 VIP Black EDP": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 5
+    },
+    "Apple MacBook Air (2026) 15\" M5 MDVD4LL/A": {
+      "veces_nombrado_por_agente": 9,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Apple MacBook Pro (2025) 14\" M5 MDE14LL/A": {
+      "veces_nombrado_por_agente": 9,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Máscara Capilar Tsubaki Premium Ex Repair": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 5
+    },
+    "Tv Smart LED Xion 43\" Full HD LED43SMART": {
+      "veces_nombrado_por_agente": 9,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Kit Teclado + Mouse Inalámbrico Logitech": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Disco Duro Externo Seagate Expansion ()": {
+      "veces_nombrado_por_agente": 9,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Consola Sony Playstation 5 Digital Slim": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Auricular Inalámbrico QCY T13 TWS ANC 2": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Apple iPad Air (2025) 11\" M3 MC9W4LL/A": {
+      "veces_nombrado_por_agente": 9,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Consola Sony PlayStation 5 Dig Slim 4K": {
+      "veces_nombrado_por_agente": 9,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Adaptador Satellite AL-80 USB-C a HDMI": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 5
+    },
+    "Cámara Corporal Satellite CS05 Full HD": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 6
+    },
+    "Balanza Digital de Cocina Krab KBDC10": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 5
+    },
+    "Reloj Smartwatch Haylou LS11 RS5 LS19": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 5
+    },
+    "Repetidor Wi-Fi Xiaomi Range Extender": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 6
+    },
+    "Reloj Smartwatch Amazfit T-Rex 3 Pro": {
+      "veces_nombrado_por_agente": 7,
+      "veces_mencionado_por_cliente": 2
+    },
+    "Localizador Samsung Galaxy SmartTag2": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 5
+    },
+    "Soporte Quanta QTSNT10 para Notebook": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 5
+    },
+    "Cámara Canon PowerShot G7 X Mark III": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 5
+    },
+    "Reloj Smartwatch Blackview W70 Pro": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 5
+    },
+    "Reloj Smartwatch Haylou Vibe LS30": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 5
+    },
+    "Auricular Xiaomi Redmi Buds 5 Pro": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 6
+    },
+    "Bálsamo Labial Vaseline Therapy": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 6
+    },
+    "Reloj Smartwatch G-Tide S5 PRO": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Reloj Smartwatch Mibro Lite 3": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 6
+    },
+    "Perfume Lattafa Atheeri EDP": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 5
+    },
+    "Auricular Profesional Sony": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Perfume Versace Eros EDP": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 5
+    },
+    "Localizador Xiaomi Tag": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 5
+    },
+    "Infinix GT 30 Pro": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 5
+    },
+    "Xiaomi 14T Pro": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 5
+    },
+    "Notebook Lenovo IdeaPad Slim 5I 16IRH10R 83J1002KUS 16\" Intel Core 7 240H DDR5 SSD Touch": {
+      "veces_nombrado_por_agente": 8,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Memoria Micro SD SanDisk Extreme 190-/s U3 con Adaptador (SDSQXAA-128G-GN6MA)": {
+      "veces_nombrado_por_agente": 8,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Impresora 3D Bambu Lab H2C LV Combo con AMS 2 Pro Multi Color 1000 mm/s 220v": {
+      "veces_nombrado_por_agente": 7,
+      "veces_mencionado_por_cliente": 1
+    },
+    "Impresora 3D Bambu Lab P2S Combo con AMS 2 Pro 600mm/s Multi Color 110v": {
+      "veces_nombrado_por_agente": 8,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Notebook ASUS Zenbook 14 - OLED 14\" Intel Core Ultra 9 285H LPDDR5x SSD": {
+      "veces_nombrado_por_agente": 8,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Notebook Lenovo IdeaPad 3i Chromebook 15.6\" Intel Celeron LPDDR4x eMMC": {
+      "veces_nombrado_por_agente": 8,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Notebook Acer Aspire Lite AL15-36P-32XP 15.6\" Intel Core i3- DDR4 SSD": {
+      "veces_nombrado_por_agente": 8,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Notebook Acer Aspire Go 15 AG15-42P- 15.6\" AMD Ryzen 7-7730U DDR4 SSD": {
+      "veces_nombrado_por_agente": 8,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Notebook HP Omnibook 5 16- IA 16\" AMD Ryzen AI 7 350 LPDDR5X 512 SSD": {
+      "veces_nombrado_por_agente": 8,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Notebook ASUS Vivobook 15 - 15.6\" Intel Core i5-120U DDR4 SSD M.2": {
+      "veces_nombrado_por_agente": 8,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Cargador Pared de Autos Electrónicos Xion XI-EV7WALL Type 2 7,4kw": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Notebook Dell -7427 15.6\" Intel Core i7 1355U DDR5 512 SSD Touch": {
+      "veces_nombrado_por_agente": 8,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Cargador de Auto Link-It para Starlink Mini USB-A / USB-C 12v": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Memoria RAM DDR4 SO-DIMM Keepdata 3200 MHz 8 GHz KD32S22/8G": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Tratamiento Capilar Lilyeve Grow Turn Exosome Brush Ampoule": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Pencil Baseus Smooth Writing III 3 en 1 para IOS/Android/PC": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Tv Smart LED Xiaomi 65\" 4K Ultra HD Mi Tv 2025 L65MA A -APH": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Router Inalámbrico TP-Link TL- Portátil 3G/4G 10/100 Mbps": {
+      "veces_nombrado_por_agente": 8,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Kit Sistema de Seguridad para Hogar Smart Moes WSS-JM-S01": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Perfume Jean Paul Gaultier Le Beau Le Parfum EDP Intense": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Receptor de Audio Quanta QTRABT10 con Adaptador 3.5 mm": {
+      "veces_nombrado_por_agente": 8,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Notebook Dell 15.6\" Intel Core i5-1334U DDR4 SSD Touch": {
+      "veces_nombrado_por_agente": 8,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Cerradura Digital Xion XI-SL50 con Desbloqueo Dactilar": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Cargador Portátil Xiaomi UltraThin Magnetic 5.000 mAh": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Tv Smart Samsung Neo QLED 65\" 4K UHD QN65QN85DB Wi-Fi": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Tv Smart LED Hyundai 32\" HD Android Wi HYEM32HD -Fi": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Cámara Sony ZV-E10 II Kit 16-50mm f/3.5-5.6 OSS II": {
+      "veces_nombrado_por_agente": 7,
+      "veces_mencionado_por_cliente": 1
+    },
+    "Speaker Portátil Xiaomi Sound Party MDZ-39-DB 50 W": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Crema Facial Celimax Pore + Dark Spot Brightening": {
+      "veces_nombrado_por_agente": 8,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Colonia Victoria's Secret Pure Seduction Cashmere": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Reloj Smartwatch Samsung Galaxy Watch6 SM- 44 mm": {
+      "veces_nombrado_por_agente": 8,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Notebook Asus VivoBook Go - 15.6\" Intel DDR4 UFS": {
+      "veces_nombrado_por_agente": 8,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Perfume Jean Paul Gaultier Scandal Absolu Parfum": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Apple MacBook Neo (2026) 13\" A18 Pro MHFF4LL/A": {
+      "veces_nombrado_por_agente": 8,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Apple Macbook Neo (2026) 13\" A18 Pro MHFC4LL/A": {
+      "veces_nombrado_por_agente": 8,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Estabilizador para Smartphone Hohem iSteady M7": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 5
+    },
+    "Apple MacBook Pro (2026) 14\" M5 Pro MGDR4LL/A": {
+      "veces_nombrado_por_agente": 8,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Reloj Smartwatch Amazfit Active Round Premium": {
+      "veces_nombrado_por_agente": 8,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Humidificador de Aire Britania BUD05B Bivolt": {
+      "veces_nombrado_por_agente": 8,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Reloj Smartwatch Garmin Forerunner 165 Music": {
+      "veces_nombrado_por_agente": 7,
+      "veces_mencionado_por_cliente": 1
+    },
+    "Vianda Térmica Eléctrica Mega Star BA60 40 W": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Moto Eléctrica Smartfy BE07BL 500 W 55 km/h": {
+      "veces_nombrado_por_agente": 8,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Monitor MSI PRO E12VL IPS 22\" 120 Hz / 1 ms": {
+      "veces_nombrado_por_agente": 8,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Cuchilla Reemplazable Philips OneBlade Mode": {
+      "veces_nombrado_por_agente": 8,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Control Inalámbrico GameSir G7 Pro Tri-mode": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Perfume Antonio Banderas Spirit For Men EDT": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Kit Mini Mixer Quanta Pro 3 en 1 QTMP40 4 W": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Media Player Onn Google TV Streaming Box 4K": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Media Player Amazon Fire TV Stick HD (2025)": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Lente de Realidad Virtual Meta Quest 3S VR": {
+      "veces_nombrado_por_agente": 7,
+      "veces_mencionado_por_cliente": 1
+    },
+    "Tablet Lenovo Tab 11\" Fifa World Cup Wi-Fi": {
+      "veces_nombrado_por_agente": 8,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Moto Eléctrica Smartfy BE07P 500 W 55 km/h": {
+      "veces_nombrado_por_agente": 8,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Tablet Samsung Galaxy Tab S10 FE SM- 10.9\"": {
+      "veces_nombrado_por_agente": 8,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Perfume Ted Lapidus Lapidus Pour Homme EDT": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Calculadora Científica Casio FX-82LA Plus": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 5
+    },
+    "Anteojos Xiaomi Bloqueadores de Luz Azul": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Spray Corporal Armaf Club de Nuit Iconic": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Disco Duro Externo Toshiba Canvio Basics": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 5
+    },
+    "Auricular QCY Buds Crossky C10 BH24CT01A": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 5
+    },
+    "Anteojos Smart Oakley Meta HSTN 00W8002": {
+      "veces_nombrado_por_agente": 7,
+      "veces_mencionado_por_cliente": 1
+    },
+    "Impresora 3D Bambu LAB A1 Mini 500mm/s": {
+      "veces_nombrado_por_agente": 8,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Cámara DJI Osmo Pocket 3 Creator Combo": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Tratamiento Revlon Uniq All In One Red": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Cocina Infrarroja Mega Star ER60B 220v": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Aspiradora Tineco Floor One S5 Bivolt": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 2
+    },
+    "Machete Truper MACH-18 Doble Filo 18\"": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Cooler para Notebook Satellite A-CP45": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Aspiradora Gamma 2202-12L Hoby 1000 W": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Micrófono Inalámbrico Xion XI-MICWDUO": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 5
+    },
+    "Cámara Canon EOS R8 Cuerpo (Box Kit)": {
+      "veces_nombrado_por_agente": 8,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Reloj Smartwatch Garmin Vivoactive 6": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 2
+    },
+    "Guitarra Clásica Palmer 39″ PC13-BLS": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Pencil Baseus Smooth Writing Serie 2": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Perfume Lancôme La Vie Est Belle EDP": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 5
+    },
+    "Lente Canon RF 24-70mm f/2.8L IS USM": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 5
+    },
+    "Aspirador Xiaomi Vacuum Cleaner G20": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Cafetera Eléctrica Krab 600 W 220v": {
+      "veces_nombrado_por_agente": 8,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Apple Mac mini M4 (2024) MU9E3LL/A": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Reproductor MP3 Powerpack MPTF-15": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Cepillo Secador Xion XI-GLOWLISS": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Whisky Johnnie Walker Blue Label": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Mouse Inalámbrico Gamer Logitech": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 5
+    },
+    "Auricular Gamer Onikuma X88 RGB": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Shampoo Kerasys Propolis Energy": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Adaptador 3.5 mm a USB-C Ugreen": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 5
+    },
+    "Linterna LED Truper Recargable": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Perfume Calvin Klein CK Be EDT": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Speaker Portátil JBL Boombox 3": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Perfume Lattafa Yara Candy EDP": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Receptor TV Box Smart R69 8K": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Impresora Epson Surecolor SC": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Speaker Portátil JBL Clip 5": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Speaker Portátil JBL Flip 6": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Reloj de Mesa Satellite AC": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 5
+    },
+    "Xiaomi Redmi Note 14 Pro+": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 2
+    },
+    "Speaker Portátil JBL GO 5": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Auricular JBL Tune 730BT": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Panel Abba Eros Notavel": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Cámara Sony ZV-E10 II": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 2
+    },
+    "Reloj Huawei Watch D2": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Drone Hetzer GT3 Mini": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Auricular QCY T13 TWS": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Lavarropa Consul CWH": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Teclado USB Logitech": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Xiaomi Poco C81 Pro": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Apple iPhone 15 Pro": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 5
+    },
+    "MP3 Sony Walkman NW": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 5
+    },
+    "Fernet Branca": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Apple Watch S11 caja de aluminio en jet negro y correa banda deportivo en color negro 42 mm S/M MEQT4LW/A": {
+      "veces_nombrado_por_agente": 7,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Notebook ASUS VivoBook GO -WS51 OLED 15.6\" AMD Ryzen 5 40 DDR4 SSD M.2": {
+      "veces_nombrado_por_agente": 7,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Mouse Gamer Attack Shark R5 Ultra Carbon Fiber Dongle 8K Inalámbrico": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Crema para Contorno de Ojos Numbuzin N.9 NAD+ Retinol Volumetox": {
+      "veces_nombrado_por_agente": 7,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Tv Smart Sony Bravia 2 II K-55S20M2 (2025) 55\" 4K UHD Google TV": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Anteojos de Sol Smart Ray-Ban Meta Wayfarer (Gen 2) Polarizado": {
+      "veces_nombrado_por_agente": 7,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Anteojos Smart Ray-Ban Meta Wayfarer con Filtro Azul-violeta": {
+      "veces_nombrado_por_agente": 7,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Cargador de Pared Ugreen Nexode Mini 90666 30 W USB-C (EU)": {
+      "veces_nombrado_por_agente": 7,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Memoria Micro SD SanDisk Ultra /s C10 (SDSQUNR-032G-GN3MA)": {
+      "veces_nombrado_por_agente": 7,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Adaptador de Corriente Apple USB-C MD3J4ZM/A 20 W (Brasil)": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Soporte para TV de Pie Unique RC-5A 37\" a 70\" con Rueditas": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Volante Fanatec Gran Turismo DD PRO (8 NM) para PS5/PS4/PC": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Planchita BaBylissPRO BABNT9559UZ Nano Titanium 38 mm 220v": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Mascarilla Reparadora Capilar Shiseido Fino Premium Touch": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 2
+    },
+    "Anafe a Inducción Xion XI-EHI41 Templado 4 Hornallas 220v": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Guantes de Motocross Probiker MCS-01C Masculino Tamaño L": {
+      "veces_nombrado_por_agente": 7,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Tv Smart Neo QLED Samsung QN65QN70FAG 65\" 4K Tizen Wi-Fi": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Impresora 3D de Resina Elegoo Saturn 4 12K 70 mm/h (EU)": {
+      "veces_nombrado_por_agente": 7,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Perfume Giorgio Armani Stronger Whith You Intensely EDP": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 1
+    },
+    "Sensor de Temperatura y Humedad Sonoff Zigbee SNZB-02D": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Monitor Gamer Gigabyte GS25F2A 25\" 240 Hz FHD Hz 1 ms": {
+      "veces_nombrado_por_agente": 7,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Balanza Digital Portátil Quanta QTBDP50 para Equipaje": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Micrófono Inalámbrico Boya BY-V1 (1TX+1RX) Lightning": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 1
+    },
+    "Refill para Base Gabaón Cushion 2 Natural SPF 50 New": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Freidora Eléctrica Air Fryer Krab KBFE10 2200 W 220v": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Filamento para Impresora 3D Elegoo PETG Pro 1.75 mm": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Cafetera Espresso Xion Crema Touch XI- 1350 W 220v": {
+      "veces_nombrado_por_agente": 7,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Media Player Amazon Fire TV Stick 4K Plus Ultra HD": {
+      "veces_nombrado_por_agente": 7,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Cafetera Espresso Xion XI-CM24 3 en 1 1600 W 220v": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Cámara Canon EOS R8 Kit 24-50mm f/4.5-6.3 IS STM": {
+      "veces_nombrado_por_agente": 7,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Cepillo Secador Wavytalk Blowout Boost Ionic 206": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Adaptador Multifunción UGreen USB-C 5 en 1 15495": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Machete Truper MACH-18X Doble Filo con Funda 18\"": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Perfume Paco Rabanne Fame In Love Elixir Parfum": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Kit Profesional de Corte VGR 3 en 1 Recargable": {
+      "veces_nombrado_por_agente": 7,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Apple MacBook Neo (2026) 13\" A18 Pro MHFD4LL/A": {
+      "veces_nombrado_por_agente": 7,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Filamento para Impresora 3D Elegoo PLA 1.75 mm": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Estuche Teclado Zagg Pro Keys iPad Pro 12.9''": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Tablet Amazon Fire 7 Kids Edition 12° Gen 7''": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Speaker Inteligente Xiaomi Smart Speaker L05G": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Toca Disco de Transmisión Directa Pionner DJ": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Micrófono Boya Mini-16 Inalámbrico Lightning": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Speaker JBL PartyBox Stage 320 240 W Bivolt": {
+      "veces_nombrado_por_agente": 7,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Drone DJI Lito X1 Fly More Combo (DJI RC 2)": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Freidora Air Fryer Xion XI-FR74 1500 W 220v": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Cámara Fujifilm Instax Mini 12 Instantánea": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Cortador de Pelo Xion XI-HAIR55 Recargable": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Tendedero de Piso Mor Slim Extensible 6105": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Reloj Casio MQ-24-7B2LDF Analógico Unissex": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Apple MacBook Air (2026) 15\" M5 MDVQ4LL/A": {
+      "veces_nombrado_por_agente": 7,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Lente de Realidad Virtual Meta Quest 3 VR": {
+      "veces_nombrado_por_agente": 7,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Apple MacBook Air (2026) 15\" M5 MDV94LL/A": {
+      "veces_nombrado_por_agente": 7,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Consola PlayStation 5 Digital Slim EUR 4K": {
+      "veces_nombrado_por_agente": 7,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Tv Smart LED Xion XI-LED50FHD 50\" Full HD": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Cable de Audio Ugreen Jack 3.5mm a 2 RCA": {
+      "veces_nombrado_por_agente": 7,
+      "veces_mencionado_por_cliente": 0
+    },
+    "HDMI Splitter Satellite 4K A-HD08 4 en 1": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Auricular Gamer Havit FUXI-H5D-N 3.5 mm": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Perfume Lattafa Pride Vintage Radio EDP": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Extensor HDMI Satellite A- Inalámbrico": {
+      "veces_nombrado_por_agente": 7,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Auricular Inalámbrico QCY T13 TWS ANC": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Drone DJI Mini 4K Fly More Combo (GL)": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Perfume Armaf Club de Nuit Maleka EDP": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Auricular Jabra Evolve 20 Duo MS USB": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 4
+    },
+    "SSD 2.5\" Keepdata L21 500//s (-L21)": {
+      "veces_nombrado_por_agente": 7,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Lente Canon RF 28-70mm f/2.8 IS STM": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Consola Sony PlayStation 5 Slim 4K": {
+      "veces_nombrado_por_agente": 7,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Impresora 3D Bambu Lab P2S 600mm/s": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Perfume Lattafa Khamrah Dukhan EDP": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Perfume Christian Dior Sauvage EDP": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Perfume Christian Dior J'adore EDP": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Auricular Inalámbrico G-Tide L21": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Controladora Pioneer DJ DDJ-FLX4": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Mouse Inalámbrico Quanta QTMSS10": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Calculadora Científica Casio CW": {
+      "veces_nombrado_por_agente": 7,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Reloj Smartwatch Huawei Band 11": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Reloj Smartwatch G-Tide R5 Lite": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Adaptador Baseus USB-C a USB-A": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Kit Taladro Xion XI-TOOLHD695K": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Soundbar JBL Cinema 3.1 200 W": {
+      "veces_nombrado_por_agente": 7,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Lente Canon EF 50mm f/1.8 STM": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Micrófono Quanta QTMIC200 XLR": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Speaker Portátil JBL Charge 5": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Impresora Térmica FTX 2\" USB": {
+      "veces_nombrado_por_agente": 7,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Perfume Lattafa Yara Moi EDP": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Cable HDMI Quanta QTHDMI20": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Auricular G-Tide Clip On": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Pasta Térmica Artic MX-4": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Xiaomi Poco X7 Pro": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Realme Note 60x": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Google Pixel 9": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Oukitel WP60": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 4
+    },
+    "Apple Watch S11 caja de aluminio en gris espacial y correa banda deportivo en color negro 42 mm S/M MEQW4LW/A": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Reproductor Multimedia Google Chromecast 3ra. Generación 200 APPS (Latinoamericano)": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Kit Gamer Teclado + Mouse + Stand + Adaptador Keen Mix Lite 4 en 1 para Celular": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Tv Smart LED Xiaomi S Pro QD-Mini LED 75\" (2026) L75MB-SPH 4K 144Hz Google TV": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Notebook Lenovo V15 G4 AMN 83CQ0025US 15.6\" AMD Ryzen 3 7320U LPDDR5 SSD": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Moldeador de Pelo Dyson Airwrap Co-anda2x Straight+Wavy HS09 1700 W 220v": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Control Inalámbrico Sony Playstation DualSense para PS5 God Of War 20th": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Notebook Gamer Acer Nitro V ANV15-52-57XK 15.6\" Intel Core i5-13420H": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Estuche Teclado Samsung Book Cover Slim EF- para Galaxy Tab S10 FE+": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Fijador en Polvo Capilar Morfose Ossion Hair Styling Powder 3 en 1": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Perfume Jean Paul Gaultier \"Le Male\" Elixir Absolu Parfum Intense": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Notebook Gamer Acer Nitro V16 ANV16-72-72ZY 16\" Intel Core 7 240H": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Notebook ASUS Vivobook - 15.6\" Intel Core i7-13620H DDR4 512 SSD": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Consola Microsoft Xbox Series X (Reacondicionado) (Sin garantía)": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Monitor Samsung Essential S3 LS24D300GAN IPS 24\" Full Hz / 5 ms": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Notebook Gamer HP Victus 15- 15.6\" Intel Core i5-13420H 512 SSD": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Pencil Baseus Smooth Writing 2 Series Charging Stylus para iPad": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Notebook ASUS Vivobook Go 15 - 15.6\" Intel Celeron DDR4 SSD M.2": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Estación de Energía Portátil Bluetti Premium 100 V2 2000 W 220v": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 2
+    },
+    "Notebook Gamer HP OMEN 16 Slim 16- 16\" Intel Core Ultra 9-285H": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 0
+    },
+    "LED Anular Satellite A-MK10 con 3 Soportes + Tripode de 2.10 m": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 2
+    },
+    "Correa de Silicona 4Life Ocean para Apple Watch 42/44/45/49 mm": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Baby Call Hubble Nursery Pal Deluxe Twin HCTNPDL2 5\" FHD Wi-Fi": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Tarjeta de Expansión Western Digital WD_BLACK C50 para Xbox": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Cámara de Vigilancia Hikvision Domo DS-2CE56C0T-IRP Interno": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Notebook Alienware Aurora -7568 16\" Intel Core i7-240H SSD": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Horno para Pizza a Gas Xion XI-PIZZA2 con Piedra Giratoria": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 2
+    },
+    "Cámara de Vigilancia Hikvision Cam Bullet DS-2CE16D0T-LPFS": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Sérum Facial Medicube PDRN Pink Collagen Exosome Shot 2000": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Reloj Smartwatch Samsung Galaxy Watch Ultra SM- LTE 47 mm": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Tablet Samsung Galaxy Tab S11 Ultra SM- 14.6\" Wi-Fi + Pen": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Soporte para TV de Pie Xion XI-SOCART 42'' a 85'' – Negro": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Auricular Earpods Apple con conector Lightning MMTN2AM/A": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Cepillo de Limpieza Satellite GB-62 para Parrillas USB-C": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Secador de Pelo Dyson Supersonic Nural HD16 1600 W 220v": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Perfume Antonio Banderas King Of Seduction Absolute EDT": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Aspiradora Roborock Morph F25 RT WD5M7B 20.000 Pa 220v": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Estuche Protector Spigen Liquid Air para iPhone 17 Pro": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Cuchilla de Repuesto Philips OneBlade para Recortador": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Planchita BaBylissPRO Optima 3000 Nano Titanium 32 mm": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Placa de Video MSI GeForce Ventus 2X OC Edition GDDR7": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Kit CCTV de Vigilancia NVR Hikvision 4 CH + 2 Cámaras": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Modelador de Pelo Dyson Airwrap I.D. HS08 1300 W 220v": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 1
+    },
+    "Cargador Inalámbrico Ugreen Magnético 5.000 mAh 15 W": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Controlador Pioneer DJ AlphaTheta DDJ-FLX2 2 Canales": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Secador de Pelo Remington Shine Therapy Avocado D13A": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Auricular/Intercomunicador para Casco Xion XI-MOTOBT": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Router Ubiquiti U7-PRO Unifi AP AC 2x2 MIMO 6GHz/2.": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 2
+    },
+    "Controlador Corsair Elgato Stream Deck XL 10GAT9901": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Mixer Krab Multifuncional 3 en 1 KBMX31 600 W 220v": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Reloj Casio AW-48HE-1AVDF Analógico/Digital Unisex": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Secador de Pelo Quanta Compact Look QTSCP20 2000 W": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Monitor Xion XI-MNT24 LED 24\" Full HD 75 Hz / 6 ms": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Reloj Casio -1B2VDF Masculino Analógico Masculino": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Pizarra Digital Infantil Keen Writing Tablet 8.5\"": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Cortador de Pelos Mondial BG-04 SuperGloom Bivolt": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Termómetro Digital para Cocina Tramontina Utilita": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Estufa Halógena Speed Oscilante SE3V con 3V 1200W": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Adaptador Baseus L41 USB-C a USB-C + Jack 3.5 mm": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 1
+    },
+    "Proyector Wanbo Mozart 1 Pro 900 Lúmenes Full HD": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 2
+    },
+    "Impresora de Corte Silhouette Cameo 5 Alpha Plus": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 2
+    },
+    "Papel Adhesivo Silhouette para Raspar 5 unidades": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Drone DJI Lito X1 Fly More Combo Plus (DJI RC 2)": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Serúm Antiedad Gabaón Idebenone Prestige Ampoule": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Nintendo Switch OLED The Legend of Zelda Edition": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Cámara Canon EOS RP Kit 24-105mm f/4-7.1 IS STM": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Reloj Casio MTP-VD01-3EVUDF Analógico Masculino": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 2
+    },
+    "Perfume Armaf Club de Nuit Urban Man Elixir EDP": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Radio Comunicador Baofeng UV-5RH Multi Band 10W": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Aspirador Smart Xiaomi Mi Robot Vacuum H40 110v": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Perfume Infantil Air-Val Marvel Spider-Man EDT": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Calculadora Científica Casio Plus 2nd Edition": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Cámara de Acción Gopro 4K Film (CHDHF-131-AT)": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 2
+    },
+    "Pilas Recargables Philips AA x 4 R6B4RTU25/97": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 2
+    },
+    "Cargador de Pared Xiaomi MDY-17-EF USB-A 45 W": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Sarten Eléctrica Speed con Tapa SSE-35 1500W": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Pantalla de Proyección Quanta QTTLM100I 100\"": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Estuche Potector Gerutek Para Ipad Mini 8.3\"": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Perfume Givenchy Ange Ou Démon Le Secret EDP": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Speaker Portátil Fujita Japan Emi 1 mini Max": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Aspirador Xiaomi Truclean W20 Wet Dry Vacuum": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Aspiradora Robot Xiaomi Vacuum S40 10000 Pa": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Perfume Paris Corner Emir Cherry Gossip EDP": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Perfume Antonio Banderas Blue Seduction EDT": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Trajes de Lluvia Delta Masculino Tamaño EG": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Afeitadora Eléctrica VGR 2 en 1 Recargable": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Estufa de Cuarzo Eléctica Krab 2200 W 220v": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Control Gamer Scuf Envision Pro V2 para PC": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Control Gamesirt X3 Pro Wired para Android": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Drone DJI Air 3S Fly More Combo (DJI RC 2)": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Perfume Ferrari Scuderia Ferrari Black EDT": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Perfume Paris Corner Marshmallow Blush EDP": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Media Player Xiaomi Mi TV Box S 2da Gen 4K": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Apple MacBook Pro (2025) 14\" M5 MDE54LL/A": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Máquina de Corte Silhouette Cameo 5 Alpha": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Perfume Lattafa Musamam Black Intense EDP": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Perfume Armaf Dunescape Dubai Extrait EDP": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Porta Cápsulas Mondial Dolce Gusto CPC-DG": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Soporte para TV de Pie Kolke 32'' a 70''": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Lente AR/XR RayNeo Air 4 Pro 201\" 120 Hz": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Perfume Lattafa Mayar Cherry Intense EDP": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Perfume Lattafa Ishq Al Shuyukh Gold EDP": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Hidrolavadora Gamma Pro Wash 1500 1200 W": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Perfume Armaf Club de Nuit Impériale EDP": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Cámara Sony Cinema ILME-FX30B 4K Cuerpo": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Medidor de Presión Mega Star para Brazo": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Mini Cámara Digital Llavero Satellite A": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Gaveta para HD Externo 2.5 Ugreen 30848": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Pantalla Interactiva Joog SG55LPTAD 55\"": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Soporte para Celular Baseus Halo Series": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Forro de Asiento con Gel para Bicicleta": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Radio Comunicador Baofeng 5 W -470 MHz": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Base Gabaón Cushion 1 Claro SPF 50 New": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Estetoscopio Littmann 5809 Classic III": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 1
+    },
+    "Balanza Digital Comercial Krab KBBDC40": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 2
+    },
+    "Mesa Portátil para Notebook/Tablet HM3": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Reloj Smartwatch Garmin Forerunner 265": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Radio Portatil Panasonic RF-P50D FM/AM": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Base en Barra Elroel Cover Cream Stick": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Suplemento Good Energy Omega 3 1000 mg": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Radio Portatil Xion XI-RA5 AM/FM 220v": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Receptor FTA UniTV S1 K10 4K Ultra HD": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Perfume Christian Dior Miss Dior EDP": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Radio Comunicador Baofeng UV-5R Mini": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Licuadora Britania Turbo 900 W 220v": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Mouse Pad Steelseries Qck Heavy XXL": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Podador de Ramas Altas Truper 18401": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Jarra Eléctrica Xion XI-GL44 2200 W": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Cámara Canon EOS R6 Mark II Cuerpo": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 1
+    },
+    "Mochila Xiaomi Casual Daypack 2076": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Auricular Haylou Flowbuds N55 HT01": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Perfume Paco Rabanne 1 Million EDT": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Perfume Lattafa Al Noble Ameer EDP": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Reloj Smartwatch Haylou Solar Lite": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Perfume Lattafa His Confession EDP": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Aspiradora Robot Xion XI-VCROBOT20": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Radio Walkie Talkie Motorola 25KM": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Micro System Mega Star USB Bivolt": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Barra de Sonido Xion XI--2 8800 W": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Controlador Pioneer DJ AlphaTheta": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Kit Reloj Smartwatch G-Tide Power": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Estabilizador Hohem iSteady X3 SE": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Control Sony para PS4 Dualshock 4": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Speaker Portátil JBL PartyBox 130": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Botella de Tinta Epson -AL 70 ml": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Volante Logitech para PS4/PS5/PC": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Cargador de Pilas Philips Bivolt": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Apple iPad Mini 7 8.3\" MXN93LL/A": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Cabina de Fotos Photo Booth 360°": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Tapón Cebador para Termo Stanley": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Auricular Argom SkeiPods E72 ARG": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Reloj Smartwatch Amazfit Balance": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Perfume Yves Saint Laurent Y EDP": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Webcam Insta360 Link 2 Pro 4K AI": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Llanta RCX 16 5X100 6.5\" 1149 BP": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Jaula Tilta para Cámara Canon R8": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Tostadora Krab KBTE75 750 W 220v": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Perfume Armaf Odyssey Candee EDP": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Tablet Xiaomi Poco Pad M1 12.1\"": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Termo Tramontina Exata con Pico": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Drone DJI FLIP (DJI RC 2) (GL)": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Tobillera Bravo para Polea Par": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Adaptador USB-A a USB-C UGreen": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Lavavajillas Xion XI-LVV6 220V": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Trípode Automatico Ulanzi MT86": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Speaker Satellite USB para PC": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Speaker Portátil JBL Tuner FM": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Ulefone Armor 28 Ultra Rugged": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Kit Perfume Sense Laverne EDP": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Cámara Hanin Z5S Instantánea": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Consola Nintendo Switch OLED": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Perfume Lattafa Layaan EDP": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Cámara Vlogging Sony ZV-1F": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Cámara Canon PowerShot HS": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Adaptador Auxiliar UGreen": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Perfume Sense Laverne EDP": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Cámara Polaroid Now Gen 2": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Cafetera Xion XI-CM6 220v": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Selladora a Pedal Sulpack": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Reloj Smartwatch Mibro A3": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Cámara DJI Osmo Pocket 3": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 2
+    },
+    "Auricular G-Tide C1 Lite": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Mouse Satellite A-30 USB": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Cable HDMI Krab Full HD": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Volante Moza R5 para PC": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Microfono Shure SM-58LC": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Drone DJI Mini 4K (GL)": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Extensor Xiaomi RD10M": {
+      "veces_nombrado_por_agente": 6,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Autoradio Pioneer DEH": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Trípode SmallRig AD14": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Auricular HYE HYEAIR3": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Huawei Pura 80 Ultra": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Tecno Camon 30S CLA5": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Tocadiscos Sony PS": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Huawei Pura 80 Pro": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Infinix Hot 60i": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Realme C85 Pro": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 3
+    },
+    "Apple Watch S11 caja de aluminio en gris espacial y correa banda deportivo en color negro 46 mm S/M MEV04LW/A": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Lente de Realidad Virtual Sony PlayStation VR2 CFI-ZVR1WX + Horizon VR Call of the Mountain": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Apple Watch SE 3 caja de aluminio starlight y correa en color starlight 40 mm S/M MEH34LW/A": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 1
+    },
+    "Notebook ASUS Zenbook Duo -IS99T OLED 14\" Intel Core Ultra 9 285H LPDDR5X SSD Touch": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Cepillo Secador BaByliss Pro Hot Air Styling Brush Ionic 2.5\" BNTHBLV250UZ 220v": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Placa de Video Zotac Gaming GeForce Ti Solid SFF OC Edition GDDR7 (ZT--10P)": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Notebook Lenovo Ideapad 1 82VG00WXUS 15.6\" AMD Ryzen 5 7520U LPDDR5 256 SSD": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Teclado Gamer Mecánico Attack Shark X68 HE 60% RGB 8K USB-C Switch Magnetic": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 2
+    },
+    "Memoria SD Lexar Professional Gold 1800x 280-/s C10 U3 V60 UHS-II (-BNNNG)": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Notebook ASUS Vivobook 15 - 15.6\" Intel Core i7-13620H DDR4 512 SSD M.2": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Cámara Canon EOS R50 V Mirrorless 4K Kit RF-S 14-30mm f/4-6.3 IS STM PZ": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 1
+    },
+    "Tv Smart LED Xiaomi 65\" 4K Ultra HD Tv A Series Google Tv Wi 2026 -Fi": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Máquina Lanzapelotas Inteligente Pongbot Pace S para Tenis 396 Modos": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Notebook HP OmniBook 16- 16\" Ultra 7-255U LPDDR5x SSD Touch – Silver": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Cámara Canon EOS R50 Mirrorless 4K Kit RF-S 18-45mm f/4.5-6.3 IS STM": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 1
+    },
+    "Regulador Automático de Voltaje Forza 6000VA/3000 W 3 NEMA Universal": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 2
+    },
+    "Notebook Asus VivoBook 15 - 14\" intel Core i5-1334U SSD- Quiet Blue": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Notebook ASUS Vivobook 15 - 15.6\" Intel Core i7-13620H DDR4 512 SSD": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Notebook Gamer Lenovo Legion Pro OLED 16\" Intel Core Ultra 9 275HX": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 2
+    },
+    "Sistema de Micrófono Hollyland Lark A1 Mini Duo USB-C Inalámbrico": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 1
+    },
+    "Reloj Smartwatch Samsung Galaxy Watch Ultra SM- (2025) LTE 47 mm": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Kit Cámara de Acción Insta360 X4 Travel Bundle- Negro (CINSABMA)": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 1
+    },
+    "Notebook HP Chromebook 11A- LED 11.6\" Intel Celeron LPDDR2 eMMC": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Silla de Escritorio Ergonómica Sihoo M57- 3D con Soporte Lumbar": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Notebook Gamer Asus TUF - 15.6\" AMD Ryzen 7 170 GDDR6 DDR5 SSD": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Televisor Smart LED Hisense U6 Series 75U65QFC 75\" 4K Mini LED": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 2
+    },
+    "Notebook Dell Latitude 3450 14\" Intel Core i3-1315U DDR5 SSD": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Monitor Gamer Xiaomi G27I P27FDA-RGGL IPS 27\" Full Hz / 1 ms": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Aspiradora Inteligente Xiaomi Mi Robot Vacuum S40C 5000 Pa": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Cargador Inalámbrico Ugreen Uno Magnético 5.000 mAh 20 W": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Notebook HP 15- 15.6\" Intel Core i5-1334U DDR4 SSD Touch": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Auricular Apple Airpods 4 Cancelación de Ruido MXP93LL/A": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 2
+    },
+    "Auricular Motorola Moto Buds Loop Crystals by Swarovski": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 2
+    },
+    "Estabilizador de Voltaje Satellite A-VR42 1500 W Bivolt": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 2
+    },
+    "Estación de Energía Portátil Bluetti AC70P 1000 W 220v": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 2
+    },
+    "Estuche Protector 4Life Magsafe para iPhone 17 Pro Max": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 2
+    },
+    "Aspiradora Inteligente Dreame X50 Ultra Complete 110v": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 0
+    },
+    "SSD M.2 NVMe Sandisk Plus 3200-/S (SDSSDA3N-2T00-G26)": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Patineta Eléctrica Xiaomi Mi Scooter 6 Pro BHR08QQGL": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Notebook HP 15- 15.6\" Ryzen 5 7520U LPDDR5 SSD Touch": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Deshumidificador Xiaomi Smart Dehumidifier Lite 220v": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Reloj Smartwatch Samsung Galaxy Watch7 SM- LTE 44 mm": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Soporte para TV FTX FTX68-221 23'' a 43'' Articulado": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 2
+    },
+    "Cámara de Acción Gopro Hero 12 Black (CHDHX-121-RW)": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 2
+    },
+    "Freidora Air Fryer Digital Xion XI-FR75 1500 W 220v": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 2
+    },
+    "Notebook HP 17- 17.3\" AMD Ryzen 5 7520U LPDDR5 SSD": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Tablet Samsung Galaxy Tab S10 Lite SM- 10.9\" Wi-Fi": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Cargador de Auto Link-It para Router Starlink Mini": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 2
+    },
+    "Mascarilla Facial Medicube Collagen Night Wrapping": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 2
+    },
+    "Cámara de Acción DJI Osmo Action 6 Standard Combo": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 1
+    },
+    "Bicicleta Ebike Eléctrica Bluhan V8 Pro 20\" 750 W": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 1
+    },
+    "Cortador de Pelo Wahl Legend 08594-008 Recargable": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 2
+    },
+    "Notebook Dell 15.6\" Intel Core i5-1334U DDR4 SSD": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Moldeador de Pelo Dyson Airwrap HS05 1300 W 110v": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Cargador Portátil UGreen Magsafe 20 W 10.000 mAh": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Kit de Micrófono para Streaming Satellite A-MK06": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 2
+    },
+    "Auricular Xiaomi Redmi Neo Headphone Inalámbrico": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 2
+    },
+    "Perfume Xerjoff Blend Tony Iommi Deified Parfum": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 2
+    },
+    "Cargador Portátil G-Tide Slim 01 5.000 mAh 20 W": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 2
+    },
+    "Trajes de Lluvia Delta Flex Masculino Tamaño M": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Apple Macbook Neo (2026) 13\" A18 Pro MHFH4CI/A": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Aspirador Xiaomi Mi Robot Vacuum X20 Max 220v": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Aspiradora Tineco Floor One Stretch S6 Bivolt": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 1
+    },
+    "Afeitadora Wahl Micro Power Shaver Recargable": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 2
+    },
+    "Monitor Gamer BenQ ZOWIE + LED 24.1\" Full Hz": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Drone DJI Neo 2 Fly More Combo (Sin Control)": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 1
+    },
+    "Apple AirTag 2.ª Generación (2026) MFEA4BE/A": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 2
+    },
+    "Cargador de Pared Apple USB-C 20W MWVV3AM/A": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 1
+    },
+    "Balanza Digital Comercial Mega Star Bivolt": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Barra de Sonido Xion XI-BAR45 4000 W 220v": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Cable DisplayPort FTX M/M FTX-DP8K-AG1 8K": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 1
+    },
+    "Adaptador Ugreen Auxiliar 3.5 mm a 70601": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Aceite Capilar Karseell Maca Essence Oil": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 2
+    },
+    "Perfume Stella Dustin Espada Guaraní EDP": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 2
+    },
+    "Cargador Portátil Xiaomi 20.000mAh 33 W": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Licuadora Personal Xion XI- 600 W 220v": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Tablet Samsung Galaxy Tab A11 SM- 8.7\"": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Humidificador de Aire Mega Star Bivolt": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Extensor de Señal Tp-Link TL- 300 Mbps": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Adaptador de Viaje Universal Satellite": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 2
+    },
+    "Cable DisplayPort 1.2 Ugreen 4K 10245": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Monopatín Eléctrico Navee ST3 Pro 10\"": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 1
+    },
+    "Cooler para Notebook Satellite A-CP40": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 2
+    },
+    "Pencil Apple 2da Generación MU8F2AM/A": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 2
+    },
+    "SSD M.2 Kingston SNV3S/1000G 6000-/S": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Reloj Smartwatch Garmin Venu 4 41 mm": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Adaptador Nano USB TP-Link UB5A 5.3": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Apple iPad A16 (2025) 11\" MD4H4LL/A": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Colonia Victoria's Secret Romantic": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 2
+    },
+    "Mancuerna Circular Bravo Cub Goma": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Auricular Inalámbrico Sony ULT WH": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 2
+    },
+    "Reloj Casio F-91W-3DG Masculino": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Cámara Fujifilm Instax Mini 12": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 2
+    },
+    "Auricular QCY MeloBuds N50 TWS": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 2
+    },
+    "Aspiradora Robot Xiaomi S40C": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 2
+    },
+    "Cafetera Quanta QTCMC50 220V": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 2
+    },
+    "Cable HDMI Quanta QTHDMI100": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 2
+    },
+    "Aspiradora Britania 1250 W": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Estufa a Gas Xion XI-GAS33": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 2
+    },
+    "Reloj Haylou Solar 5 LS20": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Cámara Compacta Kodak M35": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 2
+    },
+    "Reloj Smartwatch Xiaomi 2": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 2
+    },
+    "Auricular QCY H3 Pro ANC": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 2
+    },
+    "Samsung Galaxy S25+ SM": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 2
+    },
+    "SSD 2.5\" Kingston s": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Reloj Casio -2AVDF": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Blackview Pro 4G": {
+      "veces_nombrado_por_agente": 5,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Apple Watch Ultra 3 (GPS + Cellular) caja de titanium black y correa alpine loop en color black 49 mm MF0X4BE/A": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Apple Watch Ultra 3 (GPS + Cellular caja de titanio negro y correa en color negro ocean 49 mm MF0J4LW/A": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Notebook Gamer Acer Predator Helios 18 AI PH18-73-962W 18\" Intel Core Ultra 9 275HX GDDR7": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Notebook/Tablet Dell Plus 2 en 1 -7144BLU 16\" Intel Core Ultra 7 256V LPDDR5x SSD Touch": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Notebook Lenovo IdeaPad Slim 3 83K700G8US 15ARP10 15.3\" AMD Ryzen 7 170 DDR5 SSD Touch": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "GPS Garmin Striker Vivid 7SV GT52 (010-02553-01) + Transductor GT20-TM (010-01960-00)": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 1
+    },
+    "Soporte de Techo para Automóvil StarStore 006 para Starlink Mini + adaptador 12V": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Notebook Acer Aspire 14 AI A14-52M-72FH 14\" Intel Core Ultra 7 256V LPDDR5x SSD": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Home Theather Sony Bravia Theatre System 6 HT-S60 5.1 Dolby Atmos 1000 W Wi-Fi": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Notebook Gamer Acer Nitro V 16 ANV16-72-933F 16\" Intel Core 9 270H GDDR7 SSD": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Tv Smart Mini-LED Hisense M7 Series 55M7QG 55\" 4K Ultra HD Google TV Wi-Fi": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Kit Joico Moisture Recovery Shampoo 1L + Acondicionador 1L + Bálsamo 500mL": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Notebook Gamer HP Victus 15- 15.6\" Intel Core i7-13620H GDDR6 DDR4 SSD": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Tv Smart Mini LED Xiaomi 65\" (2025) 4K Ultra HD Google Tv L65MA-SPLEA": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Control Inalámbrico Sony Playstation DualSense para PS5 + Cable USB-C": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Anteojos de Sol Smart Ray-Ban Meta Wayfarer (Gen 2) Polarizado Large": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Notebook ASUS Zenbook 14 OLED - 14\" AMD Ryzen AI 7 350 DDR5X SSD M.2": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Notebook Gamer Lenovo LOQ 15IRX10 15.6\" Intel Core i5 NVIDIA GeForce": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Sistema de Transmisión de Video Hollyland Pyro S 4K HDMI Inalámbrico": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 1
+    },
+    "Placa de Video Gigabyte GeForce Aero OC Edition GDDR7 (GV- OC-12GD)": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Notebook ASUS Vivobook 15 - 15.6\" Intel Core i3-1315U DDR4 SSD M.2": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Secador y Moldeador de Pelo Dyson Airwrap Complete Long HS08 1300": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 1
+    },
+    "Tablet Lenovo Idea Tab Pro 12.7\" Wi-Fi Teclado + Pen + Auricular": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Notebook HP Omnibook 7 16- 16\" Intel Core 9 270H DDR5 SSD Touch": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Horno de Pizza Eléctrico Xion XI-PIZZAE4 con Piedra 1200 W 220v": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Secador y Modelador de Pelo Dyson Airwrap i.d. HS09 1300 W 220v": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Placa de Video ASUS GeForce OC Edition GDDR7 (90YV0N12-MVAA00)": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Placa de Video Gigabyte GeForce Ti Eagle MAX OC Edition GDDR7": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Notebook Dell 15 -7322 15.6\" AMD Ryzen 7 7730U DDR4 SSD Touch": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Sistema de Micrófono Hollyland Lark Max 2 Combo Inalámbrico 4": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 1
+    },
+    "Kit Wella Invigo Nutri-Enrich Shampoo 1L + Acondicionador 1L": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Interruptor de Luz Inteligente Moes WRS-US1-L + RF 1 Botones": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Televisor Smart LED Crystal Samsung UN50U8000FG 50\" 4K Tizen": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 1
+    },
+    "Procesador CPU AMD Ryzen 7 9800X3D 4.7 GHz AM5 (Sin Cooler)": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Estuche con Teclado Magnético 4Life 360° para iPad 10.9/11": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Televisor Smart LED LG 75UA8000PSB (2025) 75\" 4K UHD WebOS": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 1
+    },
+    "Notebook Gamer ROG Zephyrus G14 14\" AMD Ryzen 9 270 GDDR7": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Placa de video MSI GeForce Ti Shadow 3X OC Edition GDDR7": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Aspiradora y Soplador Portátil Satellite A- Inalámbrico": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Soporte para Monitor FTX FTX66- 17'' a 32'' Articulado": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Monitor Xiaomi A27I P27FBA-RAGL IPS 27\" Full Hz / 6 ms": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Cooler Be quiet! Pure Rock 3 120mm 190 W PWM para CPU": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Motor para Automatización de Cortinas Moes Zigbee ZC": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 1
+    },
+    "Tablet Samsung Galaxy Tab S11 SM- 11\" Wi-Fi + S Pen": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Patineta Eléctrica Xiaomi 6 Ultra BHR08PZUS 1200 W": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Reloj Smartwatch Garmin Forerunner 165 Basic 43 mm": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Modelador de Pelo Dyson Airwarp HS08 Complete 220v": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 1
+    },
+    "Lavarropas Automático Xion XI-LAV66X Inverter 220v": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 1
+    },
+    "Memoria RAM DDR5 Kingston 5600 MHz Fury Beast -16": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Control Remoto Universal Kolke 3 en 1 Inalámbrico": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Mini PC PNY NVIDIA DGX Spark GB10 ARM LPDDR5X SSD": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Kit Teclado + Mouse Xion XI-KBCOMBOW3 Inalámbrico": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 1
+    },
+    "Reloj Smartwatch Samsung Galaxy Watch7 SM- 44 mm": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Teclado Gamer Onikuma Gaming 96% RGB Inalámbrico": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Reloj Smartwatch Samsung Galaxy Watch8 SM- 40 mm": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Pulsera para Polar Loop SoftWeave Band S-M + M-L": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Barra de Sonido Soundbar Xiaomi MDZ-34 2.0 24 W": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Pencil Xiaomi Redmi Smart Pen para Redmi Pad Se": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Placa de Video Zotac Gaming GeForce Solid GDDR7": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Mouse Inalámbrico Logitech Pro X Superlight 2SE": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Cargador Portátil Xiaomi PowerBank 22.5 mAh USB": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Anteojos Fotocromáticos Smart Oakley Meta HSTN": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Drone DJI Avata 2 Fly Smart Combo (3 baterías)": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Auricular Gamer Onikuma Gaming RGB Inalámbrico": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Apple Macbook Neo (2026) 13\" A18 Pro MHFJ4LL/A": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Tablet Xiaomi Pad 7 Pro 11.2\" + Pen + Teclado": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Apple MacBook Pro (2026) 14\" M5 Pro MJ3D4LL/A": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Apple Macbook Pro (2026) 16\" M5 Pro MGE64LL/A": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Apple MacBook Pro (2026) 14\" M5 Pro MJ3E4LL/A": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Cámara Canon EOS Kit 18-45mm f/4.5-6.3 IS STM": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Cámara Sony a7 V (ILCE-7M5) Mirrorless Cuerpo": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 1
+    },
+    "Monitor BenQ Mobiuz LCD 23.8\" Full Hz / 1 ms": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Ampolla Facial Madagascar Centella Tea-Trica": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Reloj Smartwatch Mobvoi TicWatch Pro 5 48 mm": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Reloj Smartwatch Garmin Forerunner 570 42 mm": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 1
+    },
+    "Termo Stanley Mate System Classic con Manija": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 1
+    },
+    "Cámara de Acción Insta360 X5 CINSAAHA () 8K": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Tv Smart LED Xion XI-LED50W 50\" 4K Whale TV": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Reloj Smartwatch Garmin Forerunner 55 42 mm": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 1
+    },
+    "Lector de Tarjetas Ugreen 2 en 1 USB 3.0 SD": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 1
+    },
+    "Anteojos de Sol Smart Oakley Meta Vanguard": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Moto Eléctrica Smartfy BE07R 500 W 55 km/h": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Modem Portátil LTE 4G/ 150 Mbps Recargable": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Reloj Casio MTP--7AUDF Analógico Masculino": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Apple MacBook Air (2026) 15\" M5 MDVU4LL/A": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Microondas Samsung MS20A3010AL/ZS- W 220v": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Licuadora Britania Inoxidable 1200 W 220v": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Tv Smart QLED TCL 32\" FHD 32S5K Google Tv": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Aceite de CBD Koba Full Spectrum 1500 mg": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 1
+    },
+    "Barra de Sonido Sony HT-S40R 5.1CH 600 W": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 1
+    },
+    "Radio Comunicador Baofeng UV-5R Band 5W": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Auricular FTX E07S-BK (Bone Conduction)": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Teclado + Mouse FTX FTXGK02 Inalámbrico": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Impresora 3D Bambu Lab P2S 600mm/s 110v": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Laminador Plastificadora Royal A4 220v": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Apple iPad Air (2025) 11\" M3 MCA04LL/A": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Apple iPad Air 11 (2026) 13\" MH5U4LL/A": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Aspiradora Xiaomi Mi Robot Vacuum X20+": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Lentes de Sol Inteligentes Mingtawn 4K": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Router Xiaomi Mesh System Doble Banda": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Auricular Gamer Redragon Cronus 3.5mm": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Auricular QCY MeloBuds N70i BH25HT18A": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Colonia Victoria's Secret Love Spell": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 1
+    },
+    "Auricular QCY MeloBuds N70 BH25HT18A": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 1
+    },
+    "Loción Corporal Thierry Mugler Angel": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 1
+    },
+    "Consola Nintendo Switch 2 Mario Kart": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 1
+    },
+    "Sistema TP-Link Deco X55 2402Mbps 6": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Auricular Sony con Noise Cancelling": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Cámara Sony a7 IV (ILCE-7M4) Cuerpo": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 1
+    },
+    "Perfume Lattafa Asad Zanzíbar EDP": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Radio Comunicador Baofeng HD 2 W": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Reloj Smartwatch Amazfit T-Rex 3": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 1
+    },
+    "Cargador Samsung USB-C EP- 45 W": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Soporte para TV Kolke 23\"a 43\"": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Gabinete Lian Li Plus EVO ARGB": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Cámara Canon PowerShot V1 Vlog": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 1
+    },
+    "Proyector Bak BK- 140 ANSI HD": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Adaptador Quanta 150 Mbps USB": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Drone DJI Neo 2 (Sin Control)": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Cámara Canon EOS R10 Cuerpo": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 1
+    },
+    "Reloj Haylou Iron Neo LS28": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Pendrive Sandisk Drive Go": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Autoradio Pioneer DMH- 9\"": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Autoradio Mega Star 9\"": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Speaker Xion XI- TWS": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Drone Hetzer Pro Max": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Motorola Moto G56 -1": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Motorola Moto G17 -1": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Adaptador Cudy USB": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Router TP-Link 6": {
+      "veces_nombrado_por_agente": 4,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Apple Watch S11 caja de aluminio en gris espacial y correa banda deportivo en color negro 46 mm M/L MEV44LW/A": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Notebook/Tablet Dell Inspiron 2 en 1 -7137 14\" Intel Core Ultra 7 256V LPDDR5x SSD Touch": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Notebook Microsoft Surface Pro EP2-23860 13\" Snapdragon X Plus LPDDR5x 512 SSD Touch": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Kit L'Oréal Professionnel Paris Absolut Repair Shampoo 1.5L + Acondicionador 750mL": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Notebook Lenovo Yoga Slim 7 83HM004ULM 15.3\" Intel Core Ultra 7 258V LPDDR5X Touch": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Pencil Xiaomi Redmi Smart Pen 2da. Generación para Redmi Pad Pro 2da Generación": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Notebook Samsung Galaxy Book 6 U7 -KG3US 14\" Intel Core Ultra 7 355 LPDDR5x SSD": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Notebook Gamer Alienware 16X Aurora -9599 16\" Intel Core Ultra 9 275HX GeForce": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Notebook ASUS Zenbook S14 OLED 14\" Intel Core Ultra 7-258V LPDDR5X SSD Touch": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Notebook Gamer Lenovo Legion Pro 5 83LT000EUS 16\" AMD Ryzen R9-8945HX 1T SSD": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Mini Computadora de Escritorio Beelink SER5 MAX AMD Ryzen 7 6800U LPDDR5 SSD": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Notebook Gamer MSI Katana B14WEK-001US 15.6\" Intel Core i7 14650HX GDDR7 SSD": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Notebook Lenovo IdeaPad Slim 3 15ARP10 15.3\" AMD Ryzen 7 170 DDR5 SSD Touch": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Kit Karseell Shampoo 70mL + Acondicionador 70mL + Mascarilla Capilar 100mL": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Cámara Canon EOS R50 Kit 18-45mmf/4.5-6.3 + Lente 55-210mm f/5-7.1 IS STM": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Placa de Video ASUS TUF Gaming GeForce GDDR7 OC Edition (90YV0LZ0-M0NA00)": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Kit Gamer Onikuma 5 en 1 Teclado + Mouse + Mousepad + Auricular + Soporte": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Notebook Dell 16 Plus -9052 16\" Intel Core Ultra 9-288V LPDDR5X SSD Touch": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Notebook Acer Chromebook -4H-C0BR IPS 15.6\" Intel Celeron LPDDR4X eMMC": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Notebook Asus VivoBook S -WH79 14\" Intel Core Ultra 7 258V LPDDR5X SSD": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Placa de Video ASUS TUF Gaming GeForce Ti GDDR7 OC Edition (TUF--016G)": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Cámara de Vigilancia IP HiLook Network Speed Dome PTZ--DE 2 Mp Full °": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Mouse Gamer Razer DeathAdder V4 Pro RZ01-05330100-R3U1 8K Inalámbrico": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Monitor Gamer Samsung Odyssey G6 LS27FG602SN QD-OLED 27\" Hz / 0.03 ms": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Notebook ASUS Vivobook 15 -WS51 15.6\" Intel Core i5-1334U DDR4 SSD": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Kit Planchita Babyliss Pro 32 mm + Secador Babyliss Pro Nano Gold": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Kit Planchita BaBylissPRO + Cepillo Secador BaBylissPRO BNTLVPP44": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Sistema de Intercomunicación Hollyland Solidcom SE-6S Inalámbrico": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Horno Eléctrio Ninja Woodfire 8 en 1 para Exteriores 1700 W 110v": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Silla de Escritorio Ergonómica Sihoo M18- 2D con Soporte Lumbar": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Proyector Epson EpiqVision Flex CO-FH02 Full Lúmenes Android TV": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Moldeador de Pelo Dyson Airwrap Complete Long HS08 1300 W 220v": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Tv Smart QLED Xiaomi -MAXEA 100\" (2025) 4K Ultra HD Android Tv": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Micrófono DJI Mic Mini 2 (2 TX + 1 Mobile RX + Charging Case)": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Notebook Asus Vivobook 14 - 14\" Intel Core i7-1355U DDR4 SSD": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Monitor Gamer LG UltraGear 27GX704A-B OLED 27'' Hz / 0.03 ms": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Pulsera Inteligente WHOOP MG Life Health and Fitness Tracker": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Lector de Memoria Lexar -Slot USB-A/C MicroSD/SD /s (-BNBNG)": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Correa Milanese Loop 4Life para Apple Watch caja de 38/40 mm": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Secador de Pelo Remington Mod Damage Protection 2200 W 220v": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Freidora Air Fryer Xion XI- con Cesto de Vidrio 1700 W 220v": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Máquina de Helado Ninja Swirl by CREAMi 13 en 1 800 W 110v": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Monitor Samsung Odyssey G50D LS32DG502EN IPS 32\" Hz / 1 ms": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Soporte para 2 Monitores FTX FTX46- 17'' a 32'' Articulado": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Auricular Gamer Inalámbrico Corsair Void Elite 7.1 RGB -NA": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Notebook Asus VivoBook - 15.6\" Intel Core i5-120U DDR4 SSD": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Placa de Video Gigabyte GeForce Ti Eagle OC Edition GDDR7": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Cámara de Seguridad IP Satellite A- con 2 Antenas Externo": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Cámara Boroscopio Articulado Satellite A- para Smartphone": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Placa de Video MSI GeForce Ti Ventus 3X OC Edition GDDR7": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Kit Joico Moisture Recovery Duo Shampoo + Acondicionador": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Cámara de Vigilancia IP TP-Link Tapo QHD con Panel Solar": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Cámara de Vigilancia Inteligente TP-Link Tapo FHD Wi-Fi": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Lavarropas Automático Xion XI-LAV88X Carga Frontal 220v": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Lavarropas Automática Xion XI-LAV75 con Carga Superior": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Cargador Portátil Argom PowerBank ARG- USB-C 5.000 mAh": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Micrófono DJI Mic Mini 2 (2 TX + 1 RX + Charging Case)": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Samsung Galaxy Tab S10 Lite SM- 10.9\" + Pen + Estuche": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Tv Smart LED LG 50\" 4K UHD AI ThinQ webOS 24 50UT7300": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Memoria RAM DDR4 SO-DIMM Keepdata 2400 MHz KD24S17/4G": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Memoria RAM DDR3 SO-DIMM Keepdata 1600 MHz KD16S11/8G": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Lavasecarropas Automática Xion XI- Carga Frontal 220v": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Procesador CPU AMD Ryzen 5 5500 3.6 GHz (Con Cooler)": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Soporte para Notebook Havit NV- 15.6\" 360° Ajustable": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Máquina para Hacer Helados Ninja Creami Deluxe 120v": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Cafetera Espresso Mondial Dolce Latte Touch C-28- W": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Cargador Portátil G-Tide P1 10.000 mAh USB + USB-C": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Botella de Tinta Canon para Impresoras Canon Pixma": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Secarropas Xion XI-SEC81 Carga Frontal 1600 W 220v": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Cortador de Frutas y Verduras Spolu Manual Pequeño": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Reloj Smartwatch Black Shark S3 Classic BS- 1.43\"": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Silla de Escritorio Gamer GTPLAYER con Reposapiés": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Kit Teclado + Mouse Xion XI-KBCOMBOW2 Inalámbrico": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Extensor de Señal Wi-Fi Xiaomi Mi Range Extender": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Planchita BaBylissPRO Iónica Nano Titanium 32 mm": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Router Inalámbrico TP-Link Deco S7 -Band 600mbps": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Kit GPS Garmin Astro 430 + Collar para Perro T 5": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Patineta Eléctrica Xiaomi Mi Scooter Electric 6": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Kit Corta Pelo y Trimmer Voyager VGR Recargable": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "GPS Garmin Striker 4 + Transductor de Doble Haz": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Balanza Digital para Equipaje Satellite A- 40kg": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Monitor AOC Q27G41ZDF QD-OLED 27\" Hz / 0.03 ms": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Tablet Xiaomi Redmi Pad 2 Pro 12.1\" Wifi128 GB": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Grabadora de Voz Plaud Note Pro AI con ChatGPT": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Reloj Casio LTP-VT01L-1BUDF Analógico Femenino": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Reloj Smartwatch Garmin Forerunner 170 42.6 mm": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Apple MacBook Pro (2026) 16\" M5 Max MGE94LL/A": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Estabilizador de Energía Forza 8 Salidas 220v": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Memoria RAM DDR4 Kingston 3200 MHz Fury Beast": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Cámara Digital AgfaPhoto Zoom 8x + Memoria SD": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Kit Cepillo Secador Enzo 1500 W 7 en 1 Bivolt": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Impresora Multifuncional Epson EcoTank Bivolt": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Reloj Casio Vintage F-94WA-9DG Digital Unisex": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Tablet Samsung Tab S10+ 12.4\" + Teclado y Pen": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Cámara DJI Osmo Action 5 Pro Adventure Combo": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Nobreak UPS Hikvision DS- 2000VA 1200 W 220v": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "SSD 2.5\" SanDisk Plus 535-/S SDSSDA-1T00-G27": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Cocina Eléctrica Onida ON-01 1 Hornalla 220v": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Cargador de Pared Samsung Duo EP- 2USB-C 50W": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Tablet Samsung Galaxy Tab S6 Lite SM- 10.4\"": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Apple MacBook Air (2026) 13.6\" M5 MDHG4LL/A": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Cámara IP Xiaomi MI Home Security BHR08BNGL": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Estufa Eléctrica Quanta Duoflow 2000 W 220v": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Impresora Térmica para Tatuaje Satellite A": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Control 8Bitdo Lite 2 para Nintendo Switch": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Moto Eléctrica Smartfy BE07G 500 W 55 km/h": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Perfume Givenchy L&#039;interdit Rouge EDP": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "SSD M.2 NVMe Keepdata Turbo 2400-/s (-J12)": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Apple MacBook Air (2026) 15\" M5 MDVC4LL/A": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Apple MacBook Pro (2025) 14\" M5 MDE64LL/A": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Apple MacBook Air (2026) 15\" M5 MDVH4LL/A": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Reloj Smartwatch Xiaomi Band 10 - Silver": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Consola Sony Playstation 5 Standard Slim": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Radio Portátil Xion XI-RA28BT AM/FM//USB": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Extensor de Cobertura Wi-Fi TP-Link Band": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Reloj Casio -1E2VDF Analógico Masculino": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Anillo Smart RingConn Gen 2 Air Talla 7": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Teclado Gamer Redragon Shiva -1 RGB USB": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Mouse Logitech Lightsync RGB Gamer USB": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Estetoscopio Littmann 5861 Classic III": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Anteojos de Sol Smart Oakley Meta HSTN": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Samsung Galaxy Tab S11 SM- 11\" + S Pen": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Router TP-Link Archer AX12 1201 Mbps 6": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Reloj Smartwatch Amazfit T-Rex Ultra 2": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "SSD 2.5\" Keepdata SATA 3 550//s (-L21)": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Kit de Micrófono Mega Star Inalámbrico": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Trituradora de Papel Satellite A- 220v": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Auricular Sony WF- 11HS True Wireless": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Volante Logitech 941-000157 para Xbox": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "SSD 2.5\" Western Digital Green -/s ()": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Impresora Multifuncional HP Laser Jet": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Funda Havit HVG- para Notebook 15.6\"": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Cámara Sony a7R V (ILCE-7RM5) Cuerpo": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Cargador para Auto Baseus 60 W USB-C": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Speaker Satellite Gamer para PC 2.0": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Cocina Eléctrica Krab 1000 W 1 Boca": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Sistema Wi-Fi Xiaomi Mesh System NE": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Manta Térmica Eléctrica Nappo 120 W": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Gabinete Gamer Satellite 4 Coolers": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Máquina de Coser Portátil Nappo 6v": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Tablet Samsung Tab A9 SM- 8.7\" LTE": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Notebook HP 14- 14\" Intel DDR4 UFS": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Tablet Samsung Galaxy A11 SM- 8.7\"": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Tableta Gráfica Wacom One Small 7\"": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Speaker Portátil JBL PartyBox 320": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Kit 4 en 1 VGR Stepless Pro 220v": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Apple iPad Mini 7 8.3\" MXN83LL/A": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Cargador Samsung EP- USB-C 25 W": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Placa Madre MSI -A PRO AM4 DDR4": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Cámara Sony Alpha a6400 Cuerpo": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Auricular Realme Buds Lite ENC": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Auricular Gamer HP USB 3.5 mm": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Lector de Memoria Mtek 6 en 1": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Tablet Lenovo Tab 10.1\" Wi-Fi": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Máquina de Pan Moulinex 720 W": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Reloj Casio -1AVDF Masculino": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Heladera Xion XI- Frío Seco": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Cámara Sony a6700 () Cuerpo": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Drone LYZRC Pro Max con GPS": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Motorola Moto G86 Power -6": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Apple iPhone 11 MHDA3LZ/A": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Mouse Gamer Logitech Hero": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Flash Godox III Universal": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Teclado FTX Inalámbrico": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Proyector Acer Lúmenes": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Motorola Moto E15 -8": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Motorola Moto G15 -2": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Micrófono Fifine RGB": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Motorola Moto G06 -3": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Motorola Moto G05 -2": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Motorola Edge 60 -1": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Motorola Edge 70 -4": {
+      "veces_nombrado_por_agente": 3,
+      "veces_mencionado_por_cliente": 0
+    },
+    "Impresora Multifuncional Epson Ecotank 3 en 1": {
+      "veces_nombrado_por_agente": 2,
+      "veces_mencionado_por_cliente": 0
+    }
+  }
+}

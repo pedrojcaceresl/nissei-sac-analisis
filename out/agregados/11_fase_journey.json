@@ -1,0 +1,72 @@
+{
+  "global": {
+    "post_compra": 26116,
+    "pre_compra": 15769,
+    "indeterminado": 12647,
+    "mixto": 3168,
+    "exploratorio": 2479,
+    "en_proceso": 1996
+  },
+  "por_pais": {
+    "en_proceso": {
+      "Argentina": 3.9,
+      "Bolivia": 2.4,
+      "Brasil": 4.2,
+      "España": 3.8,
+      "Otros": 3.9,
+      "Paraguay": 2.7,
+      "Sin dato (canal sin teléfono)": 3.9,
+      "Uruguay": 3.5
+    },
+    "exploratorio": {
+      "Argentina": 0.7,
+      "Bolivia": 1.2,
+      "Brasil": 0.2,
+      "España": 2.5,
+      "Otros": 0.8,
+      "Paraguay": 6.0,
+      "Sin dato (canal sin teléfono)": null,
+      "Uruguay": 1.8
+    },
+    "indeterminado": {
+      "Argentina": 14.4,
+      "Bolivia": 18.1,
+      "Brasil": 11.5,
+      "España": 13.8,
+      "Otros": 27.7,
+      "Paraguay": 21.8,
+      "Sin dato (canal sin teléfono)": 64.6,
+      "Uruguay": 15.8
+    },
+    "mixto": {
+      "Argentina": 9.2,
+      "Bolivia": 9.6,
+      "Brasil": 5.3,
+      "España": 7.5,
+      "Otros": 4.4,
+      "Paraguay": 4.9,
+      "Sin dato (canal sin teléfono)": 1.9,
+      "Uruguay": 3.5
+    },
+    "post_compra": {
+      "Argentina": 33.2,
+      "Bolivia": 32.5,
+      "Brasil": 46.8,
+      "España": 43.8,
+      "Otros": 37.6,
+      "Paraguay": 42.7,
+      "Sin dato (canal sin teléfono)": 6.6,
+      "Uruguay": 38.6
+    },
+    "pre_compra": {
+      "Argentina": 38.6,
+      "Bolivia": 36.1,
+      "Brasil": 31.9,
+      "España": 28.7,
+      "Otros": 25.6,
+      "Paraguay": 21.9,
+      "Sin dato (canal sin teléfono)": 22.9,
+      "Uruguay": 36.8
+    }
+  }
+}

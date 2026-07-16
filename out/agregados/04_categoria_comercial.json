@@ -1,0 +1,17 @@
+{
+  "nota": "conversation_category tal cual la tipifica el sistema. OJO: 'postventa' tiene DOS señales distintas en este proyecto que NO son intercambiables — 'Atención / Postventa' acá es una categoría del sistema con solo 9 casos (el agente casi nunca la usa), mientras que fase='post_compra' (ver 11_fase_journey.json) es la taxonomía propia por texto y da 42% del total. Para 'conversaciones relacionadas con postventa' usar fase, no esta categoría.",
+  "por_categoria": {
+    "Ventas": 21532,
+    "Autofinalizaciones": 16201,
+    "Atención al Cliente Internacional": 10142,
+    "Atención al Cliente": 6427,
+    "Redes Sociales": 6166,
+    "Información": 716,
+    "Venta Concretada": 427,
+    "En Seguimiento": 368,
+    "Venta No Concretada": 180,
+    "Atención / Postventa": 9,
+    "Derivado": 6,
+    "No Productivo": 1
+  }
+}

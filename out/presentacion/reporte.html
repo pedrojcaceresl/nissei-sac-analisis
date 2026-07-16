@@ -1,0 +1,2105 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Indicadores de Atención al Cliente</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #0B1B2E; color: #FFFFFF; font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }
+  .contenedor { max-width: 980px; margin: 0 auto; padding: 40px 24px 80px; }
+  h1 { font-size: 2.2rem; margin-bottom: 4px; }
+  .subtitulo { color: #B8C4D0; margin-top: 0; margin-bottom: 40px; }
+  .seccion-titulo { font-size: 1.3rem; color: #2DD9C4; border-bottom: 1px solid #1E3350; padding-bottom: 8px; margin-top: 48px; }
+  .card { background: #16293F; border-radius: 12px; padding: 24px 28px; margin: 20px 0; }
+  .card h3 { margin: 0 0 4px; font-size: 1.15rem; }
+  .card-seccion { color: #B8C4D0; font-size: 0.85rem; margin-bottom: 16px; }
+  .nota { color: #B8C4D0; font-size: 0.85rem; font-style: italic; margin-top: 16px; }
+  .fuente { color: #6C8EBF; font-size: 0.75rem; margin-top: 8px; }
+  .portada { font-size: 1rem; color: #B8C4D0; }
+  .portada-metrica { color: #2DD9C4; font-weight: 600; }
+  .portada-metrica small { color: #B8C4D0; font-weight: 400; }
+
+  .kpi-row { display: flex; flex-wrap: wrap; gap: 28px; }
+  .kpi-valor { font-size: 1.8rem; font-weight: 700; color: #2DD9C4; }
+  .kpi-label { color: #B8C4D0; font-size: 0.8rem; }
+
+  .barras-h { display: flex; flex-direction: column; gap: 8px; }
+  .barra-h-fila { display: grid; grid-template-columns: minmax(120px,220px) 1fr 70px; align-items: center; gap: 10px; }
+  .barra-h-label { font-size: 0.8rem; color: #B8C4D0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .barra-h-track { background: #0F2138; border-radius: 4px; height: 16px; overflow: hidden; }
+  .barra-h-fill { height: 100%; border-radius: 4px; }
+  .barra-h-valor { font-size: 0.8rem; text-align: right; }
+
+  .barras-v { display: flex; align-items: flex-end; gap: 6px; height: 220px; overflow-x: auto; padding-top: 20px; }
+  .barra-v-col { display: flex; flex-direction: column; align-items: center; min-width: 34px; height: 100%; }
+  .barra-v-track { flex: 1; width: 18px; background: #0F2138; border-radius: 3px; display: flex; align-items: flex-end; overflow: hidden; }
+  .barra-v-fill { width: 100%; border-radius: 3px 3px 0 0; }
+  .barra-v-valor { font-size: 0.65rem; color: #B8C4D0; margin-bottom: 4px; }
+  .barra-v-label { font-size: 0.65rem; color: #B8C4D0; margin-top: 4px; }
+
+  .torta-wrap { display: flex; align-items: center; gap: 32px; flex-wrap: wrap; }
+  .torta { width: 180px; height: 180px; border-radius: 50%; flex-shrink: 0; }
+  .legend { display: flex; flex-direction: column; gap: 6px; font-size: 0.85rem; }
+  .legend-dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 8px; }
+
+  .linea-svg { width: 100%; height: auto; }
+
+  table.tabla { border-collapse: collapse; width: 100%; font-size: 0.8rem; }
+  table.tabla th { background: #2DD9C4; color: #0B1B2E; text-align: left; padding: 8px 10px; }
+  table.tabla td { padding: 8px 10px; border-bottom: 1px solid #0F2138; color: #B8C4D0; }
+  table.tabla td.tabla-rowhead { color: #FFFFFF; font-weight: 600; }
+
+  .hallazgo p { line-height: 1.5; }
+  @media (max-width: 600px) {
+    .barra-h-fila { grid-template-columns: 90px 1fr 55px; }
+  }
+</style>
+</head>
+<body>
+  <div class="contenedor">
+    <h1>Indicadores de Atención al Cliente</h1>
+    <p class="subtitulo">Generado de out/agregados/*.json (chats-updated.xlsx, junio 2026)</p>
+    
+    <h2 class="seccion-titulo">Resumen General</h2>
+    
+  <section class="card" id="slide-01">
+    <h3>Nissei SAC — Junio 2026</h3>
+    <div class="card-seccion">Resumen General</div>
+    <div class="portada"><span class="portada-metrica">62.175 <small>conversaciones</small></span> · <span class="portada-metrica">42.499 <small>clientes unicos</small></span> · <span class="portada-metrica">47 <small>total agentes</small></span> · <span class="portada-metrica">1.048.575 <small>total mensajes</small></span></div>
+    
+    <div class="fuente">Fuente: 01_resumen_ejecutivo</div>
+  </section>
+  <section class="card" id="slide-02">
+    <h3>Volumen general</h3>
+    <div class="card-seccion">Resumen General</div>
+    <div class="kpi-row">
+    <div class="kpi"><div class="kpi-valor">62.175</div><div class="kpi-label">Conversaciones</div></div>
+  
+    <div class="kpi"><div class="kpi-valor">42.499</div><div class="kpi-label">Clientes únicos</div></div>
+  
+    <div class="kpi"><div class="kpi-valor">47</div><div class="kpi-label">Agentes que atendieron</div></div>
+  
+    <div class="kpi"><div class="kpi-valor">1.048.575</div><div class="kpi-label">Mensajes totales</div></div>
+  </div>
+    <div class="nota">clientes_unicos solo cuenta WhatsApp (ver 01_resumen_ejecutivo.clientes_unicos_metodologia)</div>
+    <div class="fuente">Fuente: 01_resumen_ejecutivo</div>
+  </section>
+  <section class="card" id="slide-03">
+    <h3>Conversaciones por canal</h3>
+    <div class="card-seccion">Resumen General</div>
+    <div class="torta-wrap"><div class="torta" style="background:conic-gradient(#2DD9C4 0.00% 96.35%, #FF6B4A 96.35% 99.82%, #F4C542 99.82% 100.00%)"></div><div class="legend">
+    <div class="legend-item"><span class="legend-dot" style="background:#2DD9C4"></span>whatsapp — 96%</div>
+  
+    <div class="legend-item"><span class="legend-dot" style="background:#FF6B4A"></span>instagram — 3%</div>
+  
+    <div class="legend-item"><span class="legend-dot" style="background:#F4C542"></span>facebook — 0%</div>
+  </div></div>
+    
+    <div class="fuente">Fuente: 01_resumen_ejecutivo</div>
+  </section>
+  
+    <h2 class="seccion-titulo">Indicadores Operativos</h2>
+    
+  <section class="card" id="slide-04">
+    <h3>SLA (tiempo de respuesta) bruto vs. hábil</h3>
+    <div class="card-seccion">Indicadores Operativos</div>
+    <div class="kpi-row">
+    <div class="kpi"><div class="kpi-valor">3,6</div><div class="kpi-label">SLA bruto p50 (min)</div></div>
+  
+    <div class="kpi"><div class="kpi-valor">58</div><div class="kpi-label">SLA bruto p90 (min)</div></div>
+  
+    <div class="kpi"><div class="kpi-valor">9,3</div><div class="kpi-label">SLA hábil p50 (min)</div></div>
+  
+    <div class="kpi"><div class="kpi-valor">153,5</div><div class="kpi-label">SLA hábil p90 (min)</div></div>
+  </div>
+    <div class="nota">hábil asume horario 8-22h todos los días, supuesto no confirmado con el negocio</div>
+    <div class="fuente">Fuente: 10_sla_bruto_vs_habil</div>
+  </section>
+  <section class="card" id="slide-05">
+    <h3>Tiempo promedio de resolución</h3>
+    <div class="card-seccion">Indicadores Operativos</div>
+    <div class="kpi-row">
+    <div class="kpi"><div class="kpi-valor">11,4</div><div class="kpi-label">p50 (min)</div></div>
+  
+    <div class="kpi"><div class="kpi-valor">106,7</div><div class="kpi-label">p90 (min)</div></div>
+  </div>
+    
+    <div class="fuente">Fuente: 10_sla_bruto_vs_habil</div>
+  </section>
+  <section class="card" id="slide-06">
+    <h3>Conversaciones atendidas vs. abandonadas</h3>
+    <div class="card-seccion">Indicadores Operativos</div>
+    <div class="kpi-row">
+    <div class="kpi"><div class="kpi-valor">61.415</div><div class="kpi-label">Conversaciones atendidas</div></div>
+  
+    <div class="kpi"><div class="kpi-valor">760</div><div class="kpi-label">Conversaciones abandonadas</div></div>
+  
+    <div class="kpi"><div class="kpi-valor">1,2</div><div class="kpi-label">% de abandono</div></div>
+  </div>
+    <div class="nota">proxy = estado del sistema contiene 'Sin Respuesta'; time_first_answer nunca es nulo en este export y no sirve como proxy directo</div>
+    <div class="fuente">Fuente: 01_resumen_ejecutivo</div>
+  </section>
+  <section class="card" id="slide-07">
+    <h3>FCR (resolución en primer contacto) y recontactos</h3>
+    <div class="card-seccion">Indicadores Operativos</div>
+    <div class="kpi-row">
+    <div class="kpi"><div class="kpi-valor">83,8</div><div class="kpi-label">FCR (%)</div></div>
+  
+    <div class="kpi"><div class="kpi-valor">16,2</div><div class="kpi-label">Recontacto en 24h (%)</div></div>
+  </div>
+    <div class="nota">FCR = First Contact Resolution (resolución en el primer contacto). Proxy usado acá: el cliente no vuelve a chatear en 24h desde la última actividad de la conversación. Agrupa por 'telefono' real (WhatsApp) — instagram/facebook no tienen teléfono y quedan fuera de este cálculo (ver 01_resumen_ejecutivo)</div>
+    <div class="fuente">Fuente: 99_fcr</div>
+  </section>
+  <section class="card" id="slide-41">
+    <h3>Tipo de envío / retiro preferido</h3>
+    <div class="card-seccion">Indicadores Operativos</div>
+    <div class="torta-wrap"><div class="torta" style="background:conic-gradient(#2DD9C4 0.00% 82.71%, #FF6B4A 82.71% 92.95%, #F4C542 92.95% 100.00%)"></div><div class="legend">
+    <div class="legend-item"><span class="legend-dot" style="background:#2DD9C4"></span>envio_domicilio — 83%</div>
+  
+    <div class="legend-item"><span class="legend-dot" style="background:#FF6B4A"></span>retiro_tienda — 10%</div>
+  
+    <div class="legend-item"><span class="legend-dot" style="background:#F4C542"></span>retiro_elocker — 7%</div>
+  </div></div>
+    <div class="nota">extraído del texto real del bot ('Tipo de envío: ...' en la plantilla de confirmación de pedido) — solo están las conversaciones donde se llegó a esa plantilla, no todas</div>
+    <div class="fuente">Fuente: 09_tipo_envio</div>
+  </section>
+  <section class="card" id="slide-42">
+    <h3>Derivación interna por área</h3>
+    <div class="card-seccion">Indicadores Operativos</div>
+    <div class="barras-h">
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Ventas Online">Ventas Online</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:100.0%;background:#2DD9C4"></div></div>
+      <div class="barra-h-valor">746</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Atención al Cliente">Atención al Cliente</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:72.3%;background:#FF6B4A"></div></div>
+      <div class="barra-h-valor">539</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Admin. Ecommerce">Admin. Ecommerce</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:34.7%;background:#F4C542"></div></div>
+      <div class="barra-h-valor">259</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Atención al Cliente Internacional">Atención al Cliente Internacional</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:12.2%;background:#8C7AE6"></div></div>
+      <div class="barra-h-valor">91</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Nissei Empresas">Nissei Empresas</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:2.9%;background:#22C3A6"></div></div>
+      <div class="barra-h-valor">22</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Social Media">Social Media</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:2.0%;background:#6C8EBF"></div></div>
+      <div class="barra-h-valor">15</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="SPV JC">SPV JC</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:1.1%;background:#2DD9C4"></div></div>
+      <div class="barra-h-valor">8</div>
+    </div>
+  </div>
+    <div class="nota">área interna a la que deriva el agente, extraído de 'Destino Cola: ...' en el texto del sistema — solo conversaciones derivadas explícitamente con ese formato</div>
+    <div class="fuente">Fuente: 10_destino_derivacion</div>
+  </section>
+  
+    <h2 class="seccion-titulo">Distribución Temporal</h2>
+    
+  <section class="card" id="slide-08">
+    <h3>Conversaciones por día de semana</h3>
+    <div class="card-seccion">Distribución Temporal</div>
+    <div class="barras-v">
+    <div class="barra-v-col">
+      <div class="barra-v-valor">14.074</div>
+      <div class="barra-v-track"><div class="barra-v-fill" style="height:100.0%;background:#2DD9C4"></div></div>
+      <div class="barra-v-label">Lunes</div>
+    </div>
+  
+    <div class="barra-v-col">
+      <div class="barra-v-valor">11.695</div>
+      <div class="barra-v-track"><div class="barra-v-fill" style="height:83.1%;background:#FF6B4A"></div></div>
+      <div class="barra-v-label">Martes</div>
+    </div>
+  
+    <div class="barra-v-col">
+      <div class="barra-v-valor">10.552</div>
+      <div class="barra-v-track"><div class="barra-v-fill" style="height:75.0%;background:#F4C542"></div></div>
+      <div class="barra-v-label">Miércoles</div>
+    </div>
+  
+    <div class="barra-v-col">
+      <div class="barra-v-valor">10.329</div>
+      <div class="barra-v-track"><div class="barra-v-fill" style="height:73.4%;background:#8C7AE6"></div></div>
+      <div class="barra-v-label">Jueves</div>
+    </div>
+  
+    <div class="barra-v-col">
+      <div class="barra-v-valor">8.066</div>
+      <div class="barra-v-track"><div class="barra-v-fill" style="height:57.3%;background:#22C3A6"></div></div>
+      <div class="barra-v-label">Viernes</div>
+    </div>
+  
+    <div class="barra-v-col">
+      <div class="barra-v-valor">6.142</div>
+      <div class="barra-v-track"><div class="barra-v-fill" style="height:43.6%;background:#6C8EBF"></div></div>
+      <div class="barra-v-label">Sábado</div>
+    </div>
+  
+    <div class="barra-v-col">
+      <div class="barra-v-valor">1.317</div>
+      <div class="barra-v-track"><div class="barra-v-fill" style="height:9.4%;background:#2DD9C4"></div></div>
+      <div class="barra-v-label">Domingo</div>
+    </div>
+  </div>
+    
+    <div class="fuente">Fuente: 96_estacionalidad</div>
+  </section>
+  <section class="card" id="slide-09">
+    <h3>Top 10 días de mayor tráfico</h3>
+    <div class="card-seccion">Distribución Temporal</div>
+    <table class="tabla"><thead><tr><th>Item</th><th>Valor</th></tr></thead>
+    <tbody><tr><td class="tabla-rowhead">2026-06-15</td><td>3.497</td></tr><tr><td class="tabla-rowhead">2026-06-11</td><td>2.964</td></tr><tr><td class="tabla-rowhead">2026-06-10</td><td>2.868</td></tr><tr><td class="tabla-rowhead">2026-06-18</td><td>2.855</td></tr><tr><td class="tabla-rowhead">2026-06-01</td><td>2.798</td></tr><tr><td class="tabla-rowhead">2026-06-08</td><td>2.779</td></tr><tr><td class="tabla-rowhead">2026-06-16</td><td>2.751</td></tr><tr><td class="tabla-rowhead">2026-06-17</td><td>2.747</td></tr><tr><td class="tabla-rowhead">2026-06-09</td><td>2.676</td></tr><tr><td class="tabla-rowhead">2026-06-19</td><td>2.565</td></tr></tbody></table>
+    
+    <div class="fuente">Fuente: 96_estacionalidad</div>
+  </section>
+  <section class="card" id="slide-10">
+    <h3>Conversaciones por hora</h3>
+    <div class="card-seccion">Distribución Temporal</div>
+    <svg viewBox="0 0 900 260" class="linea-svg" role="img">
+    <polyline points="34.0,220.3 70.2,222.7 106.3,223.7 142.5,224.8 178.7,224.9 214.9,224.5 251.0,199.1 287.2,195.6 323.4,177.6 359.6,163.8 395.7,129.6 431.9,139.4 468.1,150.6 504.3,148.8 540.4,114.8 576.6,55.1 612.8,34.0 649.0,186.7 685.1,168.4 721.3,87.6 757.5,205.2 793.7,212.0 829.8,212.5 866.0,217.4" fill="none" stroke="#2DD9C4" stroke-width="2"/>
+    <circle cx="34.0" cy="220.3" r="3" fill="#2DD9C4"><title>0: 276</title></circle><circle cx="70.2" cy="222.7" r="3" fill="#2DD9C4"><title>1: 161</title></circle><circle cx="106.3" cy="223.7" r="3" fill="#2DD9C4"><title>2: 109</title></circle><circle cx="142.5" cy="224.8" r="3" fill="#2DD9C4"><title>3: 59</title></circle><circle cx="178.7" cy="224.9" r="3" fill="#2DD9C4"><title>4: 51</title></circle><circle cx="214.9" cy="224.5" r="3" fill="#2DD9C4"><title>5: 74</title></circle><circle cx="251.0" cy="199.1" r="3" fill="#2DD9C4"><title>6: 1.304</title></circle><circle cx="287.2" cy="195.6" r="3" fill="#2DD9C4"><title>7: 1.471</title></circle><circle cx="323.4" cy="177.6" r="3" fill="#2DD9C4"><title>8: 2.340</title></circle><circle cx="359.6" cy="163.8" r="3" fill="#2DD9C4"><title>9: 3.011</title></circle><circle cx="395.7" cy="129.6" r="3" fill="#2DD9C4"><title>10: 4.667</title></circle><circle cx="431.9" cy="139.4" r="3" fill="#2DD9C4"><title>11: 4.192</title></circle><circle cx="468.1" cy="150.6" r="3" fill="#2DD9C4"><title>12: 3.649</title></circle><circle cx="504.3" cy="148.8" r="3" fill="#2DD9C4"><title>13: 3.736</title></circle><circle cx="540.4" cy="114.8" r="3" fill="#2DD9C4"><title>14: 5.379</title></circle><circle cx="576.6" cy="55.1" r="3" fill="#2DD9C4"><title>15: 8.270</title></circle><circle cx="612.8" cy="34.0" r="3" fill="#2DD9C4"><title>16: 9.291</title></circle><circle cx="649.0" cy="186.7" r="3" fill="#2DD9C4"><title>17: 1.901</title></circle><circle cx="685.1" cy="168.4" r="3" fill="#2DD9C4"><title>18: 2.786</title></circle><circle cx="721.3" cy="87.6" r="3" fill="#2DD9C4"><title>19: 6.695</title></circle><circle cx="757.5" cy="205.2" r="3" fill="#2DD9C4"><title>20: 1.006</title></circle><circle cx="793.7" cy="212.0" r="3" fill="#2DD9C4"><title>21: 678</title></circle><circle cx="829.8" cy="212.5" r="3" fill="#2DD9C4"><title>22: 652</title></circle><circle cx="866.0" cy="217.4" r="3" fill="#2DD9C4"><title>23: 417</title></circle><text x="34.0" y="252" fill="#B8C4D0" font-size="10" text-anchor="middle">0</text><text x="106.3" y="252" fill="#B8C4D0" font-size="10" text-anchor="middle">2</text><text x="178.7" y="252" fill="#B8C4D0" font-size="10" text-anchor="middle">4</text><text x="251.0" y="252" fill="#B8C4D0" font-size="10" text-anchor="middle">6</text><text x="323.4" y="252" fill="#B8C4D0" font-size="10" text-anchor="middle">8</text><text x="395.7" y="252" fill="#B8C4D0" font-size="10" text-anchor="middle">10</text><text x="468.1" y="252" fill="#B8C4D0" font-size="10" text-anchor="middle">12</text><text x="540.4" y="252" fill="#B8C4D0" font-size="10" text-anchor="middle">14</text><text x="612.8" y="252" fill="#B8C4D0" font-size="10" text-anchor="middle">16</text><text x="685.1" y="252" fill="#B8C4D0" font-size="10" text-anchor="middle">18</text><text x="757.5" y="252" fill="#B8C4D0" font-size="10" text-anchor="middle">20</text><text x="829.8" y="252" fill="#B8C4D0" font-size="10" text-anchor="middle">22</text>
+  </svg>
+    <div class="nota">usa el mismo supuesto de horario hábil (8-22h, sin ajustar por huso horario por país) que 03_classify.py — no confirmado con el negocio</div>
+    <div class="fuente">Fuente: 05_distribucion_horaria</div>
+  </section>
+  <section class="card" id="slide-11">
+    <h3>Dentro / fuera de horario laboral</h3>
+    <div class="card-seccion">Distribución Temporal</div>
+    <div class="torta-wrap"><div class="torta" style="background:conic-gradient(#2DD9C4 0.00% 92.60%, #FF6B4A 92.60% 100.00%)"></div><div class="legend">
+    <div class="legend-item"><span class="legend-dot" style="background:#2DD9C4"></span>Dentro de horario — 93%</div>
+  
+    <div class="legend-item"><span class="legend-dot" style="background:#FF6B4A"></span>Fuera de horario — 7%</div>
+  </div></div>
+    
+    <div class="fuente">Fuente: 05_distribucion_horaria</div>
+  </section>
+  
+    <h2 class="seccion-titulo">Distribución por Agente</h2>
+    
+  <section class="card" id="slide-12">
+    <h3>Conversaciones atendidas por agente (top 15)</h3>
+    <div class="card-seccion">Distribución por Agente</div>
+    <div class="barras-h">
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Juan Torales">Juan Torales</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:100.0%;background:#2DD9C4"></div></div>
+      <div class="barra-h-valor">3.219</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Araceli Samudio">Araceli Samudio</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:80.5%;background:#FF6B4A"></div></div>
+      <div class="barra-h-valor">2.591</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Nathalia Saldivar">Nathalia Saldivar</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:62.3%;background:#F4C542"></div></div>
+      <div class="barra-h-valor">2.006</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Yannina Perez">Yannina Perez</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:60.6%;background:#8C7AE6"></div></div>
+      <div class="barra-h-valor">1.952</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Gladys Ortiz">Gladys Ortiz</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:59.8%;background:#22C3A6"></div></div>
+      <div class="barra-h-valor">1.925</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Andrea Sanabria">Andrea Sanabria</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:58.9%;background:#6C8EBF"></div></div>
+      <div class="barra-h-valor">1.895</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Gabriela Rojas">Gabriela Rojas</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:55.9%;background:#2DD9C4"></div></div>
+      <div class="barra-h-valor">1.801</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Antonio Alvarenga">Antonio Alvarenga</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:54.5%;background:#FF6B4A"></div></div>
+      <div class="barra-h-valor">1.753</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Alejandra Martinez">Alejandra Martinez</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:52.2%;background:#F4C542"></div></div>
+      <div class="barra-h-valor">1.681</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Maximo Cabral">Maximo Cabral</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:50.0%;background:#8C7AE6"></div></div>
+      <div class="barra-h-valor">1.608</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Dario Correa">Dario Correa</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:49.2%;background:#22C3A6"></div></div>
+      <div class="barra-h-valor">1.583</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Alejandro Olivera">Alejandro Olivera</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:48.6%;background:#6C8EBF"></div></div>
+      <div class="barra-h-valor">1.566</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Marcos Castillo">Marcos Castillo</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:44.1%;background:#2DD9C4"></div></div>
+      <div class="barra-h-valor">1.421</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Kevin Carballo">Kevin Carballo</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:43.9%;background:#FF6B4A"></div></div>
+      <div class="barra-h-valor">1.414</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Alicia Diaz">Alicia Diaz</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:42.1%;background:#F4C542"></div></div>
+      <div class="barra-h-valor">1.354</div>
+    </div>
+  </div>
+    
+    <div class="fuente">Fuente: 67_operadores</div>
+  </section>
+  <section class="card" id="slide-13">
+    <h3>SLA de primera respuesta por agente (min, top 15 más rápidos)</h3>
+    <div class="card-seccion">Distribución por Agente</div>
+    <div class="barras-h">
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Andrea Sanabria">Andrea Sanabria</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:100.0%;background:#2DD9C4"></div></div>
+      <div class="barra-h-valor">4,9</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Jose Fernandez">Jose Fernandez</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:98.0%;background:#FF6B4A"></div></div>
+      <div class="barra-h-valor">4,8</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Nathalia Saldivar">Nathalia Saldivar</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:91.8%;background:#F4C542"></div></div>
+      <div class="barra-h-valor">4,5</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Alejandra Martinez">Alejandra Martinez</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:89.8%;background:#8C7AE6"></div></div>
+      <div class="barra-h-valor">4,4</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Rody Bogado">Rody Bogado</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:87.8%;background:#22C3A6"></div></div>
+      <div class="barra-h-valor">4,3</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Francieli Pino">Francieli Pino</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:75.5%;background:#6C8EBF"></div></div>
+      <div class="barra-h-valor">3,7</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Paloma Centurion">Paloma Centurion</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:65.3%;background:#2DD9C4"></div></div>
+      <div class="barra-h-valor">3,2</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Sabrina Bogarin">Sabrina Bogarin</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:61.2%;background:#FF6B4A"></div></div>
+      <div class="barra-h-valor">3</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Arath Espínola">Arath Espínola</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:59.2%;background:#F4C542"></div></div>
+      <div class="barra-h-valor">2,9</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Gladys Ortiz">Gladys Ortiz</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:40.8%;background:#8C7AE6"></div></div>
+      <div class="barra-h-valor">2</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Cecilia Florentin">Cecilia Florentin</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:0.0%;background:#22C3A6"></div></div>
+      <div class="barra-h-valor">0</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Leticia Arzamendia">Leticia Arzamendia</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:0.0%;background:#6C8EBF"></div></div>
+      <div class="barra-h-valor">0</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Auda Sosa">Auda Sosa</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:0.0%;background:#2DD9C4"></div></div>
+      <div class="barra-h-valor">0</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Carlos Samudio">Carlos Samudio</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:0.0%;background:#FF6B4A"></div></div>
+      <div class="barra-h-valor">0</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Mariela Escalante">Mariela Escalante</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:0.0%;background:#F4C542"></div></div>
+      <div class="barra-h-valor">0</div>
+    </div>
+  </div>
+    
+    <div class="fuente">Fuente: 67_operadores</div>
+  </section>
+  <section class="card" id="slide-14">
+    <h3>Tiempo de resolución por agente (min, top 15 más rápidos)</h3>
+    <div class="card-seccion">Distribución por Agente</div>
+    <div class="barras-h">
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Montserrat Garcia">Montserrat Garcia</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:100.0%;background:#2DD9C4"></div></div>
+      <div class="barra-h-valor">17,7</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Antonio Alvarenga">Antonio Alvarenga</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:98.9%;background:#FF6B4A"></div></div>
+      <div class="barra-h-valor">17,5</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Nathalia Saldivar">Nathalia Saldivar</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:95.5%;background:#F4C542"></div></div>
+      <div class="barra-h-valor">16,9</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Andres Duarte">Andres Duarte</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:87.6%;background:#8C7AE6"></div></div>
+      <div class="barra-h-valor">15,5</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Gabriela Rojas">Gabriela Rojas</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:80.2%;background:#22C3A6"></div></div>
+      <div class="barra-h-valor">14,2</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Andrea Sanabria">Andrea Sanabria</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:76.8%;background:#6C8EBF"></div></div>
+      <div class="barra-h-valor">13,6</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Kevin Carballo">Kevin Carballo</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:76.3%;background:#2DD9C4"></div></div>
+      <div class="barra-h-valor">13,5</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Francieli Pino">Francieli Pino</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:67.2%;background:#FF6B4A"></div></div>
+      <div class="barra-h-valor">11,9</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Maximo Cabral">Maximo Cabral</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:65.0%;background:#F4C542"></div></div>
+      <div class="barra-h-valor">11,5</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Gladys Ortiz">Gladys Ortiz</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:38.4%;background:#8C7AE6"></div></div>
+      <div class="barra-h-valor">6,8</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Mariela Escalante">Mariela Escalante</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:0.0%;background:#22C3A6"></div></div>
+      <div class="barra-h-valor">0</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Leticia Arzamendia">Leticia Arzamendia</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:0.0%;background:#6C8EBF"></div></div>
+      <div class="barra-h-valor">0</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Cecilia Florentin">Cecilia Florentin</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:0.0%;background:#2DD9C4"></div></div>
+      <div class="barra-h-valor">0</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Carlos Samudio">Carlos Samudio</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:0.0%;background:#FF6B4A"></div></div>
+      <div class="barra-h-valor">0</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Auda Sosa">Auda Sosa</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:0.0%;background:#F4C542"></div></div>
+      <div class="barra-h-valor">0</div>
+    </div>
+  </div>
+    
+    <div class="fuente">Fuente: 67_operadores</div>
+  </section>
+  
+    <h2 class="seccion-titulo">Distribución Geográfica</h2>
+    
+  <section class="card" id="slide-15">
+    <h3>Conversaciones por país</h3>
+    <div class="card-seccion">Distribución Geográfica</div>
+    <div class="barras-h">
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Paraguay">Paraguay</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:100.0%;background:#2DD9C4"></div></div>
+      <div class="barra-h-valor">40.130</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Brasil">Brasil</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:41.0%;background:#FF6B4A"></div></div>
+      <div class="barra-h-valor">16.471</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Argentina">Argentina</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:6.7%;background:#F4C542"></div></div>
+      <div class="barra-h-valor">2.699</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Sin dato (canal sin teléfono)">Sin dato (canal sin teléfono)</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:5.7%;background:#8C7AE6"></div></div>
+      <div class="barra-h-valor">2.272</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Otros">Otros</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:1.0%;background:#22C3A6"></div></div>
+      <div class="barra-h-valor">383</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Bolivia">Bolivia</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:0.2%;background:#6C8EBF"></div></div>
+      <div class="barra-h-valor">83</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="España">España</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:0.2%;background:#2DD9C4"></div></div>
+      <div class="barra-h-valor">80</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Uruguay">Uruguay</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:0.1%;background:#FF6B4A"></div></div>
+      <div class="barra-h-valor">57</div>
+    </div>
+  </div>
+    
+    <div class="fuente">Fuente: 01_resumen_ejecutivo</div>
+  </section>
+  <section class="card" id="slide-16">
+    <h3>Clientes por país</h3>
+    <div class="card-seccion">Distribución Geográfica</div>
+    <div class="barras-h">
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Paraguay">Paraguay</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:100.0%;background:#2DD9C4"></div></div>
+      <div class="barra-h-valor">27.246</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Brasil">Brasil</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:47.2%;background:#FF6B4A"></div></div>
+      <div class="barra-h-valor">12.867</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Argentina">Argentina</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:7.2%;background:#F4C542"></div></div>
+      <div class="barra-h-valor">1.965</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Otros">Otros</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:1.0%;background:#8C7AE6"></div></div>
+      <div class="barra-h-valor">269</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="España">España</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:0.2%;background:#22C3A6"></div></div>
+      <div class="barra-h-valor">56</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Bolivia">Bolivia</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:0.2%;background:#6C8EBF"></div></div>
+      <div class="barra-h-valor">56</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Uruguay">Uruguay</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:0.1%;background:#2DD9C4"></div></div>
+      <div class="barra-h-valor">40</div>
+    </div>
+  </div>
+    
+    <div class="fuente">Fuente: 02_clientes_abandono_por_pais</div>
+  </section>
+  <section class="card" id="slide-17">
+    <h3>Abandono por país (%)</h3>
+    <div class="card-seccion">Distribución Geográfica</div>
+    <div class="barras-h">
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Uruguay">Uruguay</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:100.0%;background:#2DD9C4"></div></div>
+      <div class="barra-h-valor">7</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Brasil">Brasil</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:55.7%;background:#FF6B4A"></div></div>
+      <div class="barra-h-valor">3,9</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Otros">Otros</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:52.9%;background:#F4C542"></div></div>
+      <div class="barra-h-valor">3,7</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Argentina">Argentina</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:50.0%;background:#8C7AE6"></div></div>
+      <div class="barra-h-valor">3,5</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Bolivia">Bolivia</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:34.3%;background:#22C3A6"></div></div>
+      <div class="barra-h-valor">2,4</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="España">España</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:17.1%;background:#6C8EBF"></div></div>
+      <div class="barra-h-valor">1,2</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Paraguay">Paraguay</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:0.0%;background:#2DD9C4"></div></div>
+      <div class="barra-h-valor">0</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Sin dato (canal sin teléfono)">Sin dato (canal sin teléfono)</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:0.0%;background:#FF6B4A"></div></div>
+      <div class="barra-h-valor">0</div>
+    </div>
+  </div>
+    
+    <div class="fuente">Fuente: 02_clientes_abandono_por_pais</div>
+  </section>
+  <section class="card" id="slide-18">
+    <h3>SLA bruto por país (p50, min)</h3>
+    <div class="card-seccion">Distribución Geográfica</div>
+    <div class="barras-h">
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="España">España</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:100.0%;background:#2DD9C4"></div></div>
+      <div class="barra-h-valor">12,3</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Argentina">Argentina</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:74.0%;background:#FF6B4A"></div></div>
+      <div class="barra-h-valor">9,1</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Bolivia">Bolivia</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:64.2%;background:#F4C542"></div></div>
+      <div class="barra-h-valor">7,9</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Brasil">Brasil</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:38.2%;background:#8C7AE6"></div></div>
+      <div class="barra-h-valor">4,7</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Paraguay">Paraguay</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:28.5%;background:#22C3A6"></div></div>
+      <div class="barra-h-valor">3,5</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Otros">Otros</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:21.1%;background:#6C8EBF"></div></div>
+      <div class="barra-h-valor">2,6</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Sin dato (canal sin teléfono)">Sin dato (canal sin teléfono)</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:13.0%;background:#2DD9C4"></div></div>
+      <div class="barra-h-valor">1,6</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Uruguay">Uruguay</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:13.0%;background:#FF6B4A"></div></div>
+      <div class="barra-h-valor">1,6</div>
+    </div>
+  </div>
+    
+    <div class="fuente">Fuente: 10_sla_bruto_vs_habil</div>
+  </section>
+  
+    <h2 class="seccion-titulo">Clasificación de Conversaciones</h2>
+    
+  <section class="card" id="slide-19">
+    <h3>Fase del journey (Precompra / Proceso / Postventa / Mixtas)</h3>
+    <div class="card-seccion">Clasificación de Conversaciones</div>
+    <div class="torta-wrap"><div class="torta" style="background:conic-gradient(#2DD9C4 0.00% 42.00%, #FF6B4A 42.00% 67.37%, #F4C542 67.37% 87.71%, #8C7AE6 87.71% 92.80%, #22C3A6 92.80% 96.79%, #6C8EBF 96.79% 100.00%)"></div><div class="legend">
+    <div class="legend-item"><span class="legend-dot" style="background:#2DD9C4"></span>post_compra — 42%</div>
+  
+    <div class="legend-item"><span class="legend-dot" style="background:#FF6B4A"></span>pre_compra — 25%</div>
+  
+    <div class="legend-item"><span class="legend-dot" style="background:#F4C542"></span>indeterminado — 20%</div>
+  
+    <div class="legend-item"><span class="legend-dot" style="background:#8C7AE6"></span>mixto — 5%</div>
+  
+    <div class="legend-item"><span class="legend-dot" style="background:#22C3A6"></span>exploratorio — 4%</div>
+  
+    <div class="legend-item"><span class="legend-dot" style="background:#6C8EBF"></span>en_proceso — 3%</div>
+  </div></div>
+    
+    <div class="fuente">Fuente: 11_fase_journey</div>
+  </section>
+  <section class="card" id="slide-20">
+    <h3>Fase del journey por país (%)</h3>
+    <div class="card-seccion">Clasificación de Conversaciones</div>
+    <table class="tabla"><thead><tr><th></th><th>Argentina</th><th>Bolivia</th><th>Brasil</th><th>España</th><th>Otros</th><th>Paraguay</th><th>Sin dato (canal sin teléfono)</th><th>Uruguay</th></tr></thead>
+      <tbody><tr><td class="tabla-rowhead">en_proceso</td><td>3,9</td><td>2,4</td><td>4,2</td><td>3,8</td><td>3,9</td><td>2,7</td><td>3,9</td><td>3,5</td></tr><tr><td class="tabla-rowhead">exploratorio</td><td>0,7</td><td>1,2</td><td>0,2</td><td>2,5</td><td>0,8</td><td>6</td><td>-</td><td>1,8</td></tr><tr><td class="tabla-rowhead">indeterminado</td><td>14,4</td><td>18,1</td><td>11,5</td><td>13,8</td><td>27,7</td><td>21,8</td><td>64,6</td><td>15,8</td></tr><tr><td class="tabla-rowhead">mixto</td><td>9,2</td><td>9,6</td><td>5,3</td><td>7,5</td><td>4,4</td><td>4,9</td><td>1,9</td><td>3,5</td></tr><tr><td class="tabla-rowhead">post_compra</td><td>33,2</td><td>32,5</td><td>46,8</td><td>43,8</td><td>37,6</td><td>42,7</td><td>6,6</td><td>38,6</td></tr><tr><td class="tabla-rowhead">pre_compra</td><td>38,6</td><td>36,1</td><td>31,9</td><td>28,7</td><td>25,6</td><td>21,9</td><td>22,9</td><td>36,8</td></tr></tbody></table>
+    
+    <div class="fuente">Fuente: 11_fase_journey</div>
+  </section>
+  
+    <h2 class="seccion-titulo">Clasificación de Motivos de Contacto</h2>
+    
+  <section class="card" id="slide-21">
+    <h3>Principales motivos de contacto</h3>
+    <div class="card-seccion">Clasificación de Motivos de Contacto</div>
+    <div class="barras-h">
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="como_comprar">como_comprar</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:100.0%;background:#2DD9C4"></div></div>
+      <div class="barra-h-valor">24.290</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="estado_pedido">estado_pedido</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:95.2%;background:#FF6B4A"></div></div>
+      <div class="barra-h-valor">23.124</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="pide_humano">pide_humano</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:78.3%;background:#F4C542"></div></div>
+      <div class="barra-h-valor">19.026</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="consulta_producto">consulta_producto</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:57.9%;background:#8C7AE6"></div></div>
+      <div class="barra-h-valor">14.075</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="pago">pago</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:32.2%;background:#22C3A6"></div></div>
+      <div class="barra-h-valor">7.817</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="precio">precio</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:27.9%;background:#6C8EBF"></div></div>
+      <div class="barra-h-valor">6.788</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="envio_retiro">envio_retiro</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:24.4%;background:#2DD9C4"></div></div>
+      <div class="barra-h-valor">5.928</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="stock">stock</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:20.0%;background:#FF6B4A"></div></div>
+      <div class="barra-h-valor">4.850</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="ubicacion">ubicacion</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:17.8%;background:#F4C542"></div></div>
+      <div class="barra-h-valor">4.325</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="entrega_delivery">entrega_delivery</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:16.8%;background:#8C7AE6"></div></div>
+      <div class="barra-h-valor">4.075</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="tiene_producto">tiene_producto</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:14.5%;background:#22C3A6"></div></div>
+      <div class="barra-h-valor">3.520</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="horarios">horarios</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:7.5%;background:#6C8EBF"></div></div>
+      <div class="barra-h-valor">1.816</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="factura">factura</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:6.7%;background:#2DD9C4"></div></div>
+      <div class="barra-h-valor">1.627</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="garantia_reclamo">garantia_reclamo</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:4.7%;background:#FF6B4A"></div></div>
+      <div class="barra-h-valor">1.144</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Otros">Otros</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:1.0%;background:#F4C542"></div></div>
+      <div class="barra-h-valor">242</div>
+    </div>
+  </div>
+    <div class="nota">conteo de conversaciones por intención detectada (una conversación puede tener varias intenciones); 'sin_intencion_detectada' son las que no matchearon ningún patrón de taxonomias.yaml</div>
+    <div class="fuente">Fuente: 03_motivos_contacto</div>
+  </section>
+  <section class="card" id="slide-22">
+    <h3>Reclamos y cambios/devoluciones (postventa)</h3>
+    <div class="card-seccion">Clasificación de Motivos de Contacto</div>
+    <div class="barras-h">
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="cambio_devolucion">cambio_devolucion</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:100.0%;background:#2DD9C4"></div></div>
+      <div class="barra-h-valor">571</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="no_funciona">no_funciona</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:41.7%;background:#FF6B4A"></div></div>
+      <div class="barra-h-valor">238</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="demora_reparacion">demora_reparacion</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:36.4%;background:#F4C542"></div></div>
+      <div class="barra-h-valor">208</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="producto_defectuoso">producto_defectuoso</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:14.9%;background:#8C7AE6"></div></div>
+      <div class="barra-h-valor">85</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="entrega_incompleta">entrega_incompleta</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:10.2%;background:#22C3A6"></div></div>
+      <div class="barra-h-valor">58</div>
+    </div>
+  </div>
+    
+    <div class="fuente">Fuente: 60_reclamos_cx</div>
+  </section>
+  <section class="card" id="slide-23">
+    <h3>Consultas técnicas (problemas de plataforma)</h3>
+    <div class="card-seccion">Clasificación de Motivos de Contacto</div>
+    <div class="kpi-row">
+    <div class="kpi"><div class="kpi-valor">76</div><div class="kpi-label">Conversaciones</div></div>
+  
+    <div class="kpi"><div class="kpi-valor">0,1</div><div class="kpi-label">% del total</div></div>
+  </div>
+    <div class="nota">volumen bajo — reportado aparte de reclamos_cx porque la causa es de plataforma, no de producto</div>
+    <div class="fuente">Fuente: 64_problemas_tecnicos</div>
+  </section>
+  <section class="card" id="slide-24">
+    <h3>Sin motivo de contacto detectado</h3>
+    <div class="card-seccion">Clasificación de Motivos de Contacto</div>
+    <div class="kpi-row">
+    <div class="kpi"><div class="kpi-valor">12.647</div><div class="kpi-label">Conversaciones sin intención detectada</div></div>
+  </div>
+    <div class="nota">conversaciones que no matchearon ningún patrón de intención de taxonomias.yaml — no están en el gráfico de motivos porque no hay con qué clasificarlas, no porque se hayan descartado</div>
+    <div class="fuente">Fuente: 03_motivos_contacto</div>
+  </section>
+  
+    <h2 class="seccion-titulo">Productos</h2>
+    
+  <section class="card" id="slide-25">
+    <h3>Productos más consultados (top 20)</h3>
+    <div class="card-seccion">Productos</div>
+    <div class="barras-h">
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Apple iPhone 17 Pro Max A3257 Dual 256 GB - Silver">Apple iPhone 17 Pro Max A3257 Dual 256 GB - Silver</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:86.1%;background:#2DD9C4"></div></div>
+      <div class="barra-h-valor">279</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Apple iPhone 17 Pro Max A3526 Dual 256 GB MFYN4BE/A - Cosmic Orange">Apple iPhone 17 Pro Max A3526 Dual 256 GB MFYN4BE/A - Cosmic Orange</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:76.5%;background:#FF6B4A"></div></div>
+      <div class="barra-h-valor">248</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Apple iPhone 17 Pro Max A3257 Dual 256 GB - Cosmic Orange">Apple iPhone 17 Pro Max A3257 Dual 256 GB - Cosmic Orange</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:63.3%;background:#F4C542"></div></div>
+      <div class="barra-h-valor">205</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Apple iPhone 17 Pro A3256 Dual 256 GB - Cosmic Orange">Apple iPhone 17 Pro A3256 Dual 256 GB - Cosmic Orange</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:59.3%;background:#8C7AE6"></div></div>
+      <div class="barra-h-valor">192</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Apple iPhone 17 Pro A3256 Dual 256 GB - Silver">Apple iPhone 17 Pro A3256 Dual 256 GB - Silver</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:56.2%;background:#22C3A6"></div></div>
+      <div class="barra-h-valor">182</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Apple iPhone 17 Pro Max A3257 Dual 256 GB - Deep Blue">Apple iPhone 17 Pro Max A3257 Dual 256 GB - Deep Blue</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:46.9%;background:#6C8EBF"></div></div>
+      <div class="barra-h-valor">152</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Apple iPhone 17 A3258 Dual 256 GB - Lavander">Apple iPhone 17 A3258 Dual 256 GB - Lavander</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:34.6%;background:#2DD9C4"></div></div>
+      <div class="barra-h-valor">112</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Apple iPhone 17 Pro A3256 Dual 256 GB - Deep Blue">Apple iPhone 17 Pro A3256 Dual 256 GB - Deep Blue</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:33.0%;background:#FF6B4A"></div></div>
+      <div class="barra-h-valor">107</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Apple iPhone 17 A3258 Dual 256 GB - Black">Apple iPhone 17 A3258 Dual 256 GB - Black</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:29.0%;background:#F4C542"></div></div>
+      <div class="barra-h-valor">94</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Apple iPhone 17 Pro Max A3257 Dual 2 TB - Cosmic Orange">Apple iPhone 17 Pro Max A3257 Dual 2 TB - Cosmic Orange</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:26.9%;background:#8C7AE6"></div></div>
+      <div class="barra-h-valor">87</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Apple iPhone 17 A3258 Dual 256 GB - Mist Blue">Apple iPhone 17 A3258 Dual 256 GB - Mist Blue</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:26.5%;background:#22C3A6"></div></div>
+      <div class="barra-h-valor">86</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Auricular Xiaomi Redmi Buds 6 Play M2420E1 - Negro">Auricular Xiaomi Redmi Buds 6 Play M2420E1 - Negro</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:21.9%;background:#6C8EBF"></div></div>
+      <div class="barra-h-valor">71</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Apple iPhone 15 A3090 128 GB - Midnight">Apple iPhone 15 A3090 128 GB - Midnight</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:20.1%;background:#2DD9C4"></div></div>
+      <div class="barra-h-valor">65</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Antena para TV Digital Satellite A-NT76 - Negro">Antena para TV Digital Satellite A-NT76 - Negro</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:19.8%;background:#FF6B4A"></div></div>
+      <div class="barra-h-valor">64</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Otros">Otros</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:100.0%;background:#F4C542"></div></div>
+      <div class="barra-h-valor">324</div>
+    </div>
+  </div>
+    <div class="nota">producto REAL extraído del texto del agente: plantilla de stock del bot ('Aquí te detallo el stock...'/'Estoque disponível:') o cotización inline ('código- PRODUCTO- precio gs', fallback cuando la plantilla no matchea) — es el catálogo interno de Nissei hablando, no una aproximación por palabra clave como categoria_producto. Válido solo para conversaciones donde el agente llegó a identificar/cotizar un producto puntual.</div>
+    <div class="fuente">Fuente: 08_productos_consultados</div>
+  </section>
+  <section class="card" id="slide-26">
+    <h3>Conversión: con producto identificado vs. sin identificar</h3>
+    <div class="card-seccion">Productos</div>
+    <div class="kpi-row">
+    <div class="kpi"><div class="kpi-valor">28,1</div><div class="kpi-label">Conversaciones con producto identificado (%)</div></div>
+  
+    <div class="kpi"><div class="kpi-valor">2,97</div><div class="kpi-label">Conversión con producto identificado (%)</div></div>
+  
+    <div class="kpi"><div class="kpi-valor">3,54</div><div class="kpi-label">Conversión sin producto identificado (%)</div></div>
+  </div>
+    
+    <div class="fuente">Fuente: 08_productos_consultados</div>
+  </section>
+  <section class="card" id="slide-27">
+    <h3>Productos mencionados en lenguaje natural por el cliente (top 20)</h3>
+    <div class="card-seccion">Productos</div>
+    <div class="barras-h">
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Apple iPhone 17 Pro Max">Apple iPhone 17 Pro Max</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:100.0%;background:#2DD9C4"></div></div>
+      <div class="barra-h-valor">1.217</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Apple iPhone 17 Pro">Apple iPhone 17 Pro</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:49.0%;background:#FF6B4A"></div></div>
+      <div class="barra-h-valor">596</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Apple iPhone 17">Apple iPhone 17</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:33.2%;background:#F4C542"></div></div>
+      <div class="barra-h-valor">404</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Xiaomi Poco X8 Pro Max">Xiaomi Poco X8 Pro Max</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:14.5%;background:#8C7AE6"></div></div>
+      <div class="barra-h-valor">177</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Xiaomi Poco X8 Pro">Xiaomi Poco X8 Pro</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:11.3%;background:#22C3A6"></div></div>
+      <div class="barra-h-valor">137</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Apple iPhone 15">Apple iPhone 15</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:9.3%;background:#6C8EBF"></div></div>
+      <div class="barra-h-valor">113</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Samsung Galaxy S26 Ultra SM">Samsung Galaxy S26 Ultra SM</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:9.1%;background:#2DD9C4"></div></div>
+      <div class="barra-h-valor">111</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Apple iPhone 16">Apple iPhone 16</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:8.6%;background:#FF6B4A"></div></div>
+      <div class="barra-h-valor">105</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Auricular Xiaomi Redmi Buds 6 Play">Auricular Xiaomi Redmi Buds 6 Play</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:7.5%;background:#F4C542"></div></div>
+      <div class="barra-h-valor">91</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Reloj Smartwatch Xion X-WATCH55">Reloj Smartwatch Xion X-WATCH55</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:7.5%;background:#8C7AE6"></div></div>
+      <div class="barra-h-valor">91</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Auricular JBL">Auricular JBL</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:7.1%;background:#22C3A6"></div></div>
+      <div class="barra-h-valor">87</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Samsung Galaxy A56 SM">Samsung Galaxy A56 SM</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:6.7%;background:#6C8EBF"></div></div>
+      <div class="barra-h-valor">81</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Xiaomi Redmi Note 15 Pro">Xiaomi Redmi Note 15 Pro</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:6.5%;background:#2DD9C4"></div></div>
+      <div class="barra-h-valor">79</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Apple iPhone 16e">Apple iPhone 16e</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:6.4%;background:#FF6B4A"></div></div>
+      <div class="barra-h-valor">78</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Otros">Otros</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:31.6%;background:#F4C542"></div></div>
+      <div class="barra-h-valor">385</div>
+    </div>
+  </div>
+    <div class="nota">modelos detectados dentro del texto LIBRE del cliente (ej. 'tienen stock de iphone 17 pro max?'), buscando el vocabulario real de productos que Nissei ya cotizó en este mismo dataset (ver 03_classify.py:construir_vocabulario_y_regex — vocabulario derivado del propio catálogo, no inventado). Complementa 08_productos_consultados: ahí el AGENTE nombra el producto; acá es el CLIENTE quien lo menciona, incluso sin llegar nunca a la plantilla de stock.</div>
+    <div class="fuente">Fuente: 08b_productos_lenguaje_natural</div>
+  </section>
+  <section class="card" id="slide-28">
+    <h3>Marcas más consultadas (top 15)</h3>
+    <div class="card-seccion">Productos</div>
+    <div class="barras-h">
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="apple_iphone">apple_iphone</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:100.0%;background:#2DD9C4"></div></div>
+      <div class="barra-h-valor">6.275</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="xiaomi">xiaomi</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:53.9%;background:#FF6B4A"></div></div>
+      <div class="barra-h-valor">3.384</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="samsung">samsung</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:29.9%;background:#F4C542"></div></div>
+      <div class="barra-h-valor">1.876</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="xion">xion</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:16.1%;background:#8C7AE6"></div></div>
+      <div class="barra-h-valor">1.011</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="sony">sony</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:14.7%;background:#22C3A6"></div></div>
+      <div class="barra-h-valor">922</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="jbl">jbl</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:11.9%;background:#6C8EBF"></div></div>
+      <div class="barra-h-valor">745</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="hp">hp</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:8.9%;background:#2DD9C4"></div></div>
+      <div class="barra-h-valor">558</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="lenovo">lenovo</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:7.1%;background:#FF6B4A"></div></div>
+      <div class="barra-h-valor">447</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="canon">canon</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:6.8%;background:#F4C542"></div></div>
+      <div class="barra-h-valor">426</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="garmin">garmin</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:6.2%;background:#8C7AE6"></div></div>
+      <div class="barra-h-valor">389</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="haylou">haylou</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:6.1%;background:#22C3A6"></div></div>
+      <div class="barra-h-valor">383</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="dji">dji</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:5.2%;background:#6C8EBF"></div></div>
+      <div class="barra-h-valor">324</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="casio">casio</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:4.1%;background:#2DD9C4"></div></div>
+      <div class="barra-h-valor">255</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="motorola">motorola</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:3.6%;background:#FF6B4A"></div></div>
+      <div class="barra-h-valor">224</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="nintendo">nintendo</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:3.0%;background:#F4C542"></div></div>
+      <div class="barra-h-valor">190</div>
+    </div>
+  </div>
+    <div class="nota">cross-sell aproximado por co-mención de marcas en el mismo texto, no hay catálogo de categorías de producto en este CSV</div>
+    <div class="fuente">Fuente: 93b_marcas_cross_sell</div>
+  </section>
+  <section class="card" id="slide-29">
+    <h3>Categorías de producto más consultadas</h3>
+    <div class="card-seccion">Productos</div>
+    <div class="barras-h">
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="celular">celular</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:100.0%;background:#2DD9C4"></div></div>
+      <div class="barra-h-valor">9.512</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="computacion">computacion</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:35.8%;background:#FF6B4A"></div></div>
+      <div class="barra-h-valor">3.402</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="audio">audio</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:24.4%;background:#F4C542"></div></div>
+      <div class="barra-h-valor">2.325</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="television">television</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:20.5%;background:#8C7AE6"></div></div>
+      <div class="barra-h-valor">1.951</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="perfumeria">perfumeria</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:15.9%;background:#22C3A6"></div></div>
+      <div class="barra-h-valor">1.514</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="reloj">reloj</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:11.1%;background:#6C8EBF"></div></div>
+      <div class="barra-h-valor">1.060</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="camara">camara</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:10.8%;background:#2DD9C4"></div></div>
+      <div class="barra-h-valor">1.030</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="accesorios">accesorios</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:9.6%;background:#FF6B4A"></div></div>
+      <div class="barra-h-valor">914</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="gaming">gaming</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:9.2%;background:#F4C542"></div></div>
+      <div class="barra-h-valor">877</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="electrodomestico">electrodomestico</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:9.0%;background:#8C7AE6"></div></div>
+      <div class="barra-h-valor">855</div>
+    </div>
+  </div>
+    <div class="nota">categoría aproximada por palabra clave sobre texto_cliente (config/taxonomias.yaml:categoria_producto) — no hay catálogo real producto-&gt;categoría en este CSV</div>
+    <div class="fuente">Fuente: 06_categorias_producto</div>
+  </section>
+  <section class="card" id="slide-30">
+    <h3>Conversión por categoría de producto (%)</h3>
+    <div class="card-seccion">Productos</div>
+    <div class="barras-h">
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="accesorios">accesorios</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:100.0%;background:#2DD9C4"></div></div>
+      <div class="barra-h-valor">9,08</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="audio">audio</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:79.1%;background:#FF6B4A"></div></div>
+      <div class="barra-h-valor">7,18</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="computacion">computacion</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:71.3%;background:#F4C542"></div></div>
+      <div class="barra-h-valor">6,47</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="electrodomestico">electrodomestico</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:68.3%;background:#8C7AE6"></div></div>
+      <div class="barra-h-valor">6,2</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="television">television</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:66.6%;background:#22C3A6"></div></div>
+      <div class="barra-h-valor">6,05</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="reloj">reloj</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:59.3%;background:#6C8EBF"></div></div>
+      <div class="barra-h-valor">5,38</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="camara">camara</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:45.9%;background:#2DD9C4"></div></div>
+      <div class="barra-h-valor">4,17</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="gaming">gaming</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:42.7%;background:#FF6B4A"></div></div>
+      <div class="barra-h-valor">3,88</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="celular">celular</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:38.8%;background:#F4C542"></div></div>
+      <div class="barra-h-valor">3,52</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="perfumeria">perfumeria</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:32.0%;background:#8C7AE6"></div></div>
+      <div class="barra-h-valor">2,91</div>
+    </div>
+  </div>
+    
+    <div class="fuente">Fuente: 06_categorias_producto</div>
+  </section>
+  <section class="card" id="slide-31">
+    <h3>Conversión por marca (%)</h3>
+    <div class="card-seccion">Productos</div>
+    <div class="barras-h">
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="haylou">haylou</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:100.0%;background:#2DD9C4"></div></div>
+      <div class="barra-h-valor">10,44</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="xion">xion</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:75.8%;background:#FF6B4A"></div></div>
+      <div class="barra-h-valor">7,91</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="casio">casio</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:67.6%;background:#F4C542"></div></div>
+      <div class="barra-h-valor">7,06</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="jbl">jbl</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:64.3%;background:#8C7AE6"></div></div>
+      <div class="barra-h-valor">6,71</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="lenovo">lenovo</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:57.9%;background:#22C3A6"></div></div>
+      <div class="barra-h-valor">6,04</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="xiaomi">xiaomi</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:53.5%;background:#6C8EBF"></div></div>
+      <div class="barra-h-valor">5,59</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="nintendo">nintendo</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:50.4%;background:#2DD9C4"></div></div>
+      <div class="barra-h-valor">5,26</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="hp">hp</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:49.8%;background:#FF6B4A"></div></div>
+      <div class="barra-h-valor">5,2</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="samsung">samsung</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:34.7%;background:#F4C542"></div></div>
+      <div class="barra-h-valor">3,62</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="sony">sony</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:33.2%;background:#8C7AE6"></div></div>
+      <div class="barra-h-valor">3,47</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="canon">canon</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:31.5%;background:#22C3A6"></div></div>
+      <div class="barra-h-valor">3,29</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="motorola">motorola</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:29.9%;background:#6C8EBF"></div></div>
+      <div class="barra-h-valor">3,12</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="dji">dji</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:11.8%;background:#2DD9C4"></div></div>
+      <div class="barra-h-valor">1,23</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="apple_iphone">apple_iphone</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:10.8%;background:#FF6B4A"></div></div>
+      <div class="barra-h-valor">1,13</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="garmin">garmin</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:4.9%;background:#F4C542"></div></div>
+      <div class="barra-h-valor">0,51</div>
+    </div>
+  </div>
+    
+    <div class="fuente">Fuente: 06_categorias_producto</div>
+  </section>
+  <section class="card" id="slide-32">
+    <h3>SKU (código de producto) mencionados en el chat (top 20)</h3>
+    <div class="card-seccion">Productos</div>
+    <div class="barras-h">
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="PC-145688">PC-145688</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:81.7%;background:#2DD9C4"></div></div>
+      <div class="barra-h-valor">299</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="147805">147805</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:59.8%;background:#FF6B4A"></div></div>
+      <div class="barra-h-valor">219</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="145674">145674</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:52.2%;background:#F4C542"></div></div>
+      <div class="barra-h-valor">191</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="145624">145624</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:50.0%;background:#8C7AE6"></div></div>
+      <div class="barra-h-valor">183</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="145659">145659</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:38.3%;background:#22C3A6"></div></div>
+      <div class="barra-h-valor">140</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="PC-145667">PC-145667</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:33.6%;background:#6C8EBF"></div></div>
+      <div class="barra-h-valor">123</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="145581">145581</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:29.2%;background:#2DD9C4"></div></div>
+      <div class="barra-h-valor">107</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="145673">145673</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:28.1%;background:#FF6B4A"></div></div>
+      <div class="barra-h-valor">103</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="145702">145702</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:26.5%;background:#F4C542"></div></div>
+      <div class="barra-h-valor">97</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="145664">145664</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:22.7%;background:#8C7AE6"></div></div>
+      <div class="barra-h-valor">83</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="PC-113459">PC-113459</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:22.7%;background:#22C3A6"></div></div>
+      <div class="barra-h-valor">83</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="PC-PUM-69701501">PC-PUM-69701501</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:22.1%;background:#6C8EBF"></div></div>
+      <div class="barra-h-valor">81</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="PC-128202">PC-128202</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:21.0%;background:#2DD9C4"></div></div>
+      <div class="barra-h-valor">77</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="145658">145658</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:19.4%;background:#FF6B4A"></div></div>
+      <div class="barra-h-valor">71</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Otros">Otros</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:100.0%;background:#F4C542"></div></div>
+      <div class="barra-h-valor">366</div>
+    </div>
+  </div>
+    <div class="nota">SKU = Stock Keeping Unit, el código interno con el que un negocio identifica cada producto. Acá se detecta por patrón 'Ref: NNNN' en el primer mensaje del cliente (no es un catálogo, es lo que el cliente pegó del sitio) — ver primer_sku en 02_transform.py</div>
+    <div class="fuente">Fuente: 07_sku</div>
+  </section>
+  <section class="card" id="slide-33">
+    <h3>Conversión: con SKU mencionado vs. sin SKU</h3>
+    <div class="card-seccion">Productos</div>
+    <div class="kpi-row">
+    <div class="kpi"><div class="kpi-valor">32,7</div><div class="kpi-label">Conversaciones con SKU (%)</div></div>
+  
+    <div class="kpi"><div class="kpi-valor">3,02</div><div class="kpi-label">Conversión con SKU (%)</div></div>
+  
+    <div class="kpi"><div class="kpi-valor">3,56</div><div class="kpi-label">Conversión sin SKU (%)</div></div>
+  </div>
+    <div class="nota">mencionar un SKU no correlaciona con más conversión — casi lo mismo con o sin, no es una señal fuerte de intención de compra por sí sola</div>
+    <div class="fuente">Fuente: 07_sku</div>
+  </section>
+  
+    <h2 class="seccion-titulo">Indicadores Comerciales</h2>
+    
+  <section class="card" id="slide-34">
+    <h3>Conversaciones por categoría comercial</h3>
+    <div class="card-seccion">Indicadores Comerciales</div>
+    <div class="barras-h">
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Ventas">Ventas</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:100.0%;background:#2DD9C4"></div></div>
+      <div class="barra-h-valor">21.532</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Autofinalizaciones">Autofinalizaciones</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:75.2%;background:#FF6B4A"></div></div>
+      <div class="barra-h-valor">16.201</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Atención al Cliente Internacional">Atención al Cliente Internacional</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:47.1%;background:#F4C542"></div></div>
+      <div class="barra-h-valor">10.142</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Atención al Cliente">Atención al Cliente</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:29.8%;background:#8C7AE6"></div></div>
+      <div class="barra-h-valor">6.427</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Redes Sociales">Redes Sociales</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:28.6%;background:#22C3A6"></div></div>
+      <div class="barra-h-valor">6.166</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Información">Información</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:3.3%;background:#6C8EBF"></div></div>
+      <div class="barra-h-valor">716</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Venta Concretada">Venta Concretada</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:2.0%;background:#2DD9C4"></div></div>
+      <div class="barra-h-valor">427</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="En Seguimiento">En Seguimiento</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:1.7%;background:#FF6B4A"></div></div>
+      <div class="barra-h-valor">368</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Venta No Concretada">Venta No Concretada</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:0.8%;background:#F4C542"></div></div>
+      <div class="barra-h-valor">180</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Atención / Postventa">Atención / Postventa</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:0.0%;background:#8C7AE6"></div></div>
+      <div class="barra-h-valor">9</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Derivado">Derivado</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:0.0%;background:#22C3A6"></div></div>
+      <div class="barra-h-valor">6</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="No Productivo">No Productivo</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:0.0%;background:#6C8EBF"></div></div>
+      <div class="barra-h-valor">1</div>
+    </div>
+  </div>
+    <div class="nota">conversation_category tal cual la tipifica el sistema. OJO: 'postventa' tiene DOS señales distintas en este proyecto que NO son intercambiables — 'Atención / Postventa' acá es una categoría del sistema con solo 9 casos (el agente casi nunca la usa), mientras que fase='post_compra' (ver 11_fase_journey.json) es la taxonomía propia por texto y da 42% del total. Para 'conversaciones relacionadas con postventa' usar fase, no esta categoría.</div>
+    <div class="fuente">Fuente: 04_categoria_comercial</div>
+  </section>
+  <section class="card" id="slide-35">
+    <h3>Conversión: venta concretada vs. pedido generado por bot</h3>
+    <div class="card-seccion">Indicadores Comerciales</div>
+    <div class="kpi-row">
+    <div class="kpi"><div class="kpi-valor">3,38</div><div class="kpi-label">Venta concretada (%)</div></div>
+  
+    <div class="kpi"><div class="kpi-valor">1,79</div><div class="kpi-label">Pedido generado por bot (%)</div></div>
+  
+    <div class="kpi"><div class="kpi-valor">5,17</div><div class="kpi-label">Conversión ampliada (%)</div></div>
+  
+    <div class="kpi"><div class="kpi-valor">1,06</div><div class="kpi-label">Sin venta / sin interés (%)</div></div>
+  </div>
+    <div class="nota">conversation_state es texto libre tipeado por el agente (138 valores distintos en junio, con variantes de mayúscula/espacio del mismo estado), y mezcla dos taxonomías: TEMA de la consulta ('WEB Stock y Precio', 'Autofinalizado por BOT', etc. — ~70% del total) y RESULTADO ('Venta concretada', 'Sin venta / Sin interés'). El agente solo marca el estado de resultado si se toma el trabajo de actualizarlo; una venta real puede quedar tipificada con el estado de tema con el que arrancó el chat. Por eso venta_concretada_pct es un PISO (subestima la conversión real), no el número exacto — requeriría cruzar con pedidos reales para saberlo.</div>
+    <div class="fuente">Fuente: 101_conversion</div>
+  </section>
+  <section class="card" id="slide-36">
+    <h3>Venta concretada por país (%)</h3>
+    <div class="card-seccion">Indicadores Comerciales</div>
+    <div class="barras-h">
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Paraguay">Paraguay</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:100.0%;background:#2DD9C4"></div></div>
+      <div class="barra-h-valor">5,2</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Bolivia">Bolivia</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:92.7%;background:#FF6B4A"></div></div>
+      <div class="barra-h-valor">4,82</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="España">España</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:72.1%;background:#F4C542"></div></div>
+      <div class="barra-h-valor">3,75</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Otros">Otros</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:25.2%;background:#8C7AE6"></div></div>
+      <div class="barra-h-valor">1,31</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Argentina">Argentina</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:2.1%;background:#22C3A6"></div></div>
+      <div class="barra-h-valor">0,11</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Brasil">Brasil</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:0.2%;background:#6C8EBF"></div></div>
+      <div class="barra-h-valor">0,01</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Uruguay">Uruguay</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:0.0%;background:#2DD9C4"></div></div>
+      <div class="barra-h-valor">0</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Sin dato (canal sin teléfono)">Sin dato (canal sin teléfono)</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:0.0%;background:#FF6B4A"></div></div>
+      <div class="barra-h-valor">0</div>
+    </div>
+  </div>
+    
+    <div class="fuente">Fuente: 101_conversion</div>
+  </section>
+  <section class="card" id="slide-37">
+    <h3>Venta concretada por fase del journey (%)</h3>
+    <div class="card-seccion">Indicadores Comerciales</div>
+    <div class="barras-h">
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="post_compra">post_compra</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:100.0%;background:#2DD9C4"></div></div>
+      <div class="barra-h-valor">5,89</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="mixto">mixto</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:44.5%;background:#FF6B4A"></div></div>
+      <div class="barra-h-valor">2,62</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="en_proceso">en_proceso</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:41.6%;background:#F4C542"></div></div>
+      <div class="barra-h-valor">2,45</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="indeterminado">indeterminado</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:40.4%;background:#8C7AE6"></div></div>
+      <div class="barra-h-valor">2,38</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="pre_compra">pre_compra</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:12.2%;background:#22C3A6"></div></div>
+      <div class="barra-h-valor">0,72</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="exploratorio">exploratorio</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:11.7%;background:#6C8EBF"></div></div>
+      <div class="barra-h-valor">0,69</div>
+    </div>
+  </div>
+    
+    <div class="fuente">Fuente: 101_conversion</div>
+  </section>
+  <section class="card" id="slide-38">
+    <h3>Conversaciones potencialmente perdidas</h3>
+    <div class="card-seccion">Indicadores Comerciales</div>
+    <div class="kpi-row">
+    <div class="kpi"><div class="kpi-valor">658</div><div class="kpi-label">Sin venta / sin interés</div></div>
+  
+    <div class="kpi"><div class="kpi-valor">760</div><div class="kpi-label">Sin respuesta (abandono)</div></div>
+  </div>
+    
+    <div class="fuente">Fuente: 101_conversion + 01_resumen_ejecutivo</div>
+  </section>
+  <section class="card" id="slide-39">
+    <h3>Segmento B2B (Nissei Empresas) vs. retail</h3>
+    <div class="card-seccion">Indicadores Comerciales</div>
+    <div class="kpi-row">
+    <div class="kpi"><div class="kpi-valor">1.613</div><div class="kpi-label">Conversaciones B2B</div></div>
+  
+    <div class="kpi"><div class="kpi-valor">2,59</div><div class="kpi-label">% del total</div></div>
+  
+    <div class="kpi"><div class="kpi-valor">22,57</div><div class="kpi-label">Venta concretada B2B (%)</div></div>
+  
+    <div class="kpi"><div class="kpi-valor">2,87</div><div class="kpi-label">Venta concretada retail (%)</div></div>
+  </div>
+    <div class="nota">canal B2B/corporativo, detectado por el saludo 'Bienvenido a Nissei Empresas' del agente — equipo dedicado, aparte de retail</div>
+    <div class="fuente">Fuente: 11_segmento_b2b</div>
+  </section>
+  <section class="card" id="slide-40">
+    <h3>Agentes del equipo B2B (top 10)</h3>
+    <div class="card-seccion">Indicadores Comerciales</div>
+    <div class="barras-h">
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Ruth Rolón">Ruth Rolón</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:100.0%;background:#2DD9C4"></div></div>
+      <div class="barra-h-valor">607</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Matias Fleitas">Matias Fleitas</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:48.3%;background:#FF6B4A"></div></div>
+      <div class="barra-h-valor">293</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Sabrina Bogarin">Sabrina Bogarin</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:41.5%;background:#F4C542"></div></div>
+      <div class="barra-h-valor">252</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Arath Espínola">Arath Espínola</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:32.5%;background:#8C7AE6"></div></div>
+      <div class="barra-h-valor">197</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Diego Vera">Diego Vera</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:22.1%;background:#22C3A6"></div></div>
+      <div class="barra-h-valor">134</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Jorge Ortíz">Jorge Ortíz</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:16.6%;background:#6C8EBF"></div></div>
+      <div class="barra-h-valor">101</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Jose Fernandez">Jose Fernandez</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:2.3%;background:#2DD9C4"></div></div>
+      <div class="barra-h-valor">14</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Leticia Arzamendia">Leticia Arzamendia</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:0.5%;background:#FF6B4A"></div></div>
+      <div class="barra-h-valor">3</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Gabriel Lopez">Gabriel Lopez</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:0.3%;background:#F4C542"></div></div>
+      <div class="barra-h-valor">2</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="Alejandra Martinez">Alejandra Martinez</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:0.2%;background:#8C7AE6"></div></div>
+      <div class="barra-h-valor">1</div>
+    </div>
+  </div>
+    
+    <div class="fuente">Fuente: 11_segmento_b2b</div>
+  </section>
+  <section class="card" id="slide-47">
+    <h3>Tiempo entre primer mensaje y confirmación de pedido</h3>
+    <div class="card-seccion">Indicadores Comerciales</div>
+    <div class="kpi-row">
+    <div class="kpi"><div class="kpi-valor">1,1</div><div class="kpi-label">p50 (horas)</div></div>
+  
+    <div class="kpi"><div class="kpi-valor">15,4</div><div class="kpi-label">p90 (horas)</div></div>
+  
+    <div class="kpi"><div class="kpi-valor">2.879</div><div class="kpi-label">Conversaciones medidas</div></div>
+  </div>
+    <div class="nota">mide DENTRO de la misma conversación (primer mensaje del cliente -&gt; confirmación de pedido del bot/agente) — subestima el caso de un cliente que vuelve en otro chat días después a comprar</div>
+    <div class="fuente">Fuente: 102_proxy_pedidos</div>
+  </section>
+  <section class="card" id="slide-48">
+    <h3>Match por teléfono: consulta → compra en otra conversación</h3>
+    <div class="card-seccion">Indicadores Comerciales</div>
+    <div class="kpi-row">
+    <div class="kpi"><div class="kpi-valor">174</div><div class="kpi-label">Clientes con conversión posterior</div></div>
+  
+    <div class="kpi"><div class="kpi-valor">129,3</div><div class="kpi-label">Tiempo promedio (horas)</div></div>
+  </div>
+    <div class="nota">clientes (por teléfono, solo WhatsApp) cuya primera conversación pre_compra fue seguida por OTRA conversación posterior marcada venta_concretada — el 'pedido' acá es una conversación tipificada así, no un registro de pedido real</div>
+    <div class="fuente">Fuente: 102_proxy_pedidos</div>
+  </section>
+  <section class="card" id="slide-49">
+    <h3>Ticket promedio y revenue potencial perdido (proxy)</h3>
+    <div class="card-seccion">Indicadores Comerciales</div>
+    <div class="kpi-row">
+    <div class="kpi"><div class="kpi-valor">897.022</div><div class="kpi-label">Ticket promedio detectado (Gs.)</div></div>
+  
+    <div class="kpi"><div class="kpi-valor">2.363</div><div class="kpi-label">Conversaciones con monto detectado</div></div>
+  
+    <div class="kpi"><div class="kpi-valor">590.240.293</div><div class="kpi-label">Revenue potencial perdido (Gs.)</div></div>
+  </div>
+    <div class="nota">ESTIMACIÓN GRUESA, no un cálculo de negocio: multiplica el ticket promedio detectado en texto por la cantidad de conversaciones sin_venta. No considera que muchas de esas conversaciones nunca iban a comprar igual (consultas informativas, etc.) — es un techo, no una proyección real.</div>
+    <div class="fuente">Fuente: 102_proxy_pedidos</div>
+  </section>
+  
+    <h2 class="seccion-titulo">Información para Insights</h2>
+    
+  <section class="card" id="slide-43">
+    <h3>Fuentes de tráfico</h3>
+    <div class="card-seccion">Información para Insights</div>
+    <div class="barras-h">
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="sin_referencia_web">sin_referencia_web</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:100.0%;background:#2DD9C4"></div></div>
+      <div class="barra-h-valor">41.395</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="nissei.com">nissei.com</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:31.0%;background:#FF6B4A"></div></div>
+      <div class="barra-h-valor">12.836</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="comprasparaguai">comprasparaguai</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:10.9%;background:#F4C542"></div></div>
+      <div class="barra-h-valor">4.501</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="ref_portugues">ref_portugues</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:8.3%;background:#8C7AE6"></div></div>
+      <div class="barra-h-valor">3.443</div>
+    </div>
+  </div>
+    
+    <div class="fuente">Fuente: 16_fuentes_trafico</div>
+  </section>
+  <section class="card" id="slide-44">
+    <h3>Abandono por fuente de tráfico (%)</h3>
+    <div class="card-seccion">Información para Insights</div>
+    <div class="barras-h">
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="ref_portugues">ref_portugues</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:100.0%;background:#2DD9C4"></div></div>
+      <div class="barra-h-valor">3,4</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="comprasparaguai">comprasparaguai</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:82.4%;background:#FF6B4A"></div></div>
+      <div class="barra-h-valor">2,8</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="sin_referencia_web">sin_referencia_web</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:35.3%;background:#F4C542"></div></div>
+      <div class="barra-h-valor">1,2</div>
+    </div>
+  
+    <div class="barra-h-fila">
+      <div class="barra-h-label" title="nissei.com">nissei.com</div>
+      <div class="barra-h-track"><div class="barra-h-fill" style="width:8.8%;background:#8C7AE6"></div></div>
+      <div class="barra-h-valor">0,3</div>
+    </div>
+  </div>
+    
+    <div class="fuente">Fuente: 16_fuentes_trafico</div>
+  </section>
+  <section class="card" id="slide-45">
+    <h3>Automatización: bot resuelve vs. escala a humano</h3>
+    <div class="card-seccion">Información para Insights</div>
+    <div class="torta-wrap"><div class="torta" style="background:conic-gradient(#2DD9C4 0.00% 69.70%, #FF6B4A 69.70% 100.00%)"></div><div class="legend">
+    <div class="legend-item"><span class="legend-dot" style="background:#2DD9C4"></span>Escalado a humano (%) — 70%</div>
+  
+    <div class="legend-item"><span class="legend-dot" style="background:#FF6B4A"></span>Resuelto sin escalar (%) — 30%</div>
+  </div></div>
+    
+    <div class="fuente">Fuente: 87_bot_vs_humano</div>
+  </section>
+  <section class="card" id="slide-46">
+    <h3>Fricciones detectadas</h3>
+    <div class="card-seccion">Información para Insights</div>
+    <div class="kpi-row">
+    <div class="kpi"><div class="kpi-valor">931</div><div class="kpi-label">Loop de menú (bot)</div></div>
+  
+    <div class="kpi"><div class="kpi-valor">6.606</div><div class="kpi-label">Ignora referencia de producto</div></div>
+  
+    <div class="kpi"><div class="kpi-valor">18.824</div><div class="kpi-label">Nunca escaló a humano</div></div>
+  </div>
+    <div class="nota">loop_menu: &gt;=10 mensajes automáticos antes de un agente humano (la mediana normal del flujo de bot es 5, por eso NO se usa el umbral original de 3+ propuesto en taxonomias.yaml, que marcaba el 86% de los casos y no discrimina nada). ignora_producto: heurística de texto (SKU en el primer mensaje + primera respuesta humana corta que no lo menciona), no una detección semántica real.</div>
+    <div class="fuente">Fuente: 55_fricciones</div>
+  </section>
+  <h2 class="seccion-titulo">Hallazgos e Insights</h2>
+  <section class="card hallazgo" style="background:#16293F">
+    <h3 style="color:#FFFFFF">Un tercio del volumen es comercial</h3>
+    <p style="color:#FFFFFF">21.532 conversaciones (34,6% del total) están tipificadas como categoría 'Ventas', más 427 explícitamente 'Venta Concretada' y 180 'Venta No Concretada'. El resto se reparte entre autofinalizaciones 100% bot (16.201, 26,1%) y atención al cliente doméstica + internacional (16.569, 26,6%).</p>
+    <div class="fuente" style="color:#B8C4D0">Fuente: 04_categoria_comercial</div>
+  </section>
+  <section class="card hallazgo" style="background:#FF6B4A">
+    <h3 style="color:#0B1B2E">Paraguay concentra volumen, no abandono</h3>
+    <p style="color:#0B1B2E">Paraguay es el 64,5% del volumen (40.130 conv.) y tiene el abandono más bajo de todos los países (0,0%, 5 casos). El abandono más alto es Uruguay (7,0%) y Brasil (3,9%) — el país con más tráfico no es el que peor atiende. Ojo: la base de Uruguay es chica (57 conversaciones), así que ese 7% hay que leerlo con cautela.</p>
+    <div class="fuente" style="color:#0B1B2E">Fuente: 02_clientes_abandono_por_pais</div>
+  </section>
+  <section class="card hallazgo" style="background:#16293F">
+    <h3 style="color:#FFFFFF">Horario crítico: pico a las 16h, valle a las 17h</h3>
+    <p style="color:#FFFFFF">El pico de demanda es 16h (9.291 conv.) y 15h (8.270), pero cae a 1.901 a las 17h antes de un segundo pico a las 19h (6.695) — un patrón en forma de 'W' que sugiere revisar la dotación de agentes en ese cambio de turno. 92,6% de las conversaciones caen dentro del horario hábil asumido (8-22h, supuesto no confirmado con el negocio).</p>
+    <div class="fuente" style="color:#B8C4D0">Fuente: 05_distribucion_horaria</div>
+  </section>
+  <section class="card hallazgo" style="background:#16293F">
+    <h3 style="color:#FFFFFF">'Cómo comprar' es el motivo #1 de contacto</h3>
+    <p style="color:#FFFFFF">24.290 conversaciones (39% del total) preguntan cómo comprar — típicamente proceso, no producto, con alto potencial de resolverse con un flujo de bot mejor guiado o un FAQ visible. El 30,3% de las conversaciones ya se resuelve 100% con bot sin escalar a un humano.</p>
+    <div class="fuente" style="color:#B8C4D0">Fuente: 03_motivos_contacto + 87_bot_vs_humano</div>
+  </section>
+  <section class="card hallazgo" style="background:#16293F">
+    <h3 style="color:#FFFFFF">La fricción es post-venta física, no técnica</h3>
+    <p style="color:#FFFFFF">571 conversaciones son cambios/devoluciones de producto, contra solo 76 (0,1% del total) por errores técnicos de la plataforma (checkout roto, web caída, etc.). El problema del cliente es mayormente con el producto entregado, no con el sitio.</p>
+    <div class="fuente" style="color:#B8C4D0">Fuente: 60_reclamos_cx + 64_problemas_tecnicos</div>
+  </section>
+  <section class="card hallazgo" style="background:#2DD9C4">
+    <h3 style="color:#0B1B2E">Conversión: al menos 3,38%, con techo de 5,17%</h3>
+    <p style="color:#0B1B2E">2.103 conversaciones (3,38%) están confirmadas como 'Venta concretada' por el agente — es un PISO, no el número real, porque conversation_state es texto libre y el agente no siempre retipifica el estado. Sumando el flujo 100% bot de pedido+pago sin retipificar (1.113 conv., estado 'Pagos uso Exclusivo ECOMMERCE'), la conversión ampliada llega a 5,17%.</p>
+    <div class="fuente" style="color:#0B1B2E">Fuente: 101_conversion</div>
+  </section>
+  <section class="card hallazgo" style="background:#2DD9C4">
+    <h3 style="color:#0B1B2E">El segmento B2B convierte 8 veces más que retail</h3>
+    <p style="color:#0B1B2E">El canal 'Nissei Empresas' (detectado por el saludo del agente) es apenas 2,6% del volumen (1.613 conv.), atendido por un equipo dedicado de 6 agentes. Su conversión confirmada es 22,57%, contra 2,87% en retail — casi 8 veces más. Es un segmento chico en volumen pero con una tasa de cierre muy superior al resto.</p>
+    <div class="fuente" style="color:#0B1B2E">Fuente: 11_segmento_b2b</div>
+  </section>
+  <section class="card hallazgo" style="background:#16293F">
+    <h3 style="color:#FFFFFF">Envío a domicilio domina sobre retiro en tienda</h3>
+    <p style="color:#FFFFFF">De las conversaciones donde se identificó el tipo de envío elegido (2.354, 3,8% del total — solo las que llegaron a la plantilla de confirmación de pedido), 82,7% eligió envío a domicilio, 10,2% retiro en tienda y 7,1% retiro por eLocker. Es una lectura parcial (solo un pedido de cada ~26 conversaciones llega a esa plantilla), no la preferencia de todos los clientes.</p>
+    <div class="fuente" style="color:#B8C4D0">Fuente: 09_tipo_envio</div>
+  </section>
+  <section class="card hallazgo" style="background:#16293F">
+    <h3 style="color:#FFFFFF">1 de cada 4 clientes de WhatsApp vuelve a escribir</h3>
+    <p style="color:#FFFFFF">25,3% de los clientes de WhatsApp (10.734 de los 42.499 con teléfono real) tuvieron 2 o más conversaciones en el mes. Este dato solo cubre WhatsApp — Instagram/Facebook no tienen teléfono en id_channel para agruparlos por cliente.</p>
+    <div class="fuente" style="color:#B8C4D0">Fuente: 98_journey_recurrente</div>
+  </section>
+  </div>
+</body>
+</html>

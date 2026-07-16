@@ -1,0 +1,27 @@
+{
+  "conversaciones": 62175,
+  "clientes_unicos": 42499,
+  "clientes_unicos_metodologia": "Corregido: fuente ahora es chats-updated.xlsx (teléfono como int64 exacto en origen, sin la notación científica que truncaba chats-junio.csv). clientes_unicos, FCR, recurrencia y journey recurrente ya usan el teléfono completo, y SOLO cuentan WhatsApp — en instagram/facebook, id_channel es un ID de cuenta interno (no un teléfono real, ver out/exploracion/00b_hallazgos.md sección 3b), así que 'telefono' queda vacío para esas conversaciones y no se mezclan con clientes de WhatsApp.",
+  "abandono_pct": 1.2,
+  "sin_respuesta": 760,
+  "abandono_metodologia": "proxy = estado del sistema contiene 'Sin Respuesta'; time_first_answer nunca es nulo en este export y no sirve como proxy directo",
+  "sla_p50_bruto_min": 3.6,
+  "nps_promedio": "8.8",
+  "por_pais": {
+    "Paraguay": 40130,
+    "Brasil": 16471,
+    "Argentina": 2699,
+    "España": 80,
+    "Bolivia": 83,
+    "Uruguay": 57,
+    "Otros": 383,
+    "Sin dato (canal sin teléfono)": 2272
+  },
+  "total_mensajes": 1048575,
+  "total_agentes": 47,
+  "distribucion_canal": {
+    "whatsapp": 59903,
+    "instagram": 2158,
+    "facebook": 114
+  }
+}

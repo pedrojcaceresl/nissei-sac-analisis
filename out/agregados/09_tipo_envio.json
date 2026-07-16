@@ -1,0 +1,10 @@
+{
+  "nota": "extraído del texto real del bot ('Tipo de envío: ...' en la plantilla de confirmación de pedido) — solo están las conversaciones donde se llegó a esa plantilla, no todas",
+  "conversaciones_con_dato": 2354,
+  "pct_del_total": 3.8,
+  "distribucion": {
+    "envio_domicilio": 1947,
+    "retiro_tienda": 241,
+    "retiro_elocker": 166
+  }
+}

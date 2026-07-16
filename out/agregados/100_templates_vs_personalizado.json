@@ -1,0 +1,22 @@
+{
+  "nota": "% de mensajes de agente marcados como plantilla (columna `template` real del CSV, no un proxy de texto repetido)",
+  "pct_global_msgs_template": 3.4,
+  "pct_conversaciones_solo_template": 0.7,
+  "top15_agentes_mas_template": {
+    "Cecilia Florentin": 45.5,
+    "Mariela Escalante": 44.0,
+    "Auda Sosa": 42.0,
+    "Leticia Arzamendia": 31.6,
+    "Carlos Samudio": 29.9,
+    "Clara Gimenez": 14.0,
+    "Jose Fernandez": 13.7,
+    "Melanie Slavik": 11.7,
+    "Francieli Pino": 9.6,
+    "Marian Aluan": 8.7,
+    "Montserrat Garcia": 8.3,
+    "Gabriel Lopez": 7.4,
+    "Liz Villamayor": 6.4,
+    "Paloma Centurion": 5.8,
+    "Osvaldo Amarilla": 5.4
+  }
+}

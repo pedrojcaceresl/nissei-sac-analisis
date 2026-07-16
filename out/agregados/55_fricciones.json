@@ -1,0 +1,15 @@
+{
+  "nota": "loop_menu: >=10 mensajes automáticos antes de un agente humano (la mediana normal del flujo de bot es 5, por eso NO se usa el umbral original de 3+ propuesto en taxonomias.yaml, que marcaba el 86% de los casos y no discrimina nada). ignora_producto: heurística de texto (SKU en el primer mensaje + primera respuesta humana corta que no lo menciona), no una detección semántica real.",
+  "loop_menu": {
+    "conversaciones": 931,
+    "pct": 1.5
+  },
+  "ignora_producto": {
+    "conversaciones": 6606,
+    "pct_sobre_con_sku": 32.5
+  },
+  "sin_escalar_a_humano": {
+    "conversaciones": 18824,
+    "pct": 30.3
+  }
+}

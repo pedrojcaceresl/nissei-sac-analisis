@@ -1,0 +1,21 @@
+{
+  "clientes_unicos_por_pais": {
+    "Paraguay": 27246,
+    "Brasil": 12867,
+    "Argentina": 1965,
+    "España": 56,
+    "Bolivia": 56,
+    "Uruguay": 40,
+    "Otros": 269
+  },
+  "abandono_pct_por_pais": {
+    "Paraguay": 0.0,
+    "Brasil": 3.9,
+    "Argentina": 3.5,
+    "España": 1.2,
+    "Bolivia": 2.4,
+    "Uruguay": 7.0,
+    "Otros": 3.7,
+    "Sin dato (canal sin teléfono)": 0.0
+  }
+}

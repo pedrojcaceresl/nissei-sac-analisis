@@ -1,0 +1,31 @@
+{
+  "nota": "usa el mismo supuesto de horario hábil (8-22h, sin ajustar por huso horario por país) que 03_classify.py — no confirmado con el negocio",
+  "conversaciones_por_hora": {
+    "0": 276,
+    "1": 161,
+    "2": 109,
+    "3": 59,
+    "4": 51,
+    "5": 74,
+    "6": 1304,
+    "7": 1471,
+    "8": 2340,
+    "9": 3011,
+    "10": 4667,
+    "11": 4192,
+    "12": 3649,
+    "13": 3736,
+    "14": 5379,
+    "15": 8270,
+    "16": 9291,
+    "17": 1901,
+    "18": 2786,
+    "19": 6695,
+    "20": 1006,
+    "21": 678,
+    "22": 652,
+    "23": 417
+  },
+  "dentro_horario_pct": 92.6,
+  "fuera_horario_pct": 7.4
+}

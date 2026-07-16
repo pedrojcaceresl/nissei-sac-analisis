@@ -1,0 +1,29 @@
+{
+  "nota": "SKU = Stock Keeping Unit, el código interno con el que un negocio identifica cada producto. Acá se detecta por patrón 'Ref: NNNN' en el primer mensaje del cliente (no es un catálogo, es lo que el cliente pegó del sitio) — ver primer_sku en 02_transform.py",
+  "conversaciones_con_sku": 20335,
+  "pct_del_total": 32.7,
+  "top20_sku_mencionados": {
+    "PC-145688": 299,
+    "147805": 219,
+    "145674": 191,
+    "145624": 183,
+    "145659": 140,
+    "PC-145667": 123,
+    "145581": 107,
+    "145673": 103,
+    "145702": 97,
+    "145664": 83,
+    "PC-113459": 83,
+    "PC-PUM-69701501": 81,
+    "PC-128202": 77,
+    "145658": 71,
+    "PC-145707": 66,
+    "71562": 66,
+    "PC-129028": 65,
+    "PC-154691": 58,
+    "145623": 58,
+    "PC-136982": 53
+  },
+  "conversion_con_sku_pct": 3.02,
+  "conversion_sin_sku_pct": 3.56
+}

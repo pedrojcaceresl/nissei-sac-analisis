@@ -1,0 +1,29 @@
+{
+  "nota": "producto REAL extraído del texto del agente: plantilla de stock del bot ('Aquí te detallo el stock...'/'Estoque disponível:') o cotización inline ('código- PRODUCTO- precio gs', fallback cuando la plantilla no matchea) — es el catálogo interno de Nissei hablando, no una aproximación por palabra clave como categoria_producto. Válido solo para conversaciones donde el agente llegó a identificar/cotizar un producto puntual.",
+  "conversaciones_con_producto_identificado": 17442,
+  "pct_del_total": 28.1,
+  "top20_productos": {
+    "Apple iPhone 17 Pro Max A3257 Dual 256 GB - Silver": 279,
+    "Apple iPhone 17 Pro Max A3526 Dual 256 GB MFYN4BE/A - Cosmic Orange": 248,
+    "Apple iPhone 17 Pro Max A3257 Dual 256 GB - Cosmic Orange": 205,
+    "Apple iPhone 17 Pro A3256 Dual 256 GB - Cosmic Orange": 192,
+    "Apple iPhone 17 Pro A3256 Dual 256 GB - Silver": 182,
+    "Apple iPhone 17 Pro Max A3257 Dual 256 GB - Deep Blue": 152,
+    "Apple iPhone 17 A3258 Dual 256 GB - Lavander": 112,
+    "Apple iPhone 17 Pro A3256 Dual 256 GB - Deep Blue": 107,
+    "Apple iPhone 17 A3258 Dual 256 GB - Black": 94,
+    "Apple iPhone 17 Pro Max A3257 Dual 2 TB - Cosmic Orange": 87,
+    "Apple iPhone 17 A3258 Dual 256 GB - Mist Blue": 86,
+    "Auricular Xiaomi Redmi Buds 6 Play M2420E1 - Negro": 71,
+    "Apple iPhone 15 A3090 128 GB - Midnight": 65,
+    "Antena para TV Digital Satellite A-NT76 - Negro": 64,
+    "Reloj Smartwatch Xion X-WATCH55 - Silver": 62,
+    "Apple iPhone 17 A3258 Dual 256 GB - White": 61,
+    "Xiaomi Poco X8 Pro Max 5G Dual 512 GB - Black": 57,
+    "Xiaomi Poco X8 Pro 5G Dual 512 GB - Black": 51,
+    "Reafirmante Celimax The Vita-A Retinal Shot Tightening Booster - 15mL": 50,
+    "Apple MacBook Air (2026) 13.6\" M5 512 GB MDH74LL/A - Silver": 43
+  },
+  "conversion_con_producto_identificado_pct": 2.97,
+  "conversion_sin_producto_identificado_pct": 3.54
+}

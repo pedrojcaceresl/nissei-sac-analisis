@@ -1,0 +1,19 @@
+{
+  "nota": "canal B2B/corporativo, detectado por el saludo 'Bienvenido a Nissei Empresas' del agente — equipo dedicado, aparte de retail",
+  "conversaciones_b2b": 1613,
+  "pct_del_total": 2.59,
+  "agentes_b2b": {
+    "Ruth Rolón": 607,
+    "Matias Fleitas": 293,
+    "Sabrina Bogarin": 252,
+    "Arath Espínola": 197,
+    "Diego Vera": 134,
+    "Jorge Ortíz": 101,
+    "Jose Fernandez": 14,
+    "Leticia Arzamendia": 3,
+    "Gabriel Lopez": 2,
+    "Alejandra Martinez": 1
+  },
+  "venta_concretada_b2b_pct": 22.57,
+  "venta_concretada_retail_pct": 2.87
+}

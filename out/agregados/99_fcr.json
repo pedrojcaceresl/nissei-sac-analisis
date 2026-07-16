@@ -1,0 +1,5 @@
+{
+  "nota": "FCR = First Contact Resolution (resolución en el primer contacto). Proxy usado acá: el cliente no vuelve a chatear en 24h desde la última actividad de la conversación. Agrupa por 'telefono' real (WhatsApp) — instagram/facebook no tienen teléfono y quedan fuera de este cálculo (ver 01_resumen_ejecutivo)",
+  "fcr_global_pct": 83.8,
+  "vuelve_en_24h_pct": 16.2
+}

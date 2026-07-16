@@ -1,0 +1,14 @@
+{
+  "nota": "área interna a la que deriva el agente, extraído de 'Destino Cola: ...' en el texto del sistema — solo conversaciones derivadas explícitamente con ese formato",
+  "conversaciones_con_dato": 1680,
+  "pct_del_total": 2.7,
+  "distribucion": {
+    "Ventas Online": 746,
+    "Atención al Cliente": 539,
+    "Admin. Ecommerce": 259,
+    "Atención al Cliente Internacional": 91,
+    "Nissei Empresas": 22,
+    "Social Media": 15,
+    "SPV JC": 8
+  }
+}

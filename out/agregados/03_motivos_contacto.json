@@ -1,0 +1,22 @@
+{
+  "nota": "conteo de conversaciones por intención detectada (una conversación puede tener varias intenciones); 'sin_intencion_detectada' son las que no matchearon ningún patrón de taxonomias.yaml",
+  "por_intencion": {
+    "como_comprar": 24290,
+    "estado_pedido": 23124,
+    "pide_humano": 19026,
+    "consulta_producto": 14075,
+    "pago": 7817,
+    "precio": 6788,
+    "envio_retiro": 5928,
+    "stock": 4850,
+    "ubicacion": 4325,
+    "entrega_delivery": 4075,
+    "tiene_producto": 3520,
+    "horarios": 1816,
+    "factura": 1627,
+    "garantia_reclamo": 1144,
+    "servicio_tecnico": 213,
+    "cancelar_pedido": 29
+  },
+  "sin_intencion_detectada": 12647
+}
